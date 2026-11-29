@@ -1,8 +1,8 @@
 {
  "title": "The Daily Build",
  "motto": "Projects, workflows, small computers and the home teams, collected every morning.",
- "date": "2026-11-28",
- "generated_at": "2026-11-28T12:38:53.688828-08:00",
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T13:01:31.373266-08:00",
  "timezone": "America/Los_Angeles",
  "lead_section": "research-papers",
  "sections": [
@@ -17,14 +17,14 @@
    "id": "claude-workflows",
    "title": "Claude Workflows",
    "status": "error",
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "HTTP Error 404: Not Found",
    "items": []
   },
   {
    "id": "raspberry-pi",
    "title": "Raspberry Pi",
    "status": "error",
-   "error": "HTTP Error 404: Not Found",
+   "error": "HTTP Error 429: Too Many Requests",
    "items": []
   },
   {
@@ -85,29 +85,29 @@
      },
      "headlines": [
       {
-       "title": "MLB: Mauricio Dubón Sets His Free Agency Future—Returns to Former Team on 3-Year, $30 Million Deal",
-       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdmZUcnU0WnltM2ZpNy1ySG4yQ01uTHNLeEJPUTR3OW1KQy1UQjNKQ2I3MVJiZnJqd3FZZ1Z3M05WNGZUQm9ubVJvQWk4b1A4ZWh4dXVqTk96Q3BhUms4SXNNZGVGRmRka21RUjRNYVoxOWtwS0RNcEFWeTFOdnktOGM4eHdBTnlEQTdNWVJnT0tnZUFBb3FzTzZSTzJTNWdWdE12Yk5nZVYwZm9ZYXJvQmVVTmk1NWltRUV6UmRVWVpGS1ZZRl9RQ0pNSTg3eFA2ZG5NWUVGR2lGZ9IB3wFBVV95cUxPOE5sLUdOS3lMRWMtNnowX1VYdjcySzM5RHU1LVROZVNvcHJja1JwaVJ6bFJFZllFb01jQ0lvbktnWHhmNGp3Q3JDOHdtT3B4WVR1X2YyODZmTGRaLXU0b1d5bWhqcmNHSzhUaGZ1TklOV2hRT1dnT2pxWmZZNmk0YWRIZVRsS1JPdFRzVVZEM0VvLVlfNkZneVo5NDZkVmpTSWRCTEZVMUI3Wl9WSzZCT1FMZ3BTVWlZOV9ublB0MlgxZGN3SE04bWNsWEhESFNETG9WMDN3UFJjeTlCajBF?oc=5",
-       "publisher": "Al Bat",
-       "created": "2026-11-28T20:30:12+00:00"
-      },
-      {
-       "title": "Braves bring back RHP Tyler Mahle, INF Mauricio Dubón on multi-year deals",
-       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPV2FqQ01qREF5N3BaRU5XREFYckNLOXNIZ285ZjZUZ3ZmNEZ5WER0TGtTaXp2X2lfTlFjX3JZLUlhMzJXTmpscDA2Rm5rTGgwTWZGMS1Ld3drVHVuclBuNmtOUFMwcDRoSnk0dV9fV29CR2FqZHZrOFBHMFN0a2ttZV9aSTZwM2RhVndvR2pIaEZmaUwzYVB1aW9zazNla2xJcnNrbUkwdlNIWVlmcy1ESUoweWRtSUktODJBb0dra1l5MnBZX0NYSkZrSlNrTnRtWXhuRQ?oc=5",
+       "title": "Tigers sign RHP Gregory Santos to a minor league deal",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcTJ3dlVfSU1sTGNPbVdDQTlNRkR1eHNFUGEtcnNTbm54TjRJRDlDVWo5MTNZSV80MjFYaXlmRG1TUHVBSFJpcXFsdUJpVmRFdTkxSkMySHNPYm5LbVNUU0w1YndLMVZuQmtKdENYQV9nSF9ldDhKNWlQb2wwQ0h2RjBHVm9mZE9PVFpB?oc=5",
        "publisher": "Yahoo Sports",
-       "created": "2026-11-28T20:21:53+00:00"
+       "created": "2026-11-29T19:15:00+00:00"
       },
       {
-       "title": "SF Giants News: Duane Kuiper on Logan Webb trade talk, Trump on Barry Bonds HOF case",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ2pHUFh3cTY3aUFDTHdMN0xwekZyVGlVWl9iYlVzNUpCbEhrenlLQVA2Q2RJdlZVQkF6dF9DalFJT2VsNlRQcGxhOWtjSkkzRHVtOFl3Q3FrUTltTF9naU9IUm15azRPenNocENaZW9qOEVYaFlQa1Q3aUIxZnJjM19ZbW1zdjN3bjVGQzJuU3hTeUpLLWRlVVlyNFpVZGJCbDBVcTMzRms3Mm00dmtaSQ?oc=5",
+       "title": "Padres Have One Major Obstacle to Landing Giants' Logan Webb in Trade",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcDA4S3d3dmxad1lianBQSkt4QmZ1WmU0bFNQbG1QN3J2ckNIMkpmSWpLUTlKWWF6QV9jVGh2ODM4d185eXRwQXRzTUZQUUFDV2JMbWtWanBiSzNhak1WeG5xMlZxVFVkdTZHUDlGT0RWUW9kVWw5YTluMi1LWm84eTBRcE9Sc2ZoTnY4OU41eERzVGo3QTNR?oc=5",
+       "publisher": "Sports Illustrated",
+       "created": "2026-11-29T19:00:00+00:00"
+      },
+      {
+       "title": "SF Giants could’ve used Adrian Morejon and Alex Vesia, but at least they’re out of the NL West",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOGlocDZGYWlvaEkxZ1hxVVVqZUFPaVVnRmlZbTl3N1E3Z210TDgtbjA5eF94NEtwMUZQeFBnWHhqODdMbE56QlhjYXpUdnkta2tDejVaSVR2dG1JM3REUHJ3NkMwR25teTJnRWo4djM3X3Zfc2lxbTc2dFhXN2ltbnNCdGxXUThua00yWkxtT3Uta2oxZWJrR0JveGxWVGNUZFFJdXFERU5KUF90WkNzel9tOWg4WTc0d3BpUlRBNA?oc=5",
        "publisher": "Around the Foghorn",
-       "created": "2026-11-28T20:00:00+00:00"
+       "created": "2026-11-29T18:00:01+00:00"
       }
      ]
     },
     {
      "name": "49ers",
      "errors": [
-      "r/49ers: HTTP Error 429: Too Many Requests"
+      "r/49ers: HTTP Error 404: Not Found"
      ],
      "record": "9-1",
      "standing": "1st in NFC West",
@@ -142,29 +142,29 @@
      },
      "headlines": [
       {
-       "title": "Jones embraces the chance to start for the 49ers: ‘That’s just the way God works",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNekpUdnUzUG11Y0RVSVVvV1BSQVZlc3lleGo2cnY4VWlXeU5PODNGNW1ra1dzVjlUdEJOX3BlWGNtamRtUEx6NWQwTWVoakFZZ0RLbDlGWWlCRVQ2X3N1X3Y1ZmRNbHQxZV9uQnYwOE9HLWFpX1FFWkZoNWwwT2xiUGQ2NHlUT1JjZUNnRjZrVEVQT2lOcjlTR0FMRnZuTFBLWWpfWHZtMWhhUXhSam04WG5kSQ?oc=5",
-       "publisher": "AL.com",
-       "created": "2026-11-28T20:26:00+00:00"
+       "title": "𝚆𝙰𝚃𝙲𝙷 San Francisco 49ers vs. Seattle Seahawks 𝐋𝐈𝐕𝐄 Ｓｔｒｅａｍ Ｆｒｅｅ ＯＮ Ｔｖ Ｃｈａｎｎｅｌ!NFL",
+       "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNLW1qZENJQ29FRTFJaFMxdnotRS1HU0ZmdWg4ZF9Fa0J4d056Z2tGSXBfNk1Ma1ItTDdaeGl6cnFLRUNWaDNWMWg3cUpKUVJVZUM0RWlTem9BMzNMSEY4czREZ1RvckkyRUJMTGV1V3VqZUk5N3ZsWHBKZ1ZtYXVub0Y4bl9RbjB4YWVpNk1aVlplaDRBcUFDS21CRXdVSWdZRnE3LVB4d2lMVUlpRTcyNE9HOG11a3VEYU84ZlNQSDhQMjZMSVg5NFgzQ3RVb0I1YlhBYUhLLXJMcXg5NTBhTGRhRFM5NDJhV2Z6OXFhcFZoQUduNWlLNkxWZmhfa0o4ZUdUVzEyZmw3bkJIbHRCdC1QSW1qTDdIMGhQXzJ0MDVfVy1idVQ1d3h2SG84ZUVKdGltYktYNnBkMkY4WndjZmxsRnRDaU5rQmRjXw?oc=5",
+       "publisher": "The Stute",
+       "created": "2026-11-29T21:01:36+00:00"
       },
       {
-       "title": "Vikings 49ers Football",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQmYtWU9scXp6ZjhXUlAycEhoLXlKdnFNdmY1R1VEekh0VGt1YW9EdjJaYUptQmZjVUJlbzdhZF9ScDc0bUZQRXVzYVdDOU9xS2U5aFJxaldnUU1aQjdvN2otQmdhVm1lbkJpUlJPVjhpUkFsUkVCU0p3dVFjUnFEUTdJWEhJclRvcGZkWFBMQjFuMF9IV0RieQ?oc=5",
-       "publisher": "TelegraphHerald.com",
-       "created": "2026-11-28T20:25:17+00:00"
+       "title": "Seahawks vs 49ers Prediction, NFL Props, Odds, Picks and 4 Best Bets Today",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLW9ROG5qRHRRcFh6M0c0dXFHa2p5MEtXa3dMUENVVGE5ZEVraWd1RGVTR0tpUk1ZbzBOTWV1SUl3QlhOOWtRalY0a0pkZUlRcWZJRGpiWU9oSGRlQjROS3pUeEdZZUpiR1dsUzloYzBkWXV3RlRKb2Y3OV9MbktkYnlwZHhiY3A1QU9IMi1GdjJ3UzVSdUh0NUpPZjAwbTJRbVpTcUZYdw?oc=5",
+       "publisher": "FanDuel",
+       "created": "2026-11-29T20:52:26+00:00"
       },
       {
-       "title": "Navy Midshipmen at Charlotte 49ers - NCAAF Game Summary - Nov 28, 2026",
-       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOal9CQUZVZ3Q0RURjZWZkS2hPWEhlOFVLU25fUDFyZjU0WlNfSmt2MEpZXzJnM3B3amFxWk9WdGE1enpJNW1RdlZLUGE1T0NmS3VOT3JVYTdjTUVRbFRTMnMzREJvSlFNOVNoc1VkS2NIOTRvcXNOaF82c2ZJV3VDcHEwWmY0cE1QQ2NQZG1sNU04OFp0YVpEWDRKRlFteFJFSjViSFN2SXNRLXlDT1ZpQjhfMjY1U1VZRi1rTGlmNVNYcWw0WVYyc2k1VXV6VERyQkZPWU01MXRtTzFmUFM3Qjc5emh5cFV2MnQyV1Q5NzdPNVFE?oc=5",
-       "publisher": "USA Today",
-       "created": "2026-11-28T20:23:24+00:00"
+       "title": "Photos: Seahawks visit 49ers",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAxY2ZfY1JiMk5CYldFLXp3SnhTNWFHZEppclNYRFBhS2NjbUJkdzJVS204aUVualpNRDFneUliWTlmZWZVZzRoYjlTUFAyWk0xdGJndzhSWk50SmhYZDFBcjROang5MzYwNjFmMnFkN0owZjhIUlB0c2VhYjJSdw?oc=5",
+       "publisher": "The Seattle Times",
+       "created": "2026-11-29T20:50:34+00:00"
       }
      ]
     },
     {
      "name": "Seahawks",
      "errors": [
-      "r/Seahawks: HTTP Error 404: Not Found"
+      "r/Seahawks: HTTP Error 429: Too Many Requests"
      ],
      "record": "6-4",
      "standing": "3rd in NFC West",
@@ -199,29 +199,29 @@
      },
      "headlines": [
       {
-       "title": "Seahawks DT Byron Murphy will double up sacks total after bye week",
-       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPbDd3ODJ1VmRqSE42dFo3ejBjUV9TeVNxZDIyX2syX2F5RWVtX1ZUUEZJT2MwWVJjREU4Rzg4V0tQMDlvdzluNlUxNV85Y3hqZmlidzlNb3V1aVRnMGduS2hpM3hCT3FKdUFOZm1nODI2aUhvYmRaZ2g0VWp2RmJybmZTcXNoYkVFS25YYXUtb3UtVFBXaFV6STFMaVlsaXl0ZDN0eW9ZYzR3bWJuNEFNNl8ydUs0aG1Ic1JUMHljNVYwRFdsOTd3SmdMS1RicGFtd2xoVFRGR2xLNjdiN3Z1LXJTZXRlek9wWDdRWXV3c2l6YnhGOER2X0NaQU5DbUcydlFnb0NR?oc=5",
-       "publisher": "Central Oregon Daily",
-       "created": "2026-11-28T20:31:08+00:00"
+       "title": "𝚆𝙰𝚃𝙲𝙷 San Francisco 49ers vs. Seattle Seahawks 𝐋𝐈𝐕𝐄 Ｓｔｒｅａｍ Ｆｒｅｅ ＯＮ Ｔｖ Ｃｈａｎｎｅｌ!NFL",
+       "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNLW1qZENJQ29FRTFJaFMxdnotRS1HU0ZmdWg4ZF9Fa0J4d056Z2tGSXBfNk1Ma1ItTDdaeGl6cnFLRUNWaDNWMWg3cUpKUVJVZUM0RWlTem9BMzNMSEY4czREZ1RvckkyRUJMTGV1V3VqZUk5N3ZsWHBKZ1ZtYXVub0Y4bl9RbjB4YWVpNk1aVlplaDRBcUFDS21CRXdVSWdZRnE3LVB4d2lMVUlpRTcyNE9HOG11a3VEYU84ZlNQSDhQMjZMSVg5NFgzQ3RVb0I1YlhBYUhLLXJMcXg5NTBhTGRhRFM5NDJhV2Z6OXFhcFZoQUduNWlLNkxWZmhfa0o4ZUdUVzEyZmw3bkJIbHRCdC1QSW1qTDdIMGhQXzJ0MDVfVy1idVQ1d3h2SG84ZUVKdGltYktYNnBkMkY4WndjZmxsRnRDaU5rQmRjXw?oc=5",
+       "publisher": "The Stute",
+       "created": "2026-11-29T21:01:36+00:00"
       },
       {
-       "title": "Experts update final Seahawks vs. 49ers prediction, odds and picks for NFL Week 12",
-       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbjhGR3dHN3ZHYzNLdzU5NlVKOThTY0wzXzNfTzBFcmIxdExYaHVfNjV6TFVWTkZiWVdVc21uSml0a0Qtd0d2eVhaX0JmbDl6Wk5DOVhoYmlodEpYd1h6NHdiOWhtY0twMXNZZW42VzFfem40ZVpUenMzVG9UcDVuNUcwbG1KSFVqTzVVdDZHN0JRQmZ2b09HRVJRdG1HcHhnVXRxbTdJSlJ6ckY2OGVKM244V0NmVl9jb0dGaDVncGFFbFpKRmJF?oc=5",
-       "publisher": "OregonLive.com",
-       "created": "2026-11-28T20:00:00+00:00"
+       "title": "Seahawks vs. 49ers odds and predictions: Seattle priced at 51% with Brock Purdy out",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTEVheExCWkVlTGxpSWFHUldZdTJPSENEMTNldjRRNUszOXNudVNTNHBjUHBiV1haVW9yTmhhVFNvSGR6ZXg5OThPR3dhbUx2alNmTGl2RmItajNyTHluZU5XbXk0Nkp2T2JIRHBuNjFNaE5XZFhPbDZXRFR3NksxM0JnN1F4ckt4M3FNeHNpZ0MyT2V2UzFsOW14VU5CemI4VkpSRXJLNmk5dw?oc=5",
+       "publisher": "Kalshi News",
+       "created": "2026-11-29T21:01:16+00:00"
       },
       {
-       "title": "Seahawks have reason to pursue star FA EDGE before season's end",
-       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZjR6R1FCZWJyUlFHUFBSNVYzNE94Zmgwa3h0Qlp4cXd3Z2NIeVFBUlo2WERna09TY09CbndZc1Z1TmFnSW9OZFlMTkpuT25mSnlqcnZxRXVRZnBxeFM3a1ZVVlBpNVdNTWlrV1BPN2JUbWxMemFhV2hUWEs0UEE0Yk9uQ29VcDQ5N1c0?oc=5",
-       "publisher": "Yahoo Sports",
-       "created": "2026-11-28T19:53:36+00:00"
+       "title": "49ers-Seahawks live discussion: A rare defensive slugfest at Levi’s Stadium?",
+       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeklRVUprRDN3elNaRHpKaDhQZGdUS2RYNWJNcGZ4S3RMTHB5enR6UmZvZVRiOEdqcGt3VEQyM3JRZ3ZWOEFFSDlKdFQwc1FLVjNnU2Ytamh5N1N3YVBFWHVVNjhfUGhVOXdraHRaRjROQ3hUTUFyaVRHMzZuRWZVMXZQVGdvTUw3cHRsMWNiRUlSamx3U2dwUVo3dDN5QWxOMkdPRHgwUlNFd3RUQnRCeXIzMUdWeG1vTXI4VTNjUzliTzNYeGdGSnlVdVNiZHZmSE5CTk03WQ?oc=5",
+       "publisher": "Niners Nation",
+       "created": "2026-11-29T21:01:00+00:00"
       }
      ]
     },
     {
      "name": "Mariners",
      "errors": [
-      "r/Mariners: HTTP Error 429: Too Many Requests"
+      "r/Mariners: HTTP Error 404: Not Found"
      ],
      "record": "76-86",
      "standing": "3rd in AL West",
@@ -243,22 +243,22 @@
      },
      "headlines": [
       {
-       "title": "Seattle Mariners Free Agency: Luke Raley Nearing a Deal With Team's American League West Rival",
-       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQUF2ejJoZ29nYkZmVjh4R0tzcTBkajU5b0pqd2IyZjNlT3FOWDlXUjdzTjZjQnNNMXl6RTd4SUsxbnYxR1BYM3VfdUpfdVc3NndBaXlpU1ZDbWJRM2FiRzcxeXgyU09ITE45aVNWS2lPeXFueXAwbzVDVFJkUEVVMDZRNFJCSkdhbVJtTklVRGlwSjRBdDh2UFdKY25QenRpbDFuZlhvWmRHNWx6NDEwY3M5ZkZnYnJDOW9IdlFHUDFoQjUxQ0QxNFFMNUJRWlFFUDRYOGVB?oc=5",
+       "title": "Caption’s LLog: Sunday Photo Caption Contest (11/29/26)",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeTdJX0RCOHMzeDZkWWVjR1dIdjB0bG5ocWMtTGZ5ZHhPTjRrSWhjb0VOblpoS1RUX0FDUW5vbS1CZFFPcFJqNTlqNHJZT1FLUVc1WDVySER0dWpmamF5aGFPMHIwemNYd0RJNEpEc1oxNUZ3MUVjOFNHNmZhZ2Z2eTN4NVFKMEdXWGo1THU3X0hidVdo?oc=5",
+       "publisher": "Yahoo Sports",
+       "created": "2026-11-29T20:23:42+00:00"
+      },
+      {
+       "title": "Jon Heyman on Imanaga's reported deal with Rangers",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM1NzOVR4VG1CS29Ia3VabUhvNThMMjZNVnZaWW10LWducXlhaVlaakpUekp2Ui1vSlFLX1MtY3VIMXduQkdvLTFJbkpWVW1JNzJzMTBoZzJlRE5hNjlmWDZocGZxS1dPY0FVTFUxb1dtMnJ3R0M0NHBOcWI4REFfQTI4a1NpRXNrOS0tMVNB?oc=5",
+       "publisher": "MLB.com",
+       "created": "2026-11-29T19:08:25+00:00"
+      },
+      {
+       "title": "Rangers Sign Raley To One-Year Deal",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU094U3BveEp3a2JrMjlBYk5jRnE0OE8wdHdWcnp5bWo5WHgzSHFISFJnaWNOVW5zTko3Ym83bWVCV3FmSWRfUkVOU3YxRWlLSEtLbVV3RmxQTm1pcUtmQXJiTlZNT3V6ckNMUUdkVkRuOGx6WU9GUThLZVRKN1lQRUE3NHNQczZ6?oc=5",
        "publisher": "roundtable.io",
-       "created": "2026-11-28T20:22:01+00:00"
-      },
-      {
-       "title": "Mariners May Have to Outbid Padres to Win Seiya Suzuki Free Agency Race",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWmdfT0ltNHk4MzRCVjI0dDFtRjZXSE4xSEpsQzEzZlM3c3hXSWc3TEYzeU9lNVlta3JFc1M0TnJpazJyM2xHdXkwOHc0V0RIQWZlMllxcGp1ZEdiYWlMN1lNVk1XYXFTTUJURUM4eHRuOVNqV3k1bTFONVQ5UXpnakFiYzhoeW15LXAtZEJtTDU3amtULXJUQVJiR2IyakpMdmdFbjZhZzYtTVFH?oc=5",
-       "publisher": "Sports Illustrated",
-       "created": "2026-11-28T18:12:16+00:00"
-      },
-      {
-       "title": "Astros Emerge as Ideal Landing Spot for Arozarena",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZmRPandkLUg4ak02b2dOOVdKRkIwQjNSMzd3Ym9SN2lxNTRhb1V4dktKbFZPeFBSeFBBbGhudFlSaXlNUmxmNXFjdlBiSGlNRTRNT1Y3N2l3TldsODVmMHNVd2FPdlc2THlVYmFSSExZa2NXQ0pXalB5blBlSlZhQTQ1LWNCaEFxU21fNnFyX0FPbzkxa3FPMUlB?oc=5",
-       "publisher": "Wisevoter",
-       "created": "2026-11-28T17:03:27+00:00"
+       "created": "2026-11-29T18:54:18+00:00"
       }
      ]
     }
@@ -276,38 +276,44 @@
     {
      "name": "San José State men",
      "errors": [],
-     "record": "4-3",
+     "record": "5-3",
      "standing": "1st in Mountain West",
      "espn_url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/23",
      "last": {
-      "date": "2026-11-24T04:59Z",
+      "date": "2026-11-28T21:00Z",
       "state": "post",
       "completed": true,
       "detail": "Final",
       "home": false,
-      "neutral": true,
-      "opponent": "UC San Diego",
-      "opponent_rank": null,
-      "us": "88",
-      "them": "79",
-      "won": true,
-      "tv": null
-     },
-     "next": {
-      "date": "2026-11-28T21:00Z",
-      "state": "pre",
-      "completed": false,
-      "detail": "11/28 - 4:00 PM EST",
-      "home": false,
       "neutral": false,
       "opponent": "Utah Valley",
+      "opponent_rank": null,
+      "us": "81",
+      "them": "66",
+      "won": true,
+      "tv": "ESPN+"
+     },
+     "next": {
+      "date": "2026-12-06T02:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/5 - 9:00 PM EST",
+      "home": true,
+      "neutral": false,
+      "opponent": "Seattle U",
       "opponent_rank": null,
       "us": null,
       "them": null,
       "won": null,
-      "tv": "ESPN+"
+      "tv": "MW+"
      },
      "headlines": [
+      {
+       "title": "Utah Valley Falls to San Jose State, 81-66",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRGZHaktJcFFEQ2lGdHpwcnNVTnRmQXF6bEF3WXotdHFkQUI5SmRQTVNPRmRwTXNvRWhtRUVuZTQtU1RKaE1LbjZwdmdoQTJYbEdoWkJFWWNkaEZoTkNuX1p0RzN3N0JpcFhtaElMX3o1VlRNNHFUY3dnOWlyREJZaHZzQ0xXYnJ0Ynp3RWRSOGhkaUdrTmdiaTNjaVQ?oc=5",
+       "publisher": "Utah Valley University Athletics",
+       "created": "2026-11-28T23:19:26+00:00"
+      },
       {
        "title": "Men's Basketball Faces UMass On The Road",
        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUkpxZWtCdDhLUngzQk9mQUJ3ZmdGak03UnZrVFJpT0wtNGFpWno5VWtVck42VUlJXzB6bmlIZXo0YWsyNmVxeHl4bExsYWs2YnVBaWF2Q0pjZ0JMb0E0d2ptWjBhMThjSEsxMzMzZ1M4MFpCMXhyNGpRaW9LbVNpZnFrNGQ2bWpkLUdnWFV3Zlg?oc=5",
@@ -315,16 +321,10 @@
        "created": "2026-11-28T15:30:52+00:00"
       },
       {
-       "title": "Spartans to Play at Utah Valley Saturday Afternoon - SJSU Athletics - Official Athletics Website",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTkpYR1hBdDl2Y1E3alpteTcwY2pobFA5eUNNRFZpY0g1Q2ZXS2gtQnB3SmszalRzTVlBNW9jbTBmOWswazFCM1hQWVdXaG1rYmE1dVhYcnlmUG9kRkRqTDBnWFRneXM4ZlNwT2czV2RiTzVnNzBUaXFaR2VuRVZkSWRHUzRPSGtPSXBxVTY3MVlRS1poa1E?oc=5",
+       "title": "Spartans Earn Largest True Road Win Since 2012 at Utah Valley",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQWVJRnU2ZTBDR3dUUFhTN1hLV2VWSkZWR18zMEwxYlVTWDd2R3hweG02cVpaX0RWQjU5blZ0MnJBMzRJaG9WaWFUOG1kU3dTbV9kZS1GaXRad1AydHZCUVNwOWR6QUE2ZXBCdXFnaHdKWTNSU1pDWEg4bTVZZlhubFFsNWo0dE1GcUZzOUNrdVN3N1ZMS09taGtPVmpLQQ?oc=5",
        "publisher": "San Jose State Spartans",
-       "created": "2026-11-27T20:44:26+00:00"
-      },
-      {
-       "title": "Utah Valley returns home to host San Jose State Saturday afternoon",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbkxWRngzVUVuNE94YkFDcFRjbjNYOV9MSjk3NGtFTkw2MWFsTTNaOUVVQ015QmdIU2RsS0pzSVR5VHFhb1pKVWhRa1E1a1hPT1JJa2tibmFyaFFrVWxkb1N6VFBIQ3BqTDU3Q1lRbk1VS3hTeVRJQS1UYzVKN0EyVlpfWU5nclFjMDkzRVdLcGxtZEZiUXhCQ1BoTXpTUXZQNzNYNmpHVG5jZVhGcUZZUVp1Q1RBZDRvbUcwZFp3?oc=5",
-       "publisher": "Utah Valley University Athletics",
-       "created": "2026-11-27T20:36:17+00:00"
+       "created": "2026-11-28T14:00:00+00:00"
       }
      ]
     },
@@ -350,9 +350,9 @@
      },
      "next": {
       "date": "2026-11-29T21:00Z",
-      "state": "pre",
+      "state": "in",
       "completed": false,
-      "detail": "11/29 - 4:00 PM EST",
+      "detail": "17:51 - 1st",
       "home": true,
       "neutral": false,
       "opponent": "Portland",
@@ -364,108 +364,108 @@
      },
      "headlines": [
       {
-       "title": "Louisville routs No. 9 Tennessee, Miami tops Alabama in ACC men’s basketball roundup",
-       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UeTRFRVA0ZlJMZkhTTE8zMG91QlhxUmc0UHRvRG9uSy1HeVFYSTZvNXlPYlRaMm91NFk3QXhkQWlrWFdpVEMwekF6NUlJclBjaC15TUhQS3FraVVpakY3MTBVX0xyQVNSeVE4dWIzaw?oc=5",
-       "publisher": "ACC Sports Journal",
-       "created": "2026-11-28T06:42:50+00:00"
+       "title": "December 2, 2026: Stanford vs Auburn Women's College Basketball Prediction Market",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVG9yNXlpLXVSbWkyb3BRdGxvVFk0ejhTYXM3azZCckZadXl5WGgyWHpQQXNueE0xN3dGUmE0NUhLdjBsaDNpZFJxNlQzSHl3b0dBQUM0ZXFHUzhLbTV5TUJwaGc2LW5RYkVMNDlWZlcycWNCcFNGSVh6MWYyLW0xWkpMNUNBdVdMLU1fYlNwak5XWjFHZFdjOFZVTGhwci1BampyUnF1dEloRG5HdmxiMQ?oc=5",
+       "publisher": "Robinhood",
+       "created": "2026-11-29T02:58:11+00:00"
       },
       {
-       "title": "Julius Price Scored 31 and Still Lost. What That Says About Stanford's Freshman Guard",
-       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQlc5aHR4UU9hQWU2S29oa3Nzd2VJSHFCUEd6S1ozeGMyVEctSmZuRkktTkpmYkdyVjJDV3FzdzJSb0JTRUhXbUpzQUJBUmlDNHZpLU91Rnd4Tlg5S1ZkcjNBa3hvYWhsQ1Y5aXZiSGdSbTRkc3l1Njl5YXgzSVgydXgyNEt6ZHpSUXd5NU9aaWlxLXNUeS1fUlE0end1N0hVX19kOVZYaWEteDI0TXQzNWhWVTRpZ2g0Vk05QnNxM0NMM0J2OXVja1JB?oc=5",
-       "publisher": "roundtable.io",
-       "created": "2026-11-28T06:37:09+00:00"
+       "title": "Pilots Visit Stanford and UC Davis",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaXZaRHdEMmlvYzljaTBMZDhOMk1WeXJyOHlEeUdCYm9lNDVzVVh1UjBBSXBTdER0Q05Ha1hCVlNwaGM1aVhaakRBT0JxT1piUDVNNmxOUFZoODRDTF9hRFp1QXIwYjh1cFFCV3JXM1JQMWdjZUpWckNqQ0JyeW40bUpWN28xenhnT0NiVm5sdmY1R1Y4SlRiS0ozTW95NHc?oc=5",
+       "publisher": "University of Portland Athletics",
+       "created": "2026-11-29T02:18:09+00:00"
       },
       {
-       "title": "Men's Basketball Returns Home to Host Portland",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUnliVm1MVWp4UTFGNWRPNUlOYW15RkFVeHY5WHl0STBzRURUcnJvb0pZSHIxWTFIelVqOGNPZldacWZsTXptM3VIQTFjeXlTZFJ5Y1h2Umh0TWRBUUg1WXM3eGVWb050N1RmcWlNYlJlZlFoRXRnbzdwd3QxWWhxMzVJNFRTV1M4bVpzQg?oc=5",
+       "title": "Highlights: Stanford Football vs. SMU (11/28/26)",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcTVCRl9mcmFsb1hoNjhBNjN2eVBqQjctNzBCUjBUT1YzbWZBN0J1XzBiMVNCRDlkR3djTmJIRVhNbEZYYTY3aGFZbkRzVlpxOV9KWVZZZXE1by04eWRLckZkek52Q3ZQX2NPTTVMTXlYMlZpbzNQeDFXOTBXOUhDOGJuUTlSRVhf?oc=5",
        "publisher": "Stanford Cardinal",
-       "created": "2026-11-28T03:18:40+00:00"
+       "created": "2026-11-29T01:59:28+00:00"
       }
      ]
     },
     {
      "name": "Stanford women",
      "errors": [],
-     "record": "4-4",
+     "record": "5-4",
      "standing": "1st in ACC",
      "espn_url": "https://www.espn.com/womens-college-basketball/team/schedule/_/id/24",
      "last": {
-      "date": "2026-11-28T00:30Z",
+      "date": "2026-11-29T00:30Z",
       "state": "post",
       "completed": true,
       "detail": "Final",
       "home": true,
       "neutral": true,
-      "opponent": "Columbia",
+      "opponent": "San Diego St",
       "opponent_rank": null,
-      "us": "45",
-      "them": "68",
-      "won": false,
+      "us": "55",
+      "them": "51",
+      "won": true,
       "tv": null
      },
      "next": {
-      "date": "2026-11-29T00:30Z",
+      "date": "2026-11-29T21:00Z",
       "state": "pre",
       "completed": false,
-      "detail": "11/28 - 7:30 PM EST",
-      "home": true,
-      "neutral": true,
-      "opponent": "San Diego St",
+      "detail": "11/29 - 4:00 PM EST",
+      "home": false,
+      "neutral": false,
+      "opponent": "Hawai'i",
       "opponent_rank": null,
       "us": null,
       "them": null,
       "won": null,
-      "tv": null
+      "tv": "MW+"
      },
      "headlines": [
       {
-       "title": "Hailee Swain Can't Do It Alone: Stanford's Three-Game Skid Exposes Thin Roster",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3lqN0ZCNk5HY2tQM0MzT1Y1UFN3WTJ2N29SRUMxM0Nmd3dWbTJlRU42WUh5ckNRc3JTRXZfbzVXd1Z4OVRXeEh4czFMV1lYS08xc1JiY3dOUXBzOWlLemN3RjM2Vlk3THpWb2JnSnhvOG5TWGVtVEZ1SXcyR0RHRmdFZ3NTTktaSUFPMW5WSzl0V1dUeDBlQ2V6cnlPeERpLWxOdERpRFc0TE90SHNqOER6a2p1VUpTWVUzaHc5TQ?oc=5",
-       "publisher": "roundtable.io",
-       "created": "2026-11-28T18:24:11+00:00"
+       "title": "How to Watch Hawaii Rainbow Wahine vs. Stanford Cardinal Women's Basketball: Live Stream or on TV",
+       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaU91UzlWUFo4MEFDU1ZMQXFpV3p3MG5vRHBNTXptaEI2a0lGenNwbFJ6ZlduaGJ6YUNFa0tkb2hhXzBtQ01tNGo3OUFsNmlVVjJoZExIQUhxcVUxLXdXbnBESWI0NDlIRGQ2eW5pX2R5bFlwWXlyZ05oTHZwaXAtZmNGamZNQ2lYdjl2TnBPWUZyajd3VUNncEY2bUoxZTB4UnpDYmdlNzVodHJDd0tyeDBuT3A5dWQ4NUVLSFFhdy16RnN4RUlVbERrNlA2Vkl1aUtlZHBJV3lvR0huNWVPX2xCNHY?oc=5",
+       "publisher": "Bleacher Nation",
+       "created": "2026-11-29T10:24:48+00:00"
       },
       {
-       "title": "Women's Soccer Round of 16: ACC Clashes Set in NCAA Tournament",
-       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BaFQ1RG1yZlNHeEZITTNuYmFORC1ZMnlpUXNlTjNUeTQtMlQwbFJ0WHR1d1BsMzU0SnZrMkhDMm11OVN0enhnenpjZ2RPUV9oMnpocHdSUEFycndSa3FlcWJKai1wa1htMHdwaUFxY21udVo3amJpVkVLNGU2RXc?oc=5",
+       "title": "Stanford rallies from 12 down to beat SMU 35-34 on Davis Warren’s late touchdown pass",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4RHlkSDFRRlN5MDdKNlktZjVwYXFqaGhhWklWYnk2SkUwUUpfZkcwTEhMaU1CT3V2bjV1RUZWWHJhTHZmYnNrWWVscEFpLU9TSkViQnZsVmZia1lBeF9yX0NHZGJJMFFZeDAxV1NtT1VoZw?oc=5",
        "publisher": "ACC Sports Journal",
-       "created": "2026-11-28T06:42:50+00:00"
+       "created": "2026-11-29T06:42:50+00:00"
       },
       {
-       "title": "Stanford Women’s Basketball Disaster Calls for Kate Paye Firing",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ0psTEh2ZWtvZ0JaeF9aaXZRamZId09taXdLZ3BWZGt2YmY0Z3ZwSENBVGN4OGZVcWRra1l3aDh4TExzcEluQXVYdG5BbDRmdXU0ZUlhX0ZwUDRwT1l4RFAwUkZLOC10SW1McjVaeHRBbXl2UFdzQ2otZ0NfUVRvck8xZS03YkdlY3pibDh4dzhMVEpZQjkwaUN0b0lNUVFsRG9qNGVGbnZtWFRueFNF?oc=5",
-       "publisher": "Heavy.com",
-       "created": "2026-11-28T05:16:51+00:00"
+       "title": "Stanford’s Disastrous Start Puts Kate Paye’s Job in Jeopardy",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE52enFBTVVkMW9nb1dPdXEtc0tyU1VZeU9zRXNvWktJMXVuTmNPdnhsM1hFZEZ1WkFQdXpfM2ZUc1VLaDRlY2ZYcGRibS1aSHZzYTJZ?oc=5",
+       "publisher": "شبكة تواصل الإخبارية",
+       "created": "2026-11-29T02:05:48+00:00"
       }
      ]
     },
     {
      "name": "Santa Clara men",
      "errors": [],
-     "record": "6-2",
+     "record": "7-2",
      "standing": "1st in WCC",
      "espn_url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/2541",
      "last": {
-      "date": "2026-11-25T00:00Z",
+      "date": "2026-11-29T00:00Z",
       "state": "post",
       "completed": true,
       "detail": "Final",
-      "home": false,
-      "neutral": true,
-      "opponent": "Nevada",
-      "opponent_rank": null,
-      "us": "66",
-      "them": "85",
-      "won": false,
-      "tv": "CBSSN"
-     },
-     "next": {
-      "date": "2026-11-29T00:00Z",
-      "state": "pre",
-      "completed": false,
-      "detail": "11/28 - 7:00 PM EST",
       "home": true,
       "neutral": false,
       "opponent": "Utah Tech",
+      "opponent_rank": null,
+      "us": "79",
+      "them": "52",
+      "won": true,
+      "tv": "ESPN+"
+     },
+     "next": {
+      "date": "2026-12-03T03:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/2 - 10:00 PM EST",
+      "home": true,
+      "neutral": false,
+      "opponent": "Fresno St",
       "opponent_rank": null,
       "us": null,
       "them": null,
@@ -474,22 +474,22 @@
      },
      "headlines": [
       {
-       "title": "Lady Raiders Set for Showdown Against Santa Clara",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR0RpMDBlUTVpcV9tUjZWaFhyb2lHdHF4cjRTV1d2LU9lTE5TMVFZYUVYelFHdkVzUVhVbWVjQ1FDMXZsQkxqTTFaaGVKSU9WOTNIdzBLdGt1R3hKUHZqeFNLOExKbld5c0loZjhQaWtEQkJWVmtpbEZPM01FQTJIMmJ3ZnlzaE1rYkZfQ3lZOVhWS2VFa0JrcDhJbWxOZmRtWlNnbUhkRGg?oc=5",
+       "title": "Lady Raiders Fall Just Short in Paradise Jam Finale",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHE2Qk1nenNKRjREcEZhYmc1RGhhY0tSaFVhNnVNQ1BJMjNvNkZqa0FhajlnTG9NNFVxUlFnOWN0MVcwYjI3UHFxUFFBNVR2UWVCNDVCaTFHU0RzdWthTnZ5UWxMVGxBUG9hd1FQZzVPWjhDcUp6WGxpU0J1aTU1WWZ6b3lWWDBWaTFsckFfbUo0UFpJMzZrZmJ0Z3dOZ3lGOW5QcEdyZWpMdlU?oc=5",
        "publisher": "Texas Tech Red Raiders",
-       "created": "2026-11-28T03:17:17+00:00"
+       "created": "2026-11-29T18:04:40+00:00"
       },
       {
-       "title": "Nevada returns home to host Cal Poly Humboldt",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ3pEZjVmUGhFYzVuazlvQmhONkNUTkYwcDFLYjdXZGgwYWIzd2VDLVpMdTJFQmRodFVMbGdHZjhOZkRHSUtMWURXT3lrZUN4WlRTUWpha2VNR05iY0tfTnF2S3hEdWVOT3ZMbURZSGQtM0owekl1ZzU4MUhDclE3SGk1ZTBBMnFFbzNLVDdxaW9yOHJqS2lEQXpybUVyTUpmbi01ajA1b1c2dzlpX3c?oc=5",
-       "publisher": "University of Nevada Athletics",
-       "created": "2026-11-28T00:24:01+00:00"
+       "title": "Boise State vs. North Dakota State @ Snake River Invitational - Broncos All-Access - Powered by SIDEARM Showcase",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE45QmxOaUNkTWZsVGZSVHJCZmEwWWxLN3VsNXF2RkEtQWhVcmdlNDVqRGFtWTB3RVd4Tlo4aHI0TVJucVVsSGhBUmlrTXpnUUlsTHVWcnY2QzNyaUktOGc?oc=5",
+       "publisher": "Boise State University Athletics",
+       "created": "2026-11-29T12:24:45+00:00"
       },
       {
-       "title": "Women's Basketball Beats Xavier at Paradise Jam",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRTNZQmFHVVNRaUY3bnZyLThDYWVJaTZybEZmdUs2dUZLME43cTdBTXBKMnhyWW1VbURjU21OM2lYWjB2cnFHczlFRXFjUFI4RG83cDA1c3lGZnIyanhFWjVtVzFxMjJLM3l5WkEwd1IyZGdtN3VNY0x6Z2tYMllFeWFETWFEU1NTRXBtVVVYOFRNbmktemQyY2lCdFA4Zw?oc=5",
-       "publisher": "Santa Clara Broncos",
-       "created": "2026-11-27T03:40:07+00:00"
+       "title": "Basketball: Blue Raider Men Roll, Lady Raiders Fall in Saturday Court Action",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOEk5RTFTNjBfMlNzYllvMGtIaVdGcWk3MFBteVZyVVBDczRuMnJqNU5lNlp4M3FSNGVtR3BnaUVJNGhVTWpkRG9aMms2aEgxR3JudncxTll5OWR0aFBxcnpoUXZBaDR5UEVXd0V1MUlBM2ZZSVJ2UzlLRDVpWFFFSWF6aWEzRGdmR0xwT3J0TmNrVlRNTThOZUN6TWctcDJhQVNzYzNVWHlDNEZZMEpJSmxtNGNSZ9IBuwFBVV95cUxPSDFoeUFETkVwYVhCb3dUS2RWQ0RmZU80LU5Hak9SeDJ4R3p4Z1htTk9qWWdTWnhSeDRJeTFzYU1fOXA0RGJwSVFTeUlVQlNBdXBUSDA5NDdnRkVrd3JtWjRTUnhhVkRReGp1RjJlOUV3d05ZRE8zSHdEZ2c2aFZUZHdOQ1dHTkdURnZEcnF3Nmo1dEdsVWpYanF1dDE3OG9yZDg2b3ZYRlY2T3NTMzhXeWp1MTBzNVhKZFJv?oc=5",
+       "publisher": "WGNS Radio",
+       "created": "2026-11-29T07:07:14+00:00"
       }
      ]
     },
@@ -529,77 +529,77 @@
      },
      "headlines": [
       {
-       "title": "Dawg Hoops Hosts Norfolk State Sunday As Big Ten Play Looms",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSVYzWVBKcE9fNUZES3hscWpJeTRfNlk5MERfQV9fajRaYnJ0eXpxVFVrNzJGM0pNeEltTXhtanIyUml5dHdZbkUydnZMZFlZSGZ2bTRvem1iTS1MQ0xHUXVCYkhmVUJwRVlCR1p2dXl1Unk5VjBwSG93RHl1WlFtRW5xcEstWDA5dG1BS0pZLWw5VjZsS19rS3Fjdm1iRjBkOTBYWlB4anI4d2ljcmVyZjh5SQ?oc=5",
-       "publisher": "University of Washington Athletics",
-       "created": "2026-11-28T20:18:12+00:00"
+       "title": "Oregon football drops in rankings after loss to Washington",
+       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQS3Z0UEJWaHc1cHBzWWIyWnNzbEs1TTFXaG9iSWZ6Nll3cDhoUVV2em85RHhYMjNHcjQ1SlFQOU42dnVHWWgxMHRzcEcySU9Za0U5Wm9rUjBhT1hfMFB1SjdQVHJjWHRDZ1hoajNYMXJEMnN2UVJRVEU0VUwzVHdSRWxwaUVQOVNPdzJjVHhSQmUxY2pmNUJWSllVZ2FjaGxSWkhMejh5OFlWV2dDamRCdXpFVVZxaHBmenRKVEgteEdZNElwbUFSMURHQjJHdGc5b1V5UVEweS1jMHlDN3Fha0VwaEdHNjVrNUlYekx0VQ?oc=5",
+       "publisher": "The Register-Guard",
+       "created": "2026-11-29T18:35:00+00:00"
       },
       {
-       "title": "UW MBB: Takeaways From Washington Huskies' Performance in Maui Invitational",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOXzRtRzRTUVlud2tjNEc3VzlMRzBPalBkQ25TOFpzNTVMNU9sNUlwMHVlQ3BEdzgtOWUwMnFTYVBVQjJadjRnYzFtNWhrRkd0eWZtdE5ZdVJrTFdua0xMSm9qUVNtLTJsWTBHaUFZb01YMHRfMmlqS3ZjTUtzZVRyV3MyMUVxU0dCTHpETHg3NDlfa3UyeUVocjRsM3gwTlRGaFBiemNWNUN5Undo?oc=5",
+       "title": "Watch Norfolk State vs Washington Live Today: Streaming, TV Channel & Start Time (Nov 29, 2026) - CBB",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM1RPX3JiTHBzeVloNFYzLUZDN21IdHVNUDRVXy1YYTh3aUEwcmw4dHhpajRMNndhbVhmOVJBMDVJcFVHdEJBQmplQmdSZXkwOWhHcWZVQVI0Sm9ldmhwOG40Z2UzYVFjdHlQZlY3VUk1YlU2VDZGS2pVTGlaTnd5N3drOFBVLTFTczExb3pUdmxRdGlhbzIxWFNfakVfUnV5X05Nek15eFhKX0UxbmpyRlFwNnN1bVEycUtCYU1yQ1N3bG82Z1VJ?oc=5",
+       "publisher": "FOX One",
+       "created": "2026-11-29T17:11:09+00:00"
+      },
+      {
+       "title": "Where to watch Indiana vs. Washington men's soccer: Time, TV channel, live stream for NCAA tournament game",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQXBhZ21zeU4yYm9YZ25XWXNyQzZ2WDVoUFBWNFBLS202VTUzaG1EYmVpNThKNGplWjY2djNXMmdhdWUxZEwyT0RKX18zSUVmS3pNUWkxMmNUMGF5LVNUQ0I4cFhLblUwRlVHTFdPOVh2SnhzU2Y5eWdfRHM3UWR2TXY4T1ZuYUY2dmpHdkdzcXJhVnM?oc=5",
        "publisher": "Yahoo Sports",
-       "created": "2026-11-28T09:01:04+00:00"
-      },
-      {
-       "title": "How Mark Pope's inexplicable overtime coaching blunders doomed Kentucky in rock-bottom loss to Wichita State",
-       "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQTURvNHRBRU5pdld6QnJyZnhHRWUzUE9UeWE0NjFsQ19YWTIzT3dhd0c1bFdwaHotSnBETnJXb0kxTVp2UDFScVlLeXJXbTZmbEJkRTlQY01PTW9rTE4tSWg5QjZYVzRJcXdqMjVBb2lJOEN5MmVxb3I0WTAtdlRJNGwzbzc2Ql9WZk5STGJNVlpwQmRuajQtdmRXbUhEYUd0aWVUMU5BSHFldlNLNXpLTkNrYWJ3a2ljNWdtOFVlb28yNmJidXlVYzUtWDBGNEl6SDhyWEVjS19QbXd3bm52Qmg4Rld1NzNfR2hkUmpHeEJPOUxqWTNCQmhXWG9ZcV9PT0FheGw2ejZ3dW0tNzllVTItVS1FRE1VTFVVbQ?oc=5",
-       "publisher": "thepress.net",
-       "created": "2026-11-28T06:10:43+00:00"
+       "created": "2026-11-29T10:20:02+00:00"
       }
      ]
     },
     {
      "name": "Washington women",
      "errors": [],
-     "record": "7-0",
+     "record": "8-0",
      "standing": "1st in Big Ten",
      "espn_url": "https://www.espn.com/womens-college-basketball/team/schedule/_/id/264",
      "last": {
-      "date": "2026-11-27T18:30Z",
+      "date": "2026-11-29T18:00Z",
       "state": "post",
       "completed": true,
       "detail": "Final",
-      "home": false,
-      "neutral": true,
-      "opponent": "Oklahoma St",
-      "opponent_rank": null,
-      "us": "73",
-      "them": "62",
-      "won": true,
-      "tv": "BDG Sports Live"
-     },
-     "next": {
-      "date": "2026-11-29T18:00Z",
-      "state": "pre",
-      "completed": false,
-      "detail": "11/29 - 1:00 PM EST",
       "home": true,
       "neutral": true,
       "opponent": "UMass",
       "opponent_rank": null,
+      "us": "82",
+      "them": "52",
+      "won": true,
+      "tv": null
+     },
+     "next": {
+      "date": "2026-12-05T23:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/5 - 6:00 PM EST",
+      "home": true,
+      "neutral": false,
+      "opponent": "USC",
+      "opponent_rank": 4,
       "us": null,
       "them": null,
       "won": null,
-      "tv": null
+      "tv": "Peacock"
      },
      "headlines": [
       {
-       "title": "Oregon Ducks Women’s Basketball Loses To Colorado",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcWlJalVZd3pkdjZsSzVCV2doVkk3eUcyOHZyTEpuMU8tZmpYeEFGMTNQcXVLQm1WcXpGZGJ4U19DcjloZFVSVzRNUDkyanZXMDVyR3RfVV83SWxaOVlEbzVkQTAxUXRwbU0yTW96XzZLYjFIRkUwUDZwSllBMUV3MkJia0NhSWxseWxIMm5icXdJNEJjT0o1RzJ5NWZ3ZW54UmQ5VHFsbzZwSENHV1pv?oc=5",
-       "publisher": "Yahoo Sports",
-       "created": "2026-11-28T16:00:00+00:00"
+       "title": "Washington Ends Trip To Florida With Win Over UMass",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTTdYTnJwLWJkcnhmSnE5NWtvczJRZ0NFM09HWmtFNTZSRERHaVJzZm5hM1pTaEFWNWZaM0JRR1VBSE9ydzdhMTRBRmVEMFVPaDRMRlJBY1I0SlV3MU1idF90dlNCWmlEYWxRem1QODI4N09GZlRWRXZVSlB0NjFqdUV6LV9YbGoweEVNN2FHZXRucGNlLUYtQjJxNlZkLTNTWnBocHZjWXZmbEE?oc=5",
+       "publisher": "University of Washington Athletics",
+       "created": "2026-11-29T20:34:24+00:00"
       },
       {
-       "title": "Ex-UW Star Elle Ladine Posts Second Pro Double-Double in Gorzów Win",
-       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPR0w3eWZzVFp2MkI2ZmpiV0x6X24wVkE4M244bVZVdmpRbW8wWXpBcjFEcm9IcUx4WFVWODRuQXJFSmxabFZheHZ6Y1FLclN4Qjh6Wmx5M3pQYVh6eXFsWEhuUkZuMWVtSVVnZ0g4LWFqYldVRFhPemZSNTJjcXpGRXl2MVlkQWU5VzdkYzZaa0F4N09Ra1NBeGJZSUJfRUFGOGowMEh2Y0lWaE9Bd1BjeHBXQXRnYVFoV3BRcjVvTjUwMTdzUVc4VHRuazhJaWNuM0pBdnU2aXppT0xKSnA4TEJvanhMQUxsMXRSRnhsLUNsZm9LMEZpZ0xVRHc5aEhaLW5zdFRTU0ZUcUpzWW1j?oc=5",
+       "title": "No. 16 Washington WBB cruises to 82-52 win over UMass",
+       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQVHdEZGxWTnVicWM3NHVGWHJZVGVNc0d6S0FJMmJ5Rkl2QkFWNFA5ekZQX3h0X1NSa21NcENzcEhCc3N6WkVHeFZoajdzR2RzQ1JKeUU1ZVRla0JKelpZcW1lZmV1UEZQSFlSeFFXMEVzeGttaTFwM2tlN2NaT3ZiOXVUT2luM3lXV1RZZUNlbDJ6NDNWQVc1Q0VHQkRCSHZxQjkxVmZ6ZDNqYlBZTDR3djZfWDVxak9Kd2NJY2VxWkFQNkZiWndJaEJvWExDZ3M3R3RodnFxUTVJdndjdm5MeV9HbmpuMHFuaUk5R1E4bGpRYTBwTzNCc1ZJWU9rSml4?oc=5",
        "publisher": "Huskies Wire",
-       "created": "2026-11-28T15:00:00+00:00"
+       "created": "2026-11-29T20:27:00+00:00"
       },
       {
-       "title": "What channel is Oregon vs. Washington on today? Time, TV, streaming",
-       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQMERYX2RpdnI0QnZuVlpiM2JGSnI2RWRoNzdlMEVHdUN1RnVjbk4teWRNcW1FUFpQenVFUEtfSW5pTUxHczhDLXdzM1kyMHVEbEl5TFlBNWNXUGV0NmRrOVJxV3dGNFItcUZiUXEtWmR1VW1UN3ZROU5MblRHZFE2V3RVSU9DRlNLUnBjZUR1S04zWW14UG4tdmIzQi1kRkVaa3ZUVlFOaWg5NG42elM0QWlmMm5kdUlvOXZPajY5V042RVQwREk0OUpvaEp3S1hQSk81RjM0bXczTThhYnk0LWFDZmpxeGNhYkN0bm5sS1EwTnhWT2dr?oc=5",
-       "publisher": "The Register-Guard",
-       "created": "2026-11-28T13:01:00+00:00"
+       "title": "UMass vs. Washington Women's Basketball Predictions - Nov. 29",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMmdwWDQ2WWh2U2J3aEpnalQ1OXJXb1FNZ1NxZFlGRl9KVnNONHl4ZndNakNpSXlHcFBLNTFvTWU1TldOSFF5RGNJSlJsby1wUnhpUk1pM3hFRXNNYS1oU003Y3hqU1dqV29zWU0xZkdJR2cxM2ZnVkRkcXNlZGpJazg0Vk5JM0lWemcwM0dfVkNlSHRyTm82RWprVGxhVEtkRjV6Uw?oc=5",
+       "publisher": "Sports Radio 93.3 KJR",
+       "created": "2026-11-29T17:52:02+00:00"
       }
      ]
     }
