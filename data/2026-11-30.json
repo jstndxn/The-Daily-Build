@@ -1,0 +1,628 @@
+{
+ "title": "The Daily Build",
+ "motto": "Projects, workflows, small computers and the home teams, collected every morning.",
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T19:20:36.972530-08:00",
+ "timezone": "America/Los_Angeles",
+ "lead_section": "research-papers",
+ "sections": [
+  {
+   "id": "side-projects",
+   "title": "Side Projects",
+   "status": "error",
+   "error": "HTTP Error 404: Not Found",
+   "items": []
+  },
+  {
+   "id": "claude-workflows",
+   "title": "Claude Workflows",
+   "status": "error",
+   "error": "HTTP Error 404: Not Found",
+   "items": []
+  },
+  {
+   "id": "raspberry-pi",
+   "title": "Raspberry Pi",
+   "status": "error",
+   "error": "HTTP Error 429: Too Many Requests",
+   "items": []
+  },
+  {
+   "id": "research-papers",
+   "title": "Research Papers",
+   "type": "papers",
+   "method": "openalex",
+   "tracked": 12,
+   "unmatched": [],
+   "period_days": 7,
+   "source": "New papers from OpenAlex, published in the past 7 days",
+   "status": "ok",
+   "items": [
+    {
+     "work_id": "W7164528628",
+     "title": "Developmental Changes in Children's Production of Line Drawings in Global Contexts: Evidence from Kisumu, Kenya",
+     "url": "https://doi.org/10.1111/desc.70316",
+     "flair": "Judith Fan",
+     "authors": "Rebecca Zhu, Joab Ochieng Arieda, Tabitha Nduku, Zachary Watson and 4 others",
+     "publisher": "Developmental Science",
+     "published": "2026-11-25",
+     "forthcoming": false,
+     "type": "article",
+     "excerpt": "Children growing up in environments with many drawing opportunities improve dramatically at producing recognizable drawings over the course of childhood. Does this same developmental trajectory hold for children growing up in environments with fewer drawing opportunities? We measured children's…",
+     "abstract": "Children growing up in environments with many drawing opportunities improve dramatically at producing recognizable drawings over the course of childhood. Does this same developmental trajectory hold for children growing up in environments with fewer drawing opportunities? We measured children's ability to produce recognizable drawings in a context where children have relatively fewer drawing opportunities and experiences with visual media, specifically Kisumu, Kenya. By leveraging within-context variation in children's drawing experience, we estimated the strength of the association between how often a child draws and how recognizable their drawings are. A preregistered sample of 120 4- to 9-year-olds drew 12 object categories in random order. Children produced more recognizable drawings with age, even after controlling for their tracing abilities. Moreover, younger children with more drawing experience produced more recognizable drawings, even after controlling for tracing ability and other home environment variables. These results suggest commonalities in drawing development across cultures and document the experience-dependence of drawing development in global contexts.",
+     "score": null,
+     "summary": "Researchers asked whether children in a setting with fewer opportunities to draw show the age-related gains in drawing seen elsewhere. In Kisumu, Kenya, they asked 120 children aged 4 to 9 to draw objects and compared how recognizable the drawings were with the children’s ages and drawing experience. Older children made more recognizable drawings, even after accounting for tracing ability, and younger children with more drawing experience also made more recognizable drawings after accounting for tracing ability and other home factors. The findings point to similarities in drawing development across cultures and a link between drawing experience and children’s skill."
+    },
+    {
+     "work_id": "W7239438087",
+     "title": "Peripheral inflammation in adolescence predicts the onset of anxiety and depression in young adulthood through corticostriatal functional connectivity",
+     "url": "https://doi.org/10.1016/j.bbih.2026.101416",
+     "flair": "Ian Gotlib",
+     "authors": "Jessica Phuong Uy, Justin P. Yuan, Yoon Ji Lee, Eugenia Giampetruzzi and 3 others",
+     "publisher": "Brain Behavior & Immunity - Health",
+     "published": "2026-11-25",
+     "forthcoming": false,
+     "type": "article",
+     "excerpt": "Emerging research is implicating neuroimmune processes during adolescence in the development of anxiety and depression; we do not yet understand, however, how these associations unfold over time. Here, we examined prospective links between peripheral inflammation and resting state functional…",
+     "abstract": "Emerging research is implicating neuroimmune processes during adolescence in the development of anxiety and depression; we do not yet understand, however, how these associations unfold over time. Here, we examined prospective links between peripheral inflammation and resting state functional connectivity (RSFC) during adolescence predicting diagnoses of anxiety and/or depression in young adulthood. 64 participants (39 females) completed rs-fMRI scans, diagnostic interviews, and dried blood spot assessments of C-reactive protein (CRP) at baseline (Wave 1 (W1); 13-17 years of age) and two years later (Wave 2 (W2); 15-20 years), and an additional diagnostic interview in young adulthood (Wave 3 (W3); 19-23 years). We conducted high-dimensional mediation analysis to identify patterns of RSFC at W2 that statistically mediated the association between levels of peripheral CRP at W1 and diagnosis status at W3. We found that higher CRP levels at W1 were associated with a higher likelihood of having a diagnosis of anxiety and/or depression at W3 and, further, that this association was mediated by stronger RSFC between the caudate and orbitofrontal cortex at W2. Notably, RSFC of this circuit at W1 was not related to later CRP or diagnoses, and CRP and RSFC were not associated concurrently. Thus, elevated systemic inflammation in mid-adolescence increases adolescents’ risk for anxiety and depression in young adulthood through altered corticostriatal circuitry.",
+     "score": null,
+     "summary": "Researchers asked whether inflammation during adolescence is linked to later anxiety or depression, and whether brain connectivity helps explain that link. They followed 64 participants, measuring a blood marker of inflammation and brain connectivity in adolescence, then assessing diagnoses in young adulthood. Higher inflammation at the first assessment was associated with a greater likelihood of a later diagnosis, and stronger connectivity between two brain regions at the next assessment statistically accounted for that association."
+    }
+   ]
+  },
+  {
+   "id": "pro-sports",
+   "title": "Pro Sports",
+   "type": "sports",
+   "teams": [
+    {
+     "name": "Giants",
+     "errors": [
+      "r/SFGiants: HTTP Error 404: Not Found"
+     ],
+     "record": "65-97",
+     "standing": "4th in NL West",
+     "espn_url": "https://www.espn.com/mlb/team/schedule/_/name/sf",
+     "last": null,
+     "next": {
+      "date": "2027-03-25T04:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "TBD",
+      "home": true,
+      "neutral": false,
+      "opponent": "Rockies",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "MLB.TV"
+     },
+     "headlines": [
+      {
+       "title": "Giants Have Discussed Rafael Devers Trade With Multiple Teams",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQXNVNE8wajBDclBHN2JEUU9EY3V6WWFMSllZRW0tLWRWN3hGLUdxbklNemdEWlJacUtreWh4TTdCOFNEaE51Tk5nVEZ4WGNfSTdBZXlIc1BXdXpBMHZ2cXlybWR3VldfRE5HZXc3MW1YUER1eENIOVhySWwxck13b0d2bU1mdzJGR283RlBCZ1J4ZUZHc2hnS3prQk1nYXJoRF9lU0tR?oc=5",
+       "publisher": "RealGM",
+       "created": "2026-12-01T02:43:32+00:00"
+      },
+      {
+       "title": "Rafael Devers Trade Rumors: 5 Possible Landing Spots in MLB",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaHlWTi1WLTR0RnUzMlRpd2N1dUhzOW5wOG81SmV2cTkzLUgzVVpUSkthZF9vVjJmM0w5SlJKa2xXVjRXemNENFRBUGFZNno2R243N1NPV1BxeDhyZjJXVHFGMFpwLXhFbExpVW5xazh4b3kzdXhqdVBMR2pSLThyYW8zQmtzSUJZLTlPa0xYRG96d182T3dZ?oc=5",
+       "publisher": "BVM Sports",
+       "created": "2026-12-01T02:28:56+00:00"
+      },
+      {
+       "title": "This SF Giants-Padres mock trade ships Rafael Devers to San Diego and starts the rebuild",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYUFFSDVkcExYeXpQNEJHQ0ZzQWFxekdzSElaNkhXQWZMVXRfV25GYVV3UmxDUnBaWmctR2FvQ2E1VFJoWmZNenRacFMycG11VWtPaGN2VmE4Qjd3bmI1aElBRWxWY3JvQU92bHFpRGtpRjQ1WTI4TDZtNjdZZ0owcjJSelpNOWdUMkdObmJxTGNITGRBWHh6LUx4Q2tkRzV5NVVpTE05bllyOGYzcmlybWs3ZWh4YWtE?oc=5",
+       "publisher": "Around the Foghorn",
+       "created": "2026-12-01T02:13:00+00:00"
+      }
+     ]
+    },
+    {
+     "name": "49ers",
+     "errors": [
+      "r/49ers: HTTP Error 429: Too Many Requests"
+     ],
+     "record": "10-1",
+     "standing": "1st in NFC West",
+     "espn_url": "https://www.espn.com/nfl/team/schedule/_/name/sf",
+     "last": {
+      "date": "2026-11-29T21:25Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": true,
+      "neutral": false,
+      "opponent": "Seahawks",
+      "opponent_rank": null,
+      "us": "20",
+      "them": "17",
+      "won": true,
+      "tv": "Fox"
+     },
+     "next": {
+      "date": "2026-12-06T18:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/6 - 1:00 PM EST",
+      "home": false,
+      "neutral": false,
+      "opponent": "Giants",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "Fox"
+     },
+     "headlines": [
+      {
+       "title": "49ers’ game review: Mike Evans vs. Josh Jobe? Mike Macdonald was wrong again",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMndyOW53OS1VR1VKNDU3TVk4eHVpYVVXUWpnMHR0ZUhQaFFyR25ZbDNGSktLQW5XUjFSMmxVdFFMTlRLRnlvREJTWnhjZ1dHSVVCSk9WSkotZjBHNy1DUnhJWFJ4VnpVS0dlVGs1a3ljQmV4Q3ZKbXNXNWIta2psTTVUb2RpWWtuLTR3WEp2Y3dudmhwZ3hnOF9raXBhV2pYQU9nT3lB?oc=5",
+       "publisher": "San Francisco Chronicle",
+       "created": "2026-12-01T03:07:39+00:00"
+      },
+      {
+       "title": "49ers vs. Giants Opening Odds for NFL Week 13: San Francisco Favored on Road",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeDZuYlgxUHBzMVJ4M2NyblRnMlRvd2NuNUZuZC1Rdlp6ZnJzV0VaZnhxMkplenJFLXpEZ3BzYktHeGwweTF5U2NMV0ZzQzhhaXdTZlFoZ0ozTk9XUWZZNmhtdUlQVldGNzR1dzFfa2NQRTNYd00zVnVsR3JXTVhNQ20xdVpSSnlXNk5kMUNnTlRqWTNyaW43c3J0akxWbmhnYkJGSFFaWnAyQ295WlhQaEFEcWg?oc=5",
+       "publisher": "Sports Illustrated",
+       "created": "2026-12-01T02:57:31+00:00"
+      },
+      {
+       "title": "NFL standings: San Francisco 49ers deal crushing blow to Seattle Seahawks",
+       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbWdaVmtpQnY4OHZtYnZWQ29BdVdWOVVCT2ZmNU1VV2lLYk92TUtRa1d5SUpKZkRVN1gxSXFiTmFmLWRCd0FSWVpGd2FCYTI0YmpYVGw3VVJ4SVFxYjZPdDN5ZkJqQVl5NUZYNG43TFg5UUx4dHFKa25MNjVEQUtzUUZXZzBQRHFuN1BNWmdoQXBUMzdSNHhYajZES0wtbS1VSGZLeFRUWXZ3ampxdzJPWWJkRWZ2dC0yTURNbzlwUTU2VTBuYS1ZNUFodi0wRWhzNGs0QmduelFvVHc2NnFVSVAzODRrdm1nQ0E?oc=5",
+       "publisher": "USA Today",
+       "created": "2026-12-01T02:53:00+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Seahawks",
+     "errors": [
+      "r/Seahawks: HTTP Error 404: Not Found"
+     ],
+     "record": "6-5",
+     "standing": "3rd in NFC West",
+     "espn_url": "https://www.espn.com/nfl/team/schedule/_/name/sea",
+     "last": {
+      "date": "2026-11-29T21:25Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": false,
+      "neutral": false,
+      "opponent": "49ers",
+      "opponent_rank": null,
+      "us": "17",
+      "them": "20",
+      "won": false,
+      "tv": "Fox"
+     },
+     "next": {
+      "date": "2026-12-08T01:15Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/7 - 8:15 PM EST",
+      "home": true,
+      "neutral": false,
+      "opponent": "Cowboys",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "ESPN"
+     },
+     "headlines": [
+      {
+       "title": "NFL standings: San Francisco 49ers deal crushing blow to Seattle Seahawks",
+       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbWdaVmtpQnY4OHZtYnZWQ29BdVdWOVVCT2ZmNU1VV2lLYk92TUtRa1d5SUpKZkRVN1gxSXFiTmFmLWRCd0FSWVpGd2FCYTI0YmpYVGw3VVJ4SVFxYjZPdDN5ZkJqQVl5NUZYNG43TFg5UUx4dHFKa25MNjVEQUtzUUZXZzBQRHFuN1BNWmdoQXBUMzdSNHhYajZES0wtbS1VSGZLeFRUWXZ3ampxdzJPWWJkRWZ2dC0yTURNbzlwUTU2VTBuYS1ZNUFodi0wRWhzNGs0QmduelFvVHc2NnFVSVAzODRrdm1nQ0E?oc=5",
+       "publisher": "USA Today",
+       "created": "2026-12-01T02:53:00+00:00"
+      },
+      {
+       "title": "Seahawks Make Starting QB Decision for Cowboys Game",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQlR2U05OVHFqYjBnY0pVMkN4SkNTbm1lUlBRR2hsS0tTaHpBYllYLW5HRUlhMFBJRHU1LW50RXozRjdkOGh2c19xNFQxVVhvZ04wVHNNbE02U2s3a3U5N2ZNd2dCSkJIbEk1dGxVamVXZGZQTUNrQU5kc3lYalJDZ1RaUzN5b3ZnaTdMeENQbk1zT2s5?oc=5",
+       "publisher": "Yahoo Sports",
+       "created": "2026-12-01T02:19:00+00:00"
+      },
+      {
+       "title": "Seahawks’ offensive issues boil down to 3 key questions | Analysis",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbzRSM3dFLTYtYngxdmJ3djk5Y01rbDg0aURPY1lJNmdBMG0wSHNHM0VJUUU4RWJpWF9VQnJfdzVyc3JOOVhCdURKcS11ZHBOX0xjWlhLcjlSdThxcDlRVGhXM3dDc2hBZnVQRlJQOWxIOFAzXzgzZlJyWVAyVGd0UEptYmVYdDFBVERlSXZYcUtfOGxKSUVpWUVoTGs4QQ?oc=5",
+       "publisher": "The Spokesman-Review",
+       "created": "2026-12-01T02:18:00+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Mariners",
+     "errors": [
+      "r/Mariners: HTTP Error 429: Too Many Requests"
+     ],
+     "record": "76-86",
+     "standing": "3rd in AL West",
+     "espn_url": "https://www.espn.com/mlb/team/schedule/_/name/sea",
+     "last": null,
+     "next": {
+      "date": "2027-03-25T00:10Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "3/24 - 8:10 PM EDT",
+      "home": true,
+      "neutral": false,
+      "opponent": "Red Sox",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "MLB.TV"
+     },
+     "headlines": [
+      {
+       "title": "Mariners bringing back pesky José Caballero in trade with Yankees",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdm9jUDJ5UzAxMk9qOElKRU9yb3pPbTZMcjlySDh1dDNGakRFVVU1djNLM1liVkNwdDYyV0xvR2VMRlY5bVJiZ01QR2FNLXJsa0lRWDhrSml5VXFqNl9WdmFLSEU5YVVjRGhnQWtWbUdVb0Y5WDlBSmFwdkd4QkZlNi1pSC1qYWRLNGpWQmpRelZ5UllVb1dxU2JXR3VfMDdyekN6UHJmUVpIOVlG?oc=5",
+       "publisher": "Seattle Sports",
+       "created": "2026-12-01T03:10:11+00:00"
+      },
+      {
+       "title": "Yankees reportedly trade José Caballero to Mariners for two pitchers",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd292d05acW85Slc0a21GVUlsbm1KaDFlczN3OEpmbm51S2FKOUhaSkdhdDJER0lsRi11M0pkY041Z2Q3UnN6bG1mVzRpZTVXLTBlVE9iNzI0S1RSekt6MFBTNWh1bm12My1zczlOZWpNd2JlMmN4Q3RVd1ZXWXNTeUQ0SWdvQzN3Y29ZbXU2TXJKNmlLdnk0VDktWnpmTG9xcFRJTEZyMjJUYTFKYVE?oc=5",
+       "publisher": "Fingerlakes1.com",
+       "created": "2026-12-01T03:09:33+00:00"
+      },
+      {
+       "title": "Mariners Acquire Jose Caballero From Yankees in Pitching Trade",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BTkUwWndkaXRLa09LVFB4dGRYMEY5VVZzRzg4d29GNUN2U3BFbFlmb0lVUFFnRTJxLTRzSEIzbU1aVXlHOE05NUNyR0RnMjNWcjF5VUxiOHp4THpBVFJRSjczXzRlWTN0Vy1oRHpVUTk?oc=5",
+       "publisher": "cwibc.co.id",
+       "created": "2026-12-01T03:03:58+00:00"
+      }
+     ]
+    }
+   ],
+   "method": "espn+news",
+   "source": "Results from ESPN, headlines from Google News",
+   "status": "ok",
+   "items": []
+  },
+  {
+   "id": "college-hoops",
+   "title": "College Basketball",
+   "type": "sports",
+   "teams": [
+    {
+     "name": "San José State men",
+     "errors": [],
+     "record": "5-3",
+     "standing": "1st in Mountain West",
+     "espn_url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/23",
+     "last": {
+      "date": "2026-11-28T21:00Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": false,
+      "neutral": false,
+      "opponent": "Utah Valley",
+      "opponent_rank": null,
+      "us": "81",
+      "them": "66",
+      "won": true,
+      "tv": "ESPN+"
+     },
+     "next": {
+      "date": "2026-12-06T02:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/5 - 9:00 PM EST",
+      "home": true,
+      "neutral": false,
+      "opponent": "Seattle U",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "MW+"
+     },
+     "headlines": [
+      {
+       "title": "This Week in Spartan Athletics November 30 - December 6",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeFJGamZfOFRad01HbjdwVmlvcWlteGdUZlRxcTROaTZOVlVUcWJoZ2JZMjZtMlRZUFU2QzlXb0pjVFJ4UTlPWEJxX01CU3dJbk9FbkhxZTV4WU4zSmlKQXo3dDVRaUUxZGwzdlVCRzBpS212N3hSNDNBNU1NcVJWVTZzRmViM0gxYjlyVDNMRVB6c1ZXNmN3Rkln?oc=5",
+       "publisher": "San Jose State Spartans",
+       "created": "2026-11-30T18:03:14+00:00"
+      },
+      {
+       "title": "Utah Valley Falls to San Jose State, 81-66",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRGZHaktJcFFEQ2lGdHpwcnNVTnRmQXF6bEF3WXotdHFkQUI5SmRQTVNPRmRwTXNvRWhtRUVuZTQtU1RKaE1LbjZwdmdoQTJYbEdoWkJFWWNkaEZoTkNuX1p0RzN3N0JpcFhtaElMX3o1VlRNNHFUY3dnOWlyREJZaHZzQ0xXYnJ0Ynp3RWRSOGhkaUdrTmdiaTNjaVQ?oc=5",
+       "publisher": "Utah Valley University Athletics",
+       "created": "2026-11-28T23:19:26+00:00"
+      },
+      {
+       "title": "Men's Basketball Faces UMass On The Road",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUkpxZWtCdDhLUngzQk9mQUJ3ZmdGak03UnZrVFJpT0wtNGFpWno5VWtVck42VUlJXzB6bmlIZXo0YWsyNmVxeHl4bExsYWs2YnVBaWF2Q0pjZ0JMb0E0d2ptWjBhMThjSEsxMzMzZ1M4MFpCMXhyNGpRaW9LbVNpZnFrNGQ2bWpkLUdnWFV3Zlg?oc=5",
+       "publisher": "Loyola University Chicago Athletics",
+       "created": "2026-11-28T15:30:52+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Stanford men",
+     "errors": [],
+     "record": "6-3",
+     "standing": "1st in ACC",
+     "espn_url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/24",
+     "last": {
+      "date": "2026-11-29T21:00Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": true,
+      "neutral": false,
+      "opponent": "Portland",
+      "opponent_rank": null,
+      "us": "81",
+      "them": "60",
+      "won": true,
+      "tv": "ACCNX"
+     },
+     "next": {
+      "date": "2026-12-03T02:15Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/2 - 9:15 PM EST",
+      "home": false,
+      "neutral": false,
+      "opponent": "Texas A&M",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "ESPNU"
+     },
+     "headlines": [
+      {
+       "title": "Men’s Basketball Returns to Reed to Face Stanford in SEC/ACC Challenge",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdXE2LXU3dEduVk41V1ZsY1FZYlhfc1NPZUZ4VzNXRTNfazJ2TmYwVmZxaWxYWi0wWl9nakZpTDJjRHNVVXNDdjBiOUZwYWZwdEhpMVlzc2wxVmoyTUtId3Q0bzFHYmpWSlMwSV81Yl9lMEpOV0ZMY3l0MFVPS2IxckI3dHAtampOWGItVnRuaVZSM2x0cW43OThyNGJzdkhUUG9ESE4zYw?oc=5",
+       "publisher": "Texas A&M Athletics",
+       "created": "2026-12-01T00:36:20+00:00"
+      },
+      {
+       "title": "Louisville jumps to No. 7 in AP men’s basketball poll",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNdFdZRjE5NnBzSGlNWXVtdUN4RUpSU0hlMndURkZSWWo4WW5oQWRSLU1wcHlIY3pzcnRzbW5lNVEzcHEzZEQyTW5mNVdKNGlyM29ITXl3RzFWaGdzY2JrNjNIbk5wenNVVFQtTVE0LUM5bGZmd2FvR1J3?oc=5",
+       "publisher": "ACC Sports Journal",
+       "created": "2026-11-30T21:56:57+00:00"
+      },
+      {
+       "title": "$3 Beer, T-Shirt Giveaway Highlight Reed at Nite Matchup with Stanford - Texas A&M Aggies - Official Athletics Website",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOY3hOc01OT2NxUF9XY0piUzd0bk5pcnBaZWw2eWpQOG1xVDQ1akxPMXRuY1ZKYXZvQll2WFJFRlBRSkhURERWWWlPVHd4RFREdFFBeUVla0RaVVV3X1gwVHpTR21Dd0dfdURzSkV6RFJwcUp3SGRXTEpkaGJrYXpvbXRiYVpzNUlYVnZsTWdNYWtFU0hEZGVkQmplVUhKN2JtemlDam8yUl9NZ2tSSDJaMg?oc=5",
+       "publisher": "Texas A&M Athletics",
+       "created": "2026-11-30T21:20:13+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Stanford women",
+     "errors": [],
+     "record": "6-4",
+     "standing": "2nd in ACC",
+     "espn_url": "https://www.espn.com/womens-college-basketball/team/schedule/_/id/24",
+     "last": {
+      "date": "2026-11-29T21:00Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": false,
+      "neutral": false,
+      "opponent": "Hawai'i",
+      "opponent_rank": null,
+      "us": "67",
+      "them": "56",
+      "won": true,
+      "tv": "MW+"
+     },
+     "next": {
+      "date": "2026-12-03T00:15Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/2 - 7:15 PM EST",
+      "home": false,
+      "neutral": false,
+      "opponent": "Auburn",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "SEC Network"
+     },
+     "headlines": [
+      {
+       "title": "UH women’s basketball team falls to Stanford",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN0ZOcVRMaXRjT0l5Z0tMSlZEYkg1NXJhb0ZfYXBZRm9UbGlCckhwa19ZX1BuUTd6MGlqZEExSFpVUHhIbngzQXl6b3FBU0pfSWM0VzZiWlkzOGVibEVKNjBrTEVfSWFNa2JNcVhVdTlYT2dSeTJmWG9xTjFfZE1vRjZrY0xwdHZ1RzZiUm1ESXlTMVgxRVVURg?oc=5",
+       "publisher": "Honolulu Star-Advertiser",
+       "created": "2026-11-30T19:24:54+00:00"
+      },
+      {
+       "title": "No. 1 Seed UNC Women's Soccer Hosts Stanford In NCAA Third Round Monday Night",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QWkZFOTZqQ05vcEhMSUpMVWlybjVCZkxZbVg4b1lSRDM4R1l0ajV6RXlhb2JSX0R4ako2QWlFbkYzbnBxMUIzOWgxR0VYZkFJYkR4Q0pTLXFtT3c?oc=5",
+       "publisher": "Tar Heel Times",
+       "created": "2026-11-30T15:09:41+00:00"
+      },
+      {
+       "title": "Hawaii women’s basketball team loses to Stanford at Stan Sheriff Center",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSFR2RVNZTEczQzF1RUhVTDh0Y3NudXpsaXZEN0hKc1ktbVdoVFlhTWJRMnBxUGxPYkJXOFU5bWluQVJLYWk3RVpsWnEzMUJVRGVVZGV0R0QzSEI3X3NHU192djBYYUtZV2V0aVktTDB4QjE3VjVEclBaeXhETVFudU12SW1pXzJ0SG5qeV9LeExDYm9iWFF1b1FpMFVFWjN0RmxIRkZyM3QtVlpDb3Y2dzFnOGR1cU1EWVQwSEgzWjZzSEYydVE?oc=5",
+       "publisher": "Honolulu Star-Advertiser",
+       "created": "2026-11-30T06:49:37+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Santa Clara men",
+     "errors": [],
+     "record": "7-2",
+     "standing": "1st in WCC",
+     "espn_url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/2541",
+     "last": {
+      "date": "2026-11-29T00:00Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": true,
+      "neutral": false,
+      "opponent": "Utah Tech",
+      "opponent_rank": null,
+      "us": "79",
+      "them": "52",
+      "won": true,
+      "tv": "ESPN+"
+     },
+     "next": {
+      "date": "2026-12-03T03:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/2 - 10:00 PM EST",
+      "home": true,
+      "neutral": false,
+      "opponent": "Fresno St",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "ESPN+"
+     },
+     "headlines": [
+      {
+       "title": "Sophie Glancey Earns Second WCC Player of the Week",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTV9BM3l0VFdQY3JlWVNodVExdEJlcDZ6X3RBU04xSEZ3dWdsNVBoeUVfRzRNUllINmdxdUttdWNJb3N1eG8tOUpTeHFVelAwR1E3OF8tdGlWWmViaWhxOGVKY3BWeFl5WDg0U2NaRE9YNzA1aGdVWk1Sd2xTUDdYSmNPZ1VHQ0p5N3RIc1p2TVJOb0xMR0pjdlVxUGpORVcwdGszUmJ0czcwNGhpSXdYZjB3VFNDbmctTXVJ?oc=5",
+       "publisher": "Santa Clara Broncos",
+       "created": "2026-11-30T19:58:05+00:00"
+      },
+      {
+       "title": "Lady Raiders Fall Just Short in Paradise Jam Finale",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHE2Qk1nenNKRjREcEZhYmc1RGhhY0tSaFVhNnVNQ1BJMjNvNkZqa0FhajlnTG9NNFVxUlFnOWN0MVcwYjI3UHFxUFFBNVR2UWVCNDVCaTFHU0RzdWthTnZ5UWxMVGxBUG9hd1FQZzVPWjhDcUp6WGxpU0J1aTU1WWZ6b3lWWDBWaTFsckFfbUo0UFpJMzZrZmJ0Z3dOZ3lGOW5QcEdyZWpMdlU?oc=5",
+       "publisher": "Texas Tech Red Raiders",
+       "created": "2026-11-29T18:04:40+00:00"
+      },
+      {
+       "title": "Boise State vs. North Dakota State @ Snake River Invitational - Broncos All-Access - Powered by SIDEARM Showcase",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE45QmxOaUNkTWZsVGZSVHJCZmEwWWxLN3VsNXF2RkEtQWhVcmdlNDVqRGFtWTB3RVd4Tlo4aHI0TVJucVVsSGhBUmlrTXpnUUlsTHVWcnY2QzNyaUktOGc?oc=5",
+       "publisher": "Boise State University Athletics",
+       "created": "2026-11-29T12:24:45+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Washington men",
+     "errors": [],
+     "record": "6-2",
+     "standing": "1st in Big Ten",
+     "espn_url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/264",
+     "last": {
+      "date": "2026-11-30T00:30Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": true,
+      "neutral": false,
+      "opponent": "Norfolk St",
+      "opponent_rank": null,
+      "us": "68",
+      "them": "59",
+      "won": true,
+      "tv": "BTN"
+     },
+     "next": {
+      "date": "2026-12-03T03:30Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/2 - 10:30 PM EST",
+      "home": false,
+      "neutral": false,
+      "opponent": "USC",
+      "opponent_rank": 22,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "BTN"
+     },
+     "headlines": [
+      {
+       "title": "Indiana Hosts Washington in NCAA Men's Soccer Sweet 16",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XdDRCWWpUU3Q0N0gwWUMxVkY4bEJGLW5HUjZqb2QzbkxrYV9SaWFHLUdDbkNwWDl0cTBSWXlYeU1GVXdXZFgzRDlEUjJLTVRlakxqQ1M1dWVaajl2VjNsTFJISQ?oc=5",
+       "publisher": "cwibc.co.id",
+       "created": "2026-12-01T02:30:43+00:00"
+      },
+      {
+       "title": "Watch Washington vs USC Live: Streaming, TV Channel & Start Time (Dec 2, 2026) - CBB",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVG05Z29jLWlkSEFUVzJ1bnBzTDVSak53dWwxaWZ6WXU3Qk11bkZ1X1QxSW5ZdmJZa1hpRmRrOHVNalRhd09BdDJOSHJ2dGUyUDh2NmxsYUFJOVZLalkyQkc4NHM2enR4NG9VNnlRWTcyUk9GSG1TSTQ4MHA4RGtYYkRJX2NxSFRHdXVRZlJ3MVdiUlEtWGlJcTBTMldiN1l4dXBnN3NxR1hIYjFlNXZJaXZIRG1FMExy?oc=5",
+       "publisher": "FOX One",
+       "created": "2026-12-01T00:18:49+00:00"
+      },
+      {
+       "title": "No. 16 Washington Pulls Away From UMass Women’s Basketball, 82-52",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM0VHcFE3M3JreUFnV0F3SUVpclNrRGtQRmk3enAtbUw3TWZUZC0zUjRfNm5ZRmNycEFfWWNpM2puaGtPNUp6Z0lhNW5MUkNuX3RDLXc3aExDZnVFdkt4NjRpeGRXSUhfMEZ2a2hCOS0yUFFyN1UtVzFPdk1YNE40YWhVVUVpdWRRSHM4VjV4YWgtUTBQclI3enNzdlBlRjktQ3RIQzFLZFFGOUd4YUI0ZTJWSFY?oc=5",
+       "publisher": "Amherst Wire",
+       "created": "2026-11-30T18:30:19+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Washington women",
+     "errors": [],
+     "record": "8-0",
+     "standing": "1st in Big Ten",
+     "espn_url": "https://www.espn.com/womens-college-basketball/team/schedule/_/id/264",
+     "last": {
+      "date": "2026-11-29T18:00Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": true,
+      "neutral": true,
+      "opponent": "UMass",
+      "opponent_rank": null,
+      "us": "82",
+      "them": "52",
+      "won": true,
+      "tv": null
+     },
+     "next": {
+      "date": "2026-12-05T23:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/5 - 6:00 PM EST",
+      "home": true,
+      "neutral": false,
+      "opponent": "USC",
+      "opponent_rank": 4,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "Peacock"
+     },
+     "headlines": [
+      {
+       "title": "No. 16 Washington Pulls Away From UMass Women’s Basketball, 82-52",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM0VHcFE3M3JreUFnV0F3SUVpclNrRGtQRmk3enAtbUw3TWZUZC0zUjRfNm5ZRmNycEFfWWNpM2puaGtPNUp6Z0lhNW5MUkNuX3RDLXc3aExDZnVFdkt4NjRpeGRXSUhfMEZ2a2hCOS0yUFFyN1UtVzFPdk1YNE40YWhVVUVpdWRRSHM4VjV4YWgtUTBQclI3enNzdlBlRjktQ3RIQzFLZFFGOUd4YUI0ZTJWSFY?oc=5",
+       "publisher": "Amherst Wire",
+       "created": "2026-11-30T18:30:19+00:00"
+      },
+      {
+       "title": "Women's CBB AP Top 25: UConn, Texas Move Up, Duke Slips After 1st Loss",
+       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdDVFZjVUdzZoRnI3UWxESHdOeERySnFOT0ZpZ3dJdl9BUlQtZ3VMZ3BSSV9FMlRhcnRoNG8xNXpTOEZWejBHZ2lwM0VYVDJUQWFvTW1Tb3Q1Xy1oTV84VHpZNlBSSFdFb0tzSlB0SGxmcXoyNGRJeS1kXzJmMWgtcTJaTTNFaUdndGtaYmt2YzFlYWRuQXN4MGs2a0ZSZm5lMFd5YTdkR2dybzRRWXFteWQwRV9HelNBQklzSlJTdnhmc0NBTTE1b0I5ZFnSAcwBQVVfeXFMT2N2TWZWUFZVRHZkdTlval9Gd1VWeDhjUlJrakRMZG5IRTJRRFExZ18za09HNWl4UldDblRCWFhLSnNiZkFiSkJ0Ym5CckFERWJUMVBYOXZ6SkE2TUkyaG9JaHFzY25vVHctMmRxcFVJZmlFRHlLS2x5RDVBZU5Jb0t0OTM4TFdKcDlUWE85ZDNON09FWE9WUU02VWNPSnNGRFpWNXpWd0lFaGdJNWx2bFR2VnVRSV9mOTFTYVJacmhpNDRRSmZwaFdEMUli?oc=5",
+       "publisher": "FOX Sports",
+       "created": "2026-11-30T17:42:00+00:00"
+      },
+      {
+       "title": "Women’s AP Top 25: Texas, UConn rise; UW Huskies steady ahead of huge matchup",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTU5XVlRSS1NFTll0Nlp5cmhuS2ZONXNpSzlzV2dvVVZqbm1QTEd3N3kwOEhqdWM2Qkx0U0o2ZHJMNVFrdzlJRC0yQUcxaloyUHZkTy1id3AxcEx3cVpjZkRfc1U0WVlXQ09welFUeUE0dTV5aVJvVnRRVFI2S1JxNGs0T3hUWE5seHByNjEwZXg0Zw?oc=5",
+       "publisher": "Seattle Sports",
+       "created": "2026-11-30T17:23:46+00:00"
+      }
+     ]
+    }
+   ],
+   "method": "espn+news",
+   "source": "Results from ESPN, headlines from Google News",
+   "status": "ok",
+   "items": []
+  }
+ ]
+}
