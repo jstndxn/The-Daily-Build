@@ -23,5 +23,10 @@
   "text": "Researchers asked whether inflammation during adolescence is linked to later anxiety or depression, and whether brain connectivity helps explain that link. They followed 64 participants, measuring a blood marker of inflammation and brain connectivity in adolescence, then assessing diagnoses in young adulthood. Higher inflammation at the first assessment was associated with a greater likelihood of a later diagnosis, and stronger connectivity between two brain regions at the next assessment statistically accounted for that association.",
   "by": "openai",
   "written": "2026-12-01"
+ },
+ "W7249717160": {
+  "text": "The researchers asked whether people understand how changes in confounding—the influence of another factor on both a cause and an effect—can alter the chance of an effect given a cause. Across three experiments with 412 participants, they showed people pairs of causal models that differed in whether confounding was present or in how strong it was, and asked them to estimate that chance. People generally adjusted their estimates in the right direction when confounding was added, but their numerical estimates often missed the benchmark; they were less sensitive when only the strength or direction of confounding changed. No participant recognized that, under confounding, how common the cause is can also matter for the prediction.",
+  "by": "openai",
+  "written": "2026-12-11"
  }
 }
