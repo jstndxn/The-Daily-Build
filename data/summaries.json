@@ -28,5 +28,10 @@
   "text": "The researchers asked whether people understand how changes in confounding—the influence of another factor on both a cause and an effect—can alter the chance of an effect given a cause. Across three experiments with 412 participants, they showed people pairs of causal models that differed in whether confounding was present or in how strong it was, and asked them to estimate that chance. People generally adjusted their estimates in the right direction when confounding was added, but their numerical estimates often missed the benchmark; they were less sensitive when only the strength or direction of confounding changed. No participant recognized that, under confounding, how common the cause is can also matter for the prediction.",
   "by": "openai",
   "written": "2026-12-11"
+ },
+ "W7250207513": {
+  "text": "How do people judge how difficult a task will be before attempting it? Researchers used block-building tasks and online behavioral, developmental, cross-cultural, and virtual-reality studies with adults and children to investigate these judgments. They found that people’s estimates reflect the actions’ likely costs, appear early in life, show similar patterns across different cultural experiences, and adapt when the physical environment changes, such as when friction between blocks changes. The findings suggest that difficulty judgments may draw on an abstract understanding of how actions are planned, rather than only on visual shortcuts or past experience.",
+  "by": "openai",
+  "written": "2026-12-12"
  }
 }

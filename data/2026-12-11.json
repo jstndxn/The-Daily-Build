@@ -1,0 +1,642 @@
+{
+ "title": "The Daily Build",
+ "motto": "Projects, workflows, small computers and the home teams, collected every morning.",
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T22:14:03.386638-08:00",
+ "timezone": "America/Los_Angeles",
+ "lead_section": "research-papers",
+ "sections": [
+  {
+   "id": "side-projects",
+   "title": "Side Projects",
+   "status": "error",
+   "error": "HTTP Error 404: Not Found",
+   "items": []
+  },
+  {
+   "id": "claude-workflows",
+   "title": "Claude Workflows",
+   "status": "error",
+   "error": "HTTP Error 404: Not Found",
+   "items": []
+  },
+  {
+   "id": "raspberry-pi",
+   "title": "Raspberry Pi",
+   "status": "error",
+   "error": "HTTP Error 429: Too Many Requests",
+   "items": []
+  },
+  {
+   "id": "research-papers",
+   "title": "Research Papers",
+   "type": "papers",
+   "method": "openalex",
+   "tracked": 12,
+   "unmatched": [],
+   "period_days": 7,
+   "source": "New papers from OpenAlex, published in the past 7 days",
+   "status": "ok",
+   "items": [
+    {
+     "work_id": "W7250207513",
+     "title": "Intuitive Judgments of Task Difficulty",
+     "url": "https://doi.org/10.31234/zhbsy_v1",
+     "flair": "Peter Zhu",
+     "authors": "Peter Zhu, Adani Bennett Abutto, Mika Asaba, Aalap Shah and 5 others",
+     "publisher": "Preprint",
+     "published": "2026-12-10",
+     "forthcoming": false,
+     "type": "preprint",
+     "excerpt": "How do we know how hard it is to complete a task before even trying? Although an intuitive sense of difficulty is critical to many of our everyday decisions, its underlying cognitive processes are not well understood. Using block-building as a case of long-horizon object manipulation tasks that…",
+     "abstract": "How do we know how hard it is to complete a task before even trying? Although an intuitive sense of difficulty is critical to many of our everyday decisions, its underlying cognitive processes are not well understood. Using block-building as a case of long-horizon object manipulation tasks that require extended action sequences, this work brings together online adult behavioral, developmental, cross-cultural, and virtual reality methods to investigate how humans (n = 535 adults, n = 445 children) judge novel task difficulty. We find that judgments of task difficulty reflect an intuitive understanding of action costs (e.g., time needed to complete the task, Exp. 1), emerge early in life (Exp. 2), show similar patterns despite significant differences in cultural experiences (Exp. 3), and flexibly adapt to changes in the latent properties of one's physical environment (e.g., friction between blocks; Exp. 4). These findings suggest that human intuitions about difficulty involve more than just simple visual heuristics or extrapolations from past experience. Rather, they raise the possibility that these intuitions are grounded in an abstract understanding of how we plan actions in the physical world, which supports powerful and flexible reasoning about the difficulty of novel tasks.",
+     "score": null,
+     "summary": "How do people judge how difficult a task will be before attempting it? Researchers used block-building tasks and online behavioral, developmental, cross-cultural, and virtual-reality studies with adults and children to investigate these judgments. They found that people’s estimates reflect the actions’ likely costs, appear early in life, show similar patterns across different cultural experiences, and adapt when the physical environment changes, such as when friction between blocks changes. The findings suggest that difficulty judgments may draw on an abstract understanding of how actions are planned, rather than only on visual shortcuts or past experience."
+    },
+    {
+     "work_id": "W7249717160",
+     "title": "Making Predictions When Causal Models Change – The Role of Confounding",
+     "url": "https://doi.org/10.31234/6ea4e",
+     "flair": "Tobias Gerstenberg",
+     "authors": "Simon Stephan, Sarah Placì, Michael R. Waldmann",
+     "publisher": "Preprint",
+     "published": "2026-12-09",
+     "forthcoming": false,
+     "type": "preprint",
+     "excerpt": "A causal estimate obtained in one environment need not hold in another. Whether it does depends on which features of the underlying causal model change. Across three experiments (N = 412), we investigated whether laypeople understand the predictive implications of changes in confounding when…",
+     "abstract": "A causal estimate obtained in one environment need not hold in another. Whether it does depends on which features of the underlying causal model change. Across three experiments (N = 412), we investigated whether laypeople understand the predictive implications of changes in confounding when estimating the conditional probability of an effect given a cause, P(ec). Using Causal Bayesian Networks as a normative benchmark, we presented participants with pairs of causal models that differed either structurally (confounding vs. non-confounding) or parametrically (the magnitude of confounding), and asked them to rate P(ec). In Experiment 1, participants adjusted P(ec) in the normative direction when moving between a non-confounded and a confounded model; they left their estimates unchanged in a control condition where the presented structural change was prediction-irrelevant. This sensitivity, however, was largely qualitative: individual quantitative estimates deviated substantially from the normative values. Sensitivity declined further in Experiment 2, where structural changes were replaced by changes in the strength and the polarity of the causal model's confounding link. Experiment 3 revealed a significant cognitive boundary: not a single participant recognized that the target cause's base rate becomes prediction-relevant under confounding. Reasoners thus only seem sensitive to the predictive implications when a confounded model changes in a way that makes the relevance of the confounder particularly salient.",
+     "score": null,
+     "summary": "The researchers asked whether people understand how changes in confounding—the influence of another factor on both a cause and an effect—can alter the chance of an effect given a cause. Across three experiments with 412 participants, they showed people pairs of causal models that differed in whether confounding was present or in how strong it was, and asked them to estimate that chance. People generally adjusted their estimates in the right direction when confounding was added, but their numerical estimates often missed the benchmark; they were less sensitive when only the strength or direction of confounding changed. No participant recognized that, under confounding, how common the cause is can also matter for the prediction."
+    },
+    {
+     "work_id": "W7248777807",
+     "title": "Remembering the details : interactions between goal representations and episodic remembering",
+     "url": "https://doi.org/10.25740/zg122zd8193",
+     "flair": "Cameron Ellis",
+     "authors": "Douglas S. Miller, Anthony D. Wagner, Cameron Thomas Ellis, Justin Gardner and 3 others",
+     "publisher": "Stanford Digital Repository",
+     "published": "2026-12-08",
+     "forthcoming": false,
+     "type": "dissertation",
+     "excerpt": "",
+     "abstract": null,
+     "score": null
+    }
+   ]
+  },
+  {
+   "id": "pro-sports",
+   "title": "Pro Sports",
+   "type": "sports",
+   "teams": [
+    {
+     "name": "Giants",
+     "errors": [
+      "r/SFGiants: HTTP Error 404: Not Found"
+     ],
+     "record": "65-97",
+     "standing": "4th in NL West",
+     "espn_url": "https://www.espn.com/mlb/team/schedule/_/name/sf",
+     "last": null,
+     "next": {
+      "date": "2027-03-25T04:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "TBD",
+      "home": true,
+      "neutral": false,
+      "opponent": "Rockies",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "MLB.TV"
+     },
+     "headlines": [
+      {
+       "title": "Tom Krasovic: Padres' decision to let Bruce Bochy look, leave propelled skipper to Hall of Fame",
+       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOd211LVJpM3NYdkIwWnlPYjN4M0xtWDgxdExDQXVwLWdhQlhvMTdib2lIX0hGNmZqNldqVUxxUFBOSkwwak80QVFzeFBseUxzTW1wMkhrZWpiRHdtOXFfVi0yQzNCVzVLUXd0ZkFLUFJ5SFpzSE0xaDRZY1pTOWxnRVItNHVOMHlTTTgxX2U4LU5WU1VqVmVJendBSG80M0tfVTNsRDVVSU1zRVF4ZXlOU1RMVnd0aFU4RWw2NVk1M3JJMUxsTHAyRlI2VjRtekQ2X3gwV3pkejNCcFJveTh3?oc=5",
+       "publisher": "San Diego Union-Tribune",
+       "created": "2026-12-12T03:38:24+00:00"
+      },
+      {
+       "title": "Ex-Red Sox Top Prospect From Chris Sale Trade Worth Another Shot in Boston",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSS13eHlqbWUyZUx0bm1FMWpIZUFhbEJpaVRUYlZMa2hEZ2ZOQ291NVVvVVVLWVdKZFI4VFo5Smh2elMxVm1DaC14a05Lc0tQQmRPM0tfbk5vaEdqYmpqVFNRRkJ6ZV9pTHZjdXYyVVRtUHVOWVpZd3FEVy1WTmIxSGpscEszdkhyV3JrMUlrZDJMRy1sOVNPbWpPQkdtSDE5THBBQlg0a1NaWlZQR2lmR19sYzNfQQ?oc=5",
+       "publisher": "Sports Illustrated",
+       "created": "2026-12-12T00:00:00+00:00"
+      },
+      {
+       "title": "USPS honoring Willie Mays at Oracle Park with commemorative stamp, special ceremony on January 23",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVDByS0VUUmhDRjhjY1FWNUhLU003ODlTdkVPTkJpNFFTVzhmQVRJQlRxMDhPM3lkVGZ0VmgzQkVFU0ZrMDQ4eEV4VDNFTHhEalVjclBhNTB4T3NEb3c0ZEpxNHhLTjRrRllpdFl4aTlvQndoYVlBdEVpMDFHaHhqRWZmLVJTUThlekVCUTlSYWZJcHpCYXdIckJadE81UlJYTDE5d3BhUk9VbWlDQlZKSi1MLTRTYmtIbmZTaXdB0gHDAUFVX3lxTE9oa2R4TnJUeUtWUnZTWFVlQm5nd0tRNnA1TXdlY1lRbURGTTlvbm1lMkZveXlJUjJaSHY4UFdjM3EzVjVFanI5SUdaRGFPQnpqVEY0RDYzV3ZWLWRRdXhFU1VybVozU0ZjcXhmZkhzbV9SZjhHYW1EN2ZfNlQ0V3o1MFo2ZXpMYWE4cHF5TmJ3NnNyQXRSTzZyeVVVaXF3ejVRVTJXbEJKVGcwZzR5S0V0WS1MTWRvVnRjdjlXdmVjNThTUQ?oc=5",
+       "publisher": "ABC7 Bay Area",
+       "created": "2026-12-11T23:44:04+00:00"
+      }
+     ]
+    },
+    {
+     "name": "49ers",
+     "errors": [
+      "r/49ers: HTTP Error 404: Not Found"
+     ],
+     "record": "11-1",
+     "standing": "1st in NFC West",
+     "espn_url": "https://www.espn.com/nfl/team/schedule/_/name/sf",
+     "last": {
+      "date": "2026-12-06T18:00Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": false,
+      "neutral": false,
+      "opponent": "Giants",
+      "opponent_rank": null,
+      "us": "33",
+      "them": "23",
+      "won": true,
+      "tv": "Fox"
+     },
+     "next": {
+      "date": "2026-12-13T21:25Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/13 - 4:25 PM EST",
+      "home": true,
+      "neutral": false,
+      "opponent": "Rams",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "Fox"
+     },
+     "headlines": [
+      {
+       "title": "McVay, Rams prepare for 49ers with \"respect\", and expect Garrett to play",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUExTQndGb296bm9ua3pYSFFXbmNiWDU1cmZoQVhuUS10VDlUM3FKTmZWREd6YklNSktRVjBRWmRnVW5aZ09PVEtEdXFybzZRcHhSWEZJQVFaaVIxMmtyb0dZbjdVQ0VHU3E0ckMzekszRjB1R3pEMjNIVFNhaVgzRHc3UHFlWXlsQ1JHZi12ZjJmQ2JhMWdaREJWQURmTkdKMGplbzJlVlNPcFBZQ1J1eFdfWHM?oc=5",
+       "publisher": "The Sporting Tribune",
+       "created": "2026-12-12T06:05:43+00:00"
+      },
+      {
+       "title": "Evan Silva’s Matchups: Rams at 49ers",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yeFAyN2EzazFaR1loNkp1b0lSSWtiNUsxSXUwODlISHVobEpYTTFJOUpNZnlGT3lGVllrSzNxcW5ONGVwODN6MXowTlpSaUR4Z0FtY1FWeGtOOEhGWWwwaTRYcThCVFREOXRzd2F2M0NXaVk?oc=5",
+       "publisher": "Establish The Run",
+       "created": "2026-12-12T05:39:21+00:00"
+      },
+      {
+       "title": "49ers Talk: How Kyle Shanahan manages mindset with NFC West title on the line",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONWUxaW5BY2hLQk05RlRIbUwzRXAwR1lTT2tPR0xjWjRIanVOb01GS1gwMmxfNjVta2x4N2lSV0dtUzl4dTR5SFpOUzdJMDZ6blZ6aDI3ZG1KdERHTmxqZnlKc292UHhwcDVGeTNVcUFyQktfTWRiNFhMV0duUUdocE5hMloyUnU4b3N4MTRRaTI?oc=5",
+       "publisher": "Yahoo Sports",
+       "created": "2026-12-12T04:57:00+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Seahawks",
+     "errors": [
+      "r/Seahawks: HTTP Error 429: Too Many Requests"
+     ],
+     "record": "7-5",
+     "standing": "2nd in NFC West",
+     "espn_url": "https://www.espn.com/nfl/team/schedule/_/name/sea",
+     "last": {
+      "date": "2026-12-08T01:15Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": true,
+      "neutral": false,
+      "opponent": "Cowboys",
+      "opponent_rank": null,
+      "us": "36",
+      "them": "10",
+      "won": true,
+      "tv": "ESPN"
+     },
+     "next": {
+      "date": "2026-12-13T21:25Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/13 - 4:25 PM EST",
+      "home": true,
+      "neutral": false,
+      "opponent": "Giants",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "Fox"
+     },
+     "headlines": [
+      {
+       "title": "Injury Report: Statuses for Giants vs. Seahawks",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMVA1SUF1VzZYNldLWWFZZ2FQZ0R3aUlOWkxSMnlyQTVGMFV0TldpdnM4cFdNckhvQzZPRkFHc3NNNElBVjFUR3E2NEJxLVdTNjk3NFp1ZEFUbXNVaUVNWHkxRjZ0aDZCUE5lM3NNY0l4MENOX1FuRzducWZTTWl0THlTZ0F0STNT?oc=5",
+       "publisher": "Giants.com",
+       "created": "2026-12-12T05:22:58+00:00"
+      },
+      {
+       "title": "5 Key Things to Know About Giants vs. Seahawks in Week 14",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZTBTX2Nlbk5neU1FMTR2X0dBR21YM2pKYkZCWUJQZV9QSXZubUFZcjdvWE8wSWgzaGZQbEtkcFZ6aHBUcHR6UkRvc1J5RHFlT3Z4LUJMQS1wU3VlOGRObVNVUnI5aW5PNXljYmUyQWRzbDhnT2hEU3ZIWUdFYXVZOEpHZFdnMi1qbmhiaVIzQTZtN3dSQmtLdA?oc=5",
+       "publisher": "Sports Illustrated",
+       "created": "2026-12-12T03:30:00+00:00"
+      },
+      {
+       "title": "Giants getting much-needed boost with Cam Skattebo’s return against Seahawks",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNDVlQWNQSEt5TmJnajQ1WE03bDNuTThmX25uUUpFaFg0OFh4Yi1zcHpfYkgxdkR0em9hVGtCTDVEUE1lN0lPUGJqTUxxQUhQQ2tHUlBuOUdOT2c5SXR1dUl4MmVZOU91ZE1wR0kya0JkeHEtRUwxQ2ktZ2tZUk0xbktodDQzMUJYTHlJclVMMFBGVjFBRVFONUNIUk5WVllILVZJYXU2djFqODRQbTlxbmlnSQ?oc=5",
+       "publisher": "New York Post",
+       "created": "2026-12-12T03:23:00+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Mariners",
+     "errors": [
+      "r/Mariners: HTTP Error 404: Not Found"
+     ],
+     "record": "76-86",
+     "standing": "3rd in AL West",
+     "espn_url": "https://www.espn.com/mlb/team/schedule/_/name/sea",
+     "last": null,
+     "next": {
+      "date": "2027-03-25T00:10Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "3/24 - 8:10 PM EDT",
+      "home": true,
+      "neutral": false,
+      "opponent": "Red Sox",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "MLB.TV"
+     },
+     "headlines": [
+      {
+       "title": "Ken Griffey Jr.’s First Seattle Home Run Made an Instant Statement",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV1EwNW9iMkNlSGdsSndBdzNRWHpZaWNuWkczRWRzWjRodTdCZnVJdnF0QkF6c2c3VWZBWlZUa3NGV2VOY056QUVsTkJ0STlXckpQbGlKYWNLQThHSVBrYm9HOXExQ3pmY1RNcEF4b1NGRmpKNnk3SVdiN2JNb08yRFB1QkJqbU1vNjJKVUZPb2RDVmFuMkhRUFFmMm4tblkx?oc=5",
+       "publisher": "BVM Sports",
+       "created": "2026-12-12T03:59:52+00:00"
+      },
+      {
+       "title": "Mariners’ 2026 Contributor Retires to End MLB Career",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYTZoS0VqNmFjejFzbDJZUWE3aWZ1Mm8ySGdWM1VpWUdGOW9DVWJPRy03M1NLSjVWc2FSMWM0Sk5ncnFObmVDRmhGTVV3a0dISHRSZlVzemd2OTZEWWNkZXRRblA2aGlNOTJ3aDRfZk55dC1QT054bGFOWWJOeW1yVlh5dklSMm9ueHdFbUFibDRpTHBidkVSTWlGQQ?oc=5",
+       "publisher": "Heavy.com",
+       "created": "2026-12-12T03:28:00+00:00"
+      },
+      {
+       "title": "MLB: José Caballero Breaks His Silence After Yankees Sacrifice and Mariners Trade",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQzhna1pkUDV6dndocmttV3REYTNWb0tpLW1iSnJra3A0T1JNYnp1Wkl5MURQWHJOMF80NllnUERnTlFTZXF6cVFTSGxMUGZjY3EzUnZEenJVZ0pwQkZiMzQ5NlhvNTEwdHJSZ05fbEdsanVGbEhqb1dkd0R0R1ViZWVERXVrNHl3V2RQNzBFOGJaSXJzV016ejZ1eW4wcXpDT3lHd0hqcWt0YXhHTkN3QVJ5dUp3S3lBbmtGTzloQ1dRRzQ3QlZv0gHMAUFVX3lxTE04VEduaHlveHlMYUtvVE1QVXgzQi1Ia2doczltTDEwZmRWNk1LSG1IZlgxbFpnRUtJck5IQzEwTDdkbG5MMGF1d1FHVml0WGxpQzN4dVIyZk05VlNSSU0xREVfRndVQjktUVFaT1phc1VTd1pBa3M2bmRrTmUzd0Nuei1VQmlnZ1pvTFQyVXBPM01JS2w5UV9CajJJRlJfbE9MSEtOMDhheC1OWjRMNkp5bm9RNXZwbTVkT3Jzc0psMVJyUjFxd3JnQ1BKQg?oc=5",
+       "publisher": "Al Bat",
+       "created": "2026-12-12T03:26:21+00:00"
+      }
+     ]
+    }
+   ],
+   "method": "espn+news",
+   "source": "Results from ESPN, headlines from Google News",
+   "status": "ok",
+   "items": []
+  },
+  {
+   "id": "college-hoops",
+   "title": "College Basketball",
+   "type": "sports",
+   "teams": [
+    {
+     "name": "San José State men",
+     "errors": [],
+     "record": "6-4",
+     "standing": "1st in Mountain West",
+     "espn_url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/23",
+     "last": {
+      "date": "2026-12-09T03:00Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": true,
+      "neutral": false,
+      "opponent": "Long Beach St",
+      "opponent_rank": null,
+      "us": "80",
+      "them": "71",
+      "won": true,
+      "tv": "MW+"
+     },
+     "next": {
+      "date": "2026-12-13T02:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/12 - 9:00 PM EST",
+      "home": true,
+      "neutral": false,
+      "opponent": "Southern Utah",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "MW+"
+     },
+     "headlines": [
+      {
+       "title": "Spartans Sign Coker University Transfer Christian Johnson - SJSU Athletics - Official Athletics Website",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVkZZckFtczdXUGpwTUh0WFEtbVdpSHNZNlA2c1JhLWJFZHRwVVlOdmFkOGpQSkFCS0tDZGtoR096dVcza0JmeWlHaWUzSkV5eHdQX09HNGE0cEZjM3gyV3VKRDhnZjcyT2p1SUNualdqR2RnMFZjOHFhOTViVElXN3R1WU96Y0hNTVdUam9WbWdyWnVDU3BTTUJLVXFMTDA?oc=5",
+       "publisher": "San Jose State Spartans",
+       "created": "2026-12-10T22:59:06+00:00"
+      },
+      {
+       "title": "Austin Peay State vs. Air Force: Where to Watch, TV Channel and Time (Dec. 10)",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQlFzNWxNR3llX19Wd1VRbGZ1eFFITFVHa0R6UjJqeDZBNllncnh0QTVGRlpCRjlWZjFvMkpHWEhmSDBEZXZQUjdneEFBRVpmSnI2SGtselNYdjV3R1N1QTZ0T1ZrZno3ZG1PcHMzY3E3eEZTUThvN0JkQWhaalc3WkxfOUlMNFE2dHIwd2Y3QTlsOG1nY0xFbGN3?oc=5",
+       "publisher": "Fubo",
+       "created": "2026-12-10T12:22:12+00:00"
+      },
+      {
+       "title": "Men's Basketball Readies For Battle At Howard",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb1I4REdTR043a2FTbWk5eU5MOXFjWWl2alIxaVpxZTNNSzhpOGpZUjdjZURqaS1fYTFaQjI4Y2x1dlpObFl0V2hPYV80VWx5WGtxMGZhWE52WDNfbFRRWnkzNzVXYWJhaGhUYnktVFJYMTRvZlZkc0xJeGg5TFRqX1FISFA5MklGbkFDVTI1bTlLRlYySmc?oc=5",
+       "publisher": "Loyola University Chicago Athletics",
+       "created": "2026-12-09T21:33:54+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Stanford men",
+     "errors": [],
+     "record": "7-4",
+     "standing": "1st in ACC",
+     "espn_url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/24",
+     "last": {
+      "date": "2026-12-06T21:00Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": true,
+      "neutral": false,
+      "opponent": "Pacific",
+      "opponent_rank": null,
+      "us": "62",
+      "them": "49",
+      "won": true,
+      "tv": "ACCNX"
+     },
+     "next": {
+      "date": "2026-12-15T03:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/14 - 10:00 PM EST",
+      "home": true,
+      "neutral": false,
+      "opponent": "N Colorado",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "ACCNX"
+     },
+     "headlines": [
+      {
+       "title": "Stanford hits the field: photos and video from opening Poinsettia Bowl practice",
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRFlKQ3VacHBkemVRMzdZMFR5bS1fTGVieFFTWExMb1hsV1dEdEFxTkZ5S0RXTGJ6X2hJSHRtZEsxVmstd3N0cWVpVk9LeDVfVXFBY09KSk5lS0ZUOUQ1a1JFOWVvZTBGaGVfX3MyTGtfYW5CUy0yX1lBX21ObjJtWGExY1JJczFPRzlYckdnYmZ6ZHdwWVdYQS11eTFBYkFVcWZVTTFic1VlZ25iWnBzcE9TU001MEhnQm95NXlxVUhjbVBObzhjVWxuT1FEZw?oc=5",
+       "publisher": "On3",
+       "created": "2026-12-12T01:19:39+00:00"
+      },
+      {
+       "title": "Stanford Women's Basketball: Alumnae Reflections | Kiana Williams",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX0pyQmJETFVxRlBqTHhrVDJkLUtxUFBicFdpZVdTM0JJeDZZckNBVklxWUd5VHptYmFKYWhKemIzSVllakNsdm5lVnhhcmQ4VTRNNGxETkhlRlV4VkNQV1VRUm1fSTNZbGtIcUxiaV80bzVxLTFGOXl3RkY0dXRncVFCZ2NXeXRqc1d4SW16cnBjOTREQlNxai0zR084YU1vU0E2N2JB?oc=5",
+       "publisher": "Stanford Cardinal",
+       "created": "2026-12-12T00:16:03+00:00"
+      },
+      {
+       "title": "Men's Basketball Hosts Utah Valley for First-Ever Meeting",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNEUyUmVEMnhRZEFaTWZRNFo1NEROWVdEYzhHcFRySFdZR3JkM3dYSDVhMnItb1YxaXF2LWstWkJUMUJRck1aY0RRZ2lmNU1val9KLUJQbXB5UW9nVFNNaVllTWtVemhGNUN1V1kzRFk2Y0hxaVJBaEp5WHo1eXV2UmhtTFpxRTBTOF9ld1h3NUVDMXJxUnNYUVlGYklYSUxZM2FYY0hB?oc=5",
+       "publisher": "University of the Pacific Athletics",
+       "created": "2026-12-11T22:06:23+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Stanford women",
+     "errors": [],
+     "record": "6-5",
+     "standing": "5th in ACC",
+     "espn_url": "https://www.espn.com/womens-college-basketball/team/schedule/_/id/24",
+     "last": {
+      "date": "2026-12-03T00:15Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": false,
+      "neutral": false,
+      "opponent": "Auburn",
+      "opponent_rank": null,
+      "us": "62",
+      "them": "69",
+      "won": false,
+      "tv": "SEC Network"
+     },
+     "next": {
+      "date": "2026-12-13T21:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/13 - 4:00 PM EST",
+      "home": false,
+      "neutral": false,
+      "opponent": "California",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "ACC Network"
+     },
+     "headlines": [
+      {
+       "title": "Stanford Women's Basketball: Alumnae Reflections | Kiana Williams",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX0pyQmJETFVxRlBqTHhrVDJkLUtxUFBicFdpZVdTM0JJeDZZckNBVklxWUd5VHptYmFKYWhKemIzSVllakNsdm5lVnhhcmQ4VTRNNGxETkhlRlV4VkNQV1VRUm1fSTNZbGtIcUxiaV80bzVxLTFGOXl3RkY0dXRncVFCZ2NXeXRqc1d4SW16cnBjOTREQlNxai0zR084YU1vU0E2N2JB?oc=5",
+       "publisher": "Stanford Cardinal",
+       "created": "2026-12-12T00:16:03+00:00"
+      },
+      {
+       "title": "Shannon Dowell's Early Impact For The Bears",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLUFuRUY0Q2VvOU1uWElkNElLVmpnLVBYck9UT0F3dzFjY2RvRnlOQl90a3dlcGU3SzE1TmFzR2FxVFVJUjVLeEJKRUpJODk4VzNKZW9pR2I3YmlWeHNMYUtCclY1UXdRMUE2U2ZHcm85QVhIRGVMQjgwZ3M2QlRhb0JGNWw3cHcxSk9UMFgtMldvVTdyUWVPZFlYZEpOdw?oc=5",
+       "publisher": "California Golden Bears Athletics",
+       "created": "2026-12-11T23:32:17+00:00"
+      },
+      {
+       "title": "Homestand Continues with Northern Colorado",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObVJmOV9aN1k1SDJ0aHhkcnBsT0cwMEQwMFlQRTRPRUh6YTdPanJKZVZIaUtROVRtUlNuYm03blliUk5MYmU4UGdZRU1kaGRVRUNsRUFSTHVud3ktR3pEQzlFc0dZRmNfa3dkTDFKd0psWFpFeWRKSEJmWmp4Q2NvX0xxTTVlRzh0OGV0N3gyelBfQzREMk9tWVZmZDkxRkFmLU9DQnJqTkI?oc=5",
+       "publisher": "Stanford Cardinal",
+       "created": "2026-12-11T19:01:02+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Santa Clara men",
+     "errors": [],
+     "record": "8-3",
+     "standing": "1st in WCC",
+     "espn_url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/2541",
+     "last": {
+      "date": "2026-12-06T01:00Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": false,
+      "neutral": false,
+      "opponent": "Grand Canyon",
+      "opponent_rank": null,
+      "us": "78",
+      "them": "83",
+      "won": false,
+      "tv": "MW+"
+     },
+     "next": {
+      "date": "2026-12-13T04:59Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/12 - 11:59 PM EST",
+      "home": false,
+      "neutral": true,
+      "opponent": "Murray St",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "CW"
+     },
+     "headlines": [
+      {
+       "title": "San Mateo County local sports roundup: Burlingame girls' soccer team poised to contend",
+       "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOLU42bjVabVY0Z3JscFcwc2gwTXZJeGhwMUJpbUN2U3o4ZmZ4Ykt6a1VyWmVJVmhYQ01vVmYxV3FkWUNBa3B2dks0bHhQcG03QjJpRC1aRk1YdkxBbmNGZFMwNlA1M3JGVWFXeHpma1IzTDNZREVtV080SzVxcnQ4LUc3YURwcXJMZlE2UzZiYVI2YkJ1QjJXOWh1ZHA1Tkw0WXZpQ1E5U2FxYnNEbFZ0bHNwQk9zb2FyTWpQTE9GVVFoUU11TkJNcnRCVmRaVUJVb1UtM19EMktZa2ZjU1RaU3FmUG1VV2xYVjMzMnhMWjVza1NaUjdNV1RoNk9QdkFHSEtjXzBXYm1idw?oc=5",
+       "publisher": "San Mateo Daily Journal",
+       "created": "2026-12-11T23:30:00+00:00"
+      },
+      {
+       "title": "Racers Set for Meeting with Santa Clara in Las Vegas",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZm5oOGd6UVlaRWNtZVVGbWVra1c3RjlMSDNEaDBoMzYwb21TNFB1ZUdWd0dUTmJic2lIdmwwZ2Y4TXFjYTBIUW9aMEJWdkc1SE5XTkRRUEhGY3g4bG04OTRtMWVSMmR2REFrRGlQUVp1NzQ0TC1yT0tUTzQ1MkRRSlA5c1pfODN0LVNrM3hRMjFoOTJwc1JvWktiRWw2Zks3Y3drRHlQTXA?oc=5",
+       "publisher": "Murray State University Athletics",
+       "created": "2026-12-11T21:03:16+00:00"
+      },
+      {
+       "title": "How to watch Boise State men's basketball vs. Texas A&M-Corpus Christi: TV channel, game time",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZDktR3RQejNYZF9ZYUYtODlYSjVJektJZ0RZcFJhS3dOLWJtcXBNRHAtbmF6NlRWek9TNVpCMEhnSFhzRzdCYnFhbTBWUjlXaEZCTjJSdW9Ja0ZGN3EwYWlkUzRxX1lDdEM4VldMbnlFRXUwTEJJVnV5c1lEY250bjNqMUJkeUhEUjdnaDg4VEhZcXRZOUNneGVoWmNvS2k2QlRXMU50WEZ5UQ?oc=5",
+       "publisher": "Yahoo Sports",
+       "created": "2026-12-11T19:30:01+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Washington men",
+     "errors": [],
+     "record": "7-4",
+     "standing": "13th in Big Ten",
+     "espn_url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/264",
+     "last": {
+      "date": "2026-12-09T03:00Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": true,
+      "neutral": false,
+      "opponent": "Southern Utah",
+      "opponent_rank": null,
+      "us": "87",
+      "them": "63",
+      "won": true,
+      "tv": "BTN"
+     },
+     "next": {
+      "date": "2026-12-14T01:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/13 - 8:00 PM EST",
+      "home": true,
+      "neutral": false,
+      "opponent": "UCLA",
+      "opponent_rank": 12,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "BTN"
+     },
+     "headlines": [
+      {
+       "title": "Friday Dots: I’m Putting Together A Team",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcXprcFlrS29mcGZYYmtBV3NOUGRiaVVkekpMdzZpdjJQaDRCdWYyZWN2eElibTRrcFNXY00wVEhJZ2lFMFhDbmdVM0lRWDk1akFZbzRhODBNbzVXMGRKc0xmUVhzc2NUajdLaS1jbFZ1cHlTcGlEbmo0aWhicGNxZDUwcGtodzRPRkJ4Mi1sSjBIQlZaYVdCbmY1ZlY?oc=5",
+       "publisher": "Yahoo Sports",
+       "created": "2026-12-12T01:01:00+00:00"
+      },
+      {
+       "title": "Huskies pick up largest win of the season against D-1 opponent",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXlWNVFLQ2U2TE96aGVuY3p0eEVVTnRWTU1wNnUzaFZsM3E2YkU1UkpkTjlwZy1rSDJZdmczVXk5T2NSd1lrYXBXM2NXU2VoaW96MXRGNjdab191cWhQLUtwZ1Y4SG9WOTEzTVVwSC1nM0JlN0M5UmFWVE9ZV1dha2dFZXRHaThpN0h4OXFkR0JzVWIxbjRKZFh1ai16Sm5xY0tCUGVB?oc=5",
+       "publisher": "www.dailyuw.com",
+       "created": "2026-12-12T00:17:44+00:00"
+      },
+      {
+       "title": "Watch UCLA vs Washington Live: Streaming, TV Channel & Start Time (Dec 13, 2026) - CBB",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeVhtVmhJRGdkQWZoVE9lc0NiSkJWYkVfSFVEXzRaOHRNYjUzaS0yaUdRUzhOYXNHY0lLeDNXWGlwZEhDZjVqZ18yY2llRjBzOFZMN09TamItQVFTdHo5Y0twNVFyNmQ4Z3pCSUpsNnJSN1oxLUtyZ2dCanExWGd5XzBHcWMyVjVSLW9GaDZmYkFvWmJTODdfQkxTZkk3eTM2OFU0WmY3NS1UVVlPcElhYmFhNWdfQVEy?oc=5",
+       "publisher": "FOX One",
+       "created": "2026-12-11T22:42:00+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Washington women",
+     "errors": [],
+     "record": "9-1",
+     "standing": "10th in Big Ten",
+     "espn_url": "https://www.espn.com/womens-college-basketball/team/schedule/_/id/264",
+     "last": {
+      "date": "2026-12-11T03:00Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": true,
+      "neutral": false,
+      "opponent": "Southern",
+      "opponent_rank": null,
+      "us": "60",
+      "them": "23",
+      "won": true,
+      "tv": "B1G+"
+     },
+     "next": {
+      "date": "2026-12-12T22:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/12 - 5:00 PM EST",
+      "home": true,
+      "neutral": false,
+      "opponent": "N Colorado",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "B1G+"
+     },
+     "headlines": [
+      {
+       "title": "Washington Women’s Basketball Postgame Press Conference: Southern",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWXFpQW54X3Zkc1VRSDNHbTVzTG9NQmVJTkl3WHZmblI1WHlGR0s1SzdsY3NoNGZSOWFZemhDVWRidGxEMVdfR0VaS0xLTnhfYm5YUlg1R3YzS0tpVHF5d0YxaE1hTHZXTmdmR1FNWVhoLXdLcVM3NmhndTNoVnh6RUpEV2JyWU9WZG9RcDV3QXRSWTdINlVqTG4zcUlidw?oc=5",
+       "publisher": "BVM Sports",
+       "created": "2026-12-11T18:39:10+00:00"
+      },
+      {
+       "title": "Oregon Basketball Unveils Custom Nike Sabrina 4 Shoes in New Photos for MCBB, WCBB Teams",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd2FtZ2Y5T2xlWnRZWEhySEhEdkJNdXQ5ZnBoLVR1aUxreExibUZtdVpGc25ZX0FCVWx4TnVKdGw0dmVpa19sYjZIenpYTlppY2x6TFRlZGU4NFY4aVREdDd4NDdmbHNNZ0p0bTltaExqSUQ1QzNQaERNZUNKbDNOU1hGUGNFMEJLcmRNZUJVNF9vY2ppc0UwSkJkMk1saDRzeDFFdWtiR0RFN2g5ajIyVnZXZl9KX2d3U1pnMVloeWEzOGM?oc=5",
+       "publisher": "Bleacher Report",
+       "created": "2026-12-11T17:18:16+00:00"
+      },
+      {
+       "title": "No. 16 Washington routs Southern 60-23 in strong defensive effort",
+       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPMVRTQ0c1ZEhyZC1ZQXllWnJxVExJcVctRmVpdXUycnVNZ3NTNEF2UGcyek82UG5RQm1ONGk0NGlSM1RSdTdPRWVfN2FBWk0wQXd0SEpMQURza1cxeTNiZFdLMUQzWExYaXh2cHF2ZDNNS1VTeVpSM28wRjI1b0NTc2pwVmpnVlY0S3I0eEZac2dIZHZjTzROTzAyZFFLNDB0RVJDTjd4MWdjb2VOMHFvUHRFQmNmd1BwSTZBRnJVV0VyMUxDVkp2TTJKT1J3UjdJUE1PTWxSRG04U3NzQmp6emJvT0tuUU5CZy1zZWpWOU5URy1FUEp0RG9FemNYREU4QXBHaGE4QUM?oc=5",
+       "publisher": "Huskies Wire",
+       "created": "2026-12-11T13:01:00+00:00"
+      }
+     ]
+    }
+   ],
+   "method": "espn+news",
+   "source": "Results from ESPN, headlines from Google News",
+   "status": "ok",
+   "items": []
+  }
+ ]
+}
