@@ -1,5 +1,5 @@
 {
- "resolved_at": "2026-12-05T21:01:14.764550+00:00",
+ "resolved_at": "2026-12-13T04:59:07.880519+00:00",
  "fingerprint": "fc36db34887f3ea4cb4aa7eaec2a7853589fd54c",
  "people": [
   {
@@ -11,7 +11,7 @@
     {
      "id": "A5052244076",
      "name": "Alia Joy Crum",
-     "works": 142,
+     "works": 136,
      "fields": [
       "Health Professions",
       "Neuroscience",
@@ -32,7 +32,7 @@
     {
      "id": "A5068991077",
      "name": "Cameron Thomas Ellis",
-     "works": 70,
+     "works": 71,
      "fields": [
       "Medicine",
       "Neuroscience",
@@ -48,13 +48,14 @@
    "ids": [
     "A5003160263",
     "A5136176527",
-    "A5164027474"
+    "A5164027474",
+    "A5071853217"
    ],
    "profiles": [
     {
      "id": "A5003160263",
      "name": "Judith E. Fan",
-     "works": 188,
+     "works": 180,
      "fields": [
       "Computer Science",
       "Neuroscience",
@@ -83,33 +84,31 @@
       "Social Sciences"
      ],
      "orcid": null
-    }
-   ],
-   "rejected": [
+    },
     {
      "id": "A5071853217",
      "name": "Judy Fan",
-     "works": 6,
+     "works": 10,
      "fields": [
       "Computer Science",
       "Engineering",
-      "Medicine"
+      "Neuroscience"
      ],
-     "orcid": "https://orcid.org/0000-0001-7300-1563"
+     "orcid": null
     }
-   ]
+   ],
+   "rejected": []
   },
   {
    "name": "Tobias Gerstenberg",
    "ids": [
-    "A5039540205",
-    "A5039885663"
+    "A5039540205"
    ],
    "profiles": [
     {
      "id": "A5039540205",
      "name": "Tobias Gerstenberg",
-     "works": 490,
+     "works": 459,
      "fields": [
       "Computer Science",
       "Decision Sciences",
@@ -117,18 +116,6 @@
       "Psychology"
      ],
      "orcid": "https://orcid.org/0000-0002-9162-0779"
-    },
-    {
-     "id": "A5039885663",
-     "name": "Simon Stephan",
-     "works": 74,
-     "fields": [
-      "Arts and Humanities",
-      "Computer Science",
-      "Mathematics",
-      "Psychology"
-     ],
-     "orcid": "https://orcid.org/0000-0002-6557-9637"
     }
    ],
    "rejected": []
@@ -142,7 +129,7 @@
     {
      "id": "A5055286510",
      "name": "Ian H. Gotlib",
-     "works": 783,
+     "works": 756,
      "fields": [
       "Medicine",
       "Neuroscience",
@@ -162,7 +149,7 @@
     {
      "id": "A5043402161",
      "name": "Kalanit Grill-Spector",
-     "works": 278,
+     "works": 274,
      "fields": [
       "Computer Science",
       "Medicine",
@@ -182,7 +169,7 @@
     {
      "id": "A5044662209",
      "name": "Laura Gwilliams",
-     "works": 84,
+     "works": 70,
      "fields": [
       "Neuroscience",
       "Psychology"
@@ -201,7 +188,7 @@
     {
      "id": "A5082558628",
      "name": "Jeanne L. Tsai",
-     "works": 179,
+     "works": 174,
      "fields": [
       "Psychology",
       "Social Sciences"
@@ -220,7 +207,7 @@
     {
      "id": "A5064737347",
      "name": "Emily M. Chen",
-     "works": 39,
+     "works": 35,
      "fields": [
       "Neuroscience",
       "Psychology"
@@ -260,8 +247,10 @@
     {
      "id": "A5032494264",
      "name": "Leslie J Remache",
-     "works": 8,
+     "works": 10,
      "fields": [
+      "Health Professions",
+      "Medicine",
       "Psychology",
       "Social Sciences"
      ],
@@ -279,7 +268,7 @@
     {
      "id": "A5136496394",
      "name": "Peter Zhu",
-     "works": 15,
+     "works": 16,
      "fields": [
       "Decision Sciences",
       "Psychology",

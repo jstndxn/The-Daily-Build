@@ -1,0 +1,609 @@
+{
+ "title": "The Daily Build",
+ "motto": "Projects, workflows, small computers and the home teams, collected every morning.",
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T20:57:40.381213-08:00",
+ "timezone": "America/Los_Angeles",
+ "lead_section": "research-papers",
+ "sections": [
+  {
+   "id": "side-projects",
+   "title": "Side Projects",
+   "status": "error",
+   "error": "HTTP Error 404: Not Found",
+   "items": []
+  },
+  {
+   "id": "claude-workflows",
+   "title": "Claude Workflows",
+   "status": "error",
+   "error": "HTTP Error 404: Not Found",
+   "items": []
+  },
+  {
+   "id": "raspberry-pi",
+   "title": "Raspberry Pi",
+   "status": "error",
+   "error": "HTTP Error 404: Not Found",
+   "items": []
+  },
+  {
+   "id": "research-papers",
+   "title": "Research Papers",
+   "type": "papers",
+   "method": "openalex",
+   "tracked": 12,
+   "unmatched": [],
+   "period_days": 7,
+   "source": "New papers from OpenAlex, published in the past 7 days",
+   "status": "ok",
+   "items": [
+    {
+     "work_id": "W7250207513",
+     "title": "Intuitive Judgments of Task Difficulty",
+     "url": "https://doi.org/10.31234/zhbsy",
+     "flair": "Peter Zhu",
+     "authors": "Peter Zhu, Adani Bennett Abutto, Mika Asaba, Aalap Shah and 5 others",
+     "publisher": "Preprint",
+     "published": "2026-12-10",
+     "forthcoming": false,
+     "type": "preprint",
+     "excerpt": "How do we know how hard it is to complete a task before even trying? Although an intuitive sense of difficulty is critical to many of our everyday decisions, its underlying cognitive processes are not well understood. Using block-building as a case of long-horizon object manipulation tasks that…",
+     "abstract": "How do we know how hard it is to complete a task before even trying? Although an intuitive sense of difficulty is critical to many of our everyday decisions, its underlying cognitive processes are not well understood. Using block-building as a case of long-horizon object manipulation tasks that require extended action sequences, this work brings together online adult behavioral, developmental, cross-cultural, and virtual reality methods to investigate how humans (n = 535 adults, n = 445 children) judge novel task difficulty. We find that judgments of task difficulty reflect an intuitive understanding of action costs (e.g., time needed to complete the task, Exp. 1), emerge early in life (Exp. 2), show similar patterns despite significant differences in cultural experiences (Exp. 3), and flexibly adapt to changes in the latent properties of one's physical environment (e.g., friction between blocks; Exp. 4). These findings suggest that human intuitions about difficulty involve more than just simple visual heuristics or extrapolations from past experience. Rather, they raise the possibility that these intuitions are grounded in an abstract understanding of how we plan actions in the physical world, which supports powerful and flexible reasoning about the difficulty of novel tasks.",
+     "score": null,
+     "summary": "How do people judge how difficult a task will be before attempting it? Researchers used block-building tasks and online behavioral, developmental, cross-cultural, and virtual-reality studies with adults and children to investigate these judgments. They found that people’s estimates reflect the actions’ likely costs, appear early in life, show similar patterns across different cultural experiences, and adapt when the physical environment changes, such as when friction between blocks changes. The findings suggest that difficulty judgments may draw on an abstract understanding of how actions are planned, rather than only on visual shortcuts or past experience."
+    },
+    {
+     "work_id": "W7248777807",
+     "title": "Remembering the details : interactions between goal representations and episodic remembering",
+     "url": "https://doi.org/10.25740/zg122zd8193",
+     "flair": "Cameron Ellis",
+     "authors": "Douglas S. Miller, Anthony D. Wagner, Cameron Thomas Ellis, Justin Gardner and 3 others",
+     "publisher": "Stanford Digital Repository",
+     "published": "2026-12-08",
+     "forthcoming": false,
+     "type": "dissertation",
+     "excerpt": "",
+     "abstract": null,
+     "score": null
+    }
+   ]
+  },
+  {
+   "id": "pro-sports",
+   "title": "Pro Sports",
+   "type": "sports",
+   "teams": [
+    {
+     "name": "Giants",
+     "errors": [
+      "r/SFGiants: HTTP Error 429: Too Many Requests"
+     ],
+     "record": "65-97",
+     "standing": "4th in NL West",
+     "espn_url": "https://www.espn.com/mlb/team/schedule/_/name/sf",
+     "last": null,
+     "next": {
+      "date": "2027-03-25T04:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "TBD",
+      "home": true,
+      "neutral": false,
+      "opponent": "Rockies",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "MLB.TV"
+     },
+     "headlines": [
+      {
+       "title": "Brett Butler Gave the Giants a Different Kind of Offensive Weapon",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQzB4UHdid0kzRy1pS2VObG82OC1mNXU0T0pkcmNITzlUUFBKVUZtQ0ttS3k5bEVjN3dabjJtX1BnUlVGQmxQS0xOZzJCZklGblcwMi1RWlhDQlhnSlJKb1VNa2JpUDhiMXVmaU56cU9sVGJtcGgwLTNMdVNJWUt1bzd5U045czZubmVQZFZjTE1oZGNyeE5fSWd1a2VxeFdYZFE?oc=5",
+       "publisher": "Sports Illustrated",
+       "created": "2026-12-13T03:00:00+00:00"
+      },
+      {
+       "title": "Giants Prospect Rebounds From Double-A Struggles to Reach Triple-A",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMzg3bTJqT0VDd2g0SnNvUFpDMWhmUWRVVU55enJLTjA3TUR1a0l5N1BjcTNNZTRuYjdtWm9oajBUN3RIV0l6d0dhWDVpRkxMTHNwcHkwd0lqUEZPM2FVcFY5Ym12ODhvaXJCY1dGeEZ0UEpOOXJZMVpGdGJhSmRmMEY5dC1fUndDbUxQZ01ValNIT1FVZExtTkFObW9xV1VCdm54d0o5TzBNS2JGdlpIQg?oc=5",
+       "publisher": "roundtable.io",
+       "created": "2026-12-13T00:47:09+00:00"
+      },
+      {
+       "title": "New York Mets’ $34 Million Bust Pitcher Quietly Signed with Reds",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMUFCREd4WENsVGdVSmNaZTc4anN3b1lSdEtiZFRZQmFHVFBITVhwdF9DejlJVlJQSDN6aC1MMWxoQ3dUalRiYk1vZlc5WWdKakJsb2FWSzQ5c0ZfSXVMcXRnOVdKbVVrRlhCWGd2bU5BbjJ4ZHV0cnQ0b1daSFVaLUlhZ1U?oc=5",
+       "publisher": "Yahoo Sports",
+       "created": "2026-12-13T00:34:00+00:00"
+      }
+     ]
+    },
+    {
+     "name": "49ers",
+     "errors": [
+      "r/49ers: HTTP Error 404: Not Found"
+     ],
+     "record": "11-1",
+     "standing": "1st in NFC West",
+     "espn_url": "https://www.espn.com/nfl/team/schedule/_/name/sf",
+     "last": {
+      "date": "2026-12-06T18:00Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": false,
+      "neutral": false,
+      "opponent": "Giants",
+      "opponent_rank": null,
+      "us": "33",
+      "them": "23",
+      "won": true,
+      "tv": "Fox"
+     },
+     "next": {
+      "date": "2026-12-13T21:25Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/13 - 4:25 PM EST",
+      "home": true,
+      "neutral": false,
+      "opponent": "Rams",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "Fox"
+     },
+     "headlines": [
+      {
+       "title": "Obscured By Talent In Division, 49ers' Mid-2020s Roster-Building Approach Fuels Unique Frontrunner",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HS2RiTGR5WVdoZTUwMUJfMEt2Y2tqSFFkeGlZY3kzamw3ZVpvSktfaXpzdW1ZT0ViRmZub1IyX0Z0Ykh5d2VxZDlteVhKZW1LNFpOR0tEZVdrWm9V?oc=5",
+       "publisher": "ProFootballRumors.com",
+       "created": "2026-12-13T03:30:00+00:00"
+      },
+      {
+       "title": "Rams vs. 49ers Week 14 Picks & Predictions | Can Anyone Stop San Francisco?",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdzRFQ2FONjZqTlVHd01KZGJPQnpPWlhvLTVQLU5jZmtSck80ZkdZRkQ3N0wzcHFOejhfUGlPUGR5aDhKdFc0ejI2VmE2cUE2cHh6OVlGckhHU0Z3WDlsN19nLW42cGFWNGFoUHh1WWdhbnUzbGllWS0zTzhXa0piMG13?oc=5",
+       "publisher": "Yahoo Sports",
+       "created": "2026-12-13T02:51:00+00:00"
+      },
+      {
+       "title": "Experts release updated Rams vs. 49ers predictions after Mike Evans, Deebo Samuel injury news",
+       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNVctZ1J1elJyRUlKdWlkQ3pTSHp2b0E4RDdfZzM2MVZSbUFURm5Vak5IWDQ1ZXl4a0NSOGRaQ0cwZGlBYnU3S2ZBZk5waURfVTR2TzUzMEtfSk9FLThlSjA3Yk1JcklVc0FhcTdqX2pNVE5CQmc1OWU1WjJxXzhyT2g3aERybEN0YnhicTVWdDdiWkR1VV92NDZDZDZMbURyVFBhV0ZJUTVFenZrdG1mQnIxZV9SaTd6Y3RVNXV2UVJ4bW1oX1YtLTBWNUVDNl9PZ3ZkY1Bn?oc=5",
+       "publisher": "OregonLive.com",
+       "created": "2026-12-13T02:15:00+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Seahawks",
+     "errors": [
+      "r/Seahawks: HTTP Error 429: Too Many Requests"
+     ],
+     "record": "7-5",
+     "standing": "2nd in NFC West",
+     "espn_url": "https://www.espn.com/nfl/team/schedule/_/name/sea",
+     "last": {
+      "date": "2026-12-08T01:15Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": true,
+      "neutral": false,
+      "opponent": "Cowboys",
+      "opponent_rank": null,
+      "us": "36",
+      "them": "10",
+      "won": true,
+      "tv": "ESPN"
+     },
+     "next": {
+      "date": "2026-12-13T21:25Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/13 - 4:25 PM EST",
+      "home": true,
+      "neutral": false,
+      "opponent": "Giants",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "Fox"
+     },
+     "headlines": [
+      {
+       "title": "Stacy Rost: 4 numbers to know for Seahawks vs Giants",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZXFxRXBuS2N3Z2hXTTRVa0pzQjdGbEdlZzhBcnFmeXpnQ0pIbGYtYzVHbVFia2kyUHBkX0FLZzBoSHlZM2czSnkyMjNpcGpKVkdMc0l0d0JPOE4yZ1dVWV9wTFJUNm5XVHN3b2FnZVJBZUNRZC04SnNWd2NNUVFSV05uTUZiZ2tvRmhkMHdUdThwTGdYNm9PcVhwUDN6bGs1aHAxU0lXQkFsdDZ5OUFpb2hlUQ?oc=5",
+       "publisher": "Seattle Sports",
+       "created": "2026-12-13T03:46:16+00:00"
+      },
+      {
+       "title": "How to watch Seattle Seahawks vs New York Giants NFL game LIVE: Seahawks coach Mike Macdonald faces longtime mentor John Harbaugh, online streams, TV channels, and kick-off time",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU0I3VzNRYzNZVXRmNTZMOXhrR2dCdnk4ckV6cDJCU0tHd1pPMnJSLWZqOHhxaThFQ0FJQUJFV2FqRlBSNUtkcG12RnB3S2RBZXA0UkFHWXNKcUlDZFlJQmhhcTZILWNXMndSRS1RS3RESHJ0bVU3VVpfYjdaTW1FakNGeFh4eEI0VjVMT3Q3UGJXMXdVbkVoZnVxa3I2Y0JrcjlLM0MydkZsalN5SF9IUnpaa1ZOaUpVX21VOQ?oc=5",
+       "publisher": "Goal.com",
+       "created": "2026-12-13T03:46:11+00:00"
+      },
+      {
+       "title": "Start Seahawks TE AJ Barner in fantasy football in Week 14",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX0hCTEpGS2VSaWNZTGpiU2FUYndBbEV6eGQyYndaRGRoQW9XVExITXkyUE5xVk1ETWpVQ0dna3JrclA1RkZ3Q29XTmxuUDJDNEh6OEszOURiWHFaZ1o0bHV3UkdQRlA5NUdSa1ctdGpfMHJPRVNvNjBOeTRtN3NVODhVUkxnTkVuVUhpbQ?oc=5",
+       "publisher": "Yahoo Sports",
+       "created": "2026-12-13T03:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Mariners",
+     "errors": [
+      "r/Mariners: HTTP Error 404: Not Found"
+     ],
+     "record": "76-86",
+     "standing": "3rd in AL West",
+     "espn_url": "https://www.espn.com/mlb/team/schedule/_/name/sea",
+     "last": null,
+     "next": {
+      "date": "2027-03-25T00:10Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "3/24 - 8:10 PM EDT",
+      "home": true,
+      "neutral": false,
+      "opponent": "Red Sox",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "MLB.TV"
+     },
+     "headlines": [
+      {
+       "title": "How a gamble on Junior gave Seattle a franchise icon",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVjdQTEluTjJWYVlRMi1YMFpQZFFtbThuSk5CX3Y0SlNBNzlOUzYyM3EwZkpTM0JKZXM2UGkwcDRSQ2VGbHl4R2tnOUZxeG5xUFhiNTVVVXpJN2dzUTZPMWlJVUdwMUFRSlVUMWFlOXBNOFFNYmxGRWxfME91YndqUTNIUVlNS1pFLTlrNmFRZw?oc=5",
+       "publisher": "BVM Sports",
+       "created": "2026-12-13T01:42:31+00:00"
+      },
+      {
+       "title": "Seattle Mariners: ESPN's Buster Olney Thinks Salary Cap Could Help Club in Some Ways",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdnpIajJ4WE9PZ09OTmhpV2tXWHRjekhCSUlUY1pSMXVYNDlzRXJaOWVyOWl6bFNWbWVZTWkwR1ctMkpJS0d4YWpOLUZBRGhGbW5SN0JLMEo1N3RFOHZjeERSN19uSUljcFJGSzBxQzhSMXYyQXBSZ0RxT0kzakwyRlM4Y2ZfclNFRkdIWjNlVlA0enhK?oc=5",
+       "publisher": "Yahoo Sports",
+       "created": "2026-12-13T01:30:22+00:00"
+      },
+      {
+       "title": "Mariners Made Three Trades to Pursue Shohei Ohtani in 2017, One Day Later He Chose the Angels",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVGpmWk12cjUxOE5YNHNZdkpYcUoyNUVfaU1qWjJCdTEzR0hwdGZxT28ta2JRM2NCb2RQWFFqVk9MTnc2LXRCaVJfRGJxNXItaWVYMDhRa2xxNlY3QndXSVJyU1V1UmpaRnplN003SHptV1FPdkVwd2VtcTF1NjBtT1FRN0lwN3hQY2lBZl9fUQ?oc=5",
+       "publisher": "Yahoo Sports",
+       "created": "2026-12-13T00:50:00+00:00"
+      }
+     ]
+    }
+   ],
+   "method": "espn+news",
+   "source": "Results from ESPN, headlines from Google News",
+   "status": "ok",
+   "items": []
+  },
+  {
+   "id": "college-hoops",
+   "title": "College Basketball",
+   "type": "sports",
+   "teams": [
+    {
+     "name": "San José State men",
+     "errors": [],
+     "record": "7-4",
+     "standing": "1st in Mountain West",
+     "espn_url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/23",
+     "last": {
+      "date": "2026-12-13T02:00Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": true,
+      "neutral": false,
+      "opponent": "Southern Utah",
+      "opponent_rank": null,
+      "us": "82",
+      "them": "71",
+      "won": true,
+      "tv": "MW+"
+     },
+     "next": {
+      "date": "2026-12-19T03:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/18 - 10:00 PM EST",
+      "home": false,
+      "neutral": false,
+      "opponent": "Stanford",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "ACCNX"
+     },
+     "headlines": [
+      {
+       "title": "Spartans Sign Coker University Transfer Christian Johnson - SJSU Athletics - Official Athletics Website",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVkZZckFtczdXUGpwTUh0WFEtbVdpSHNZNlA2c1JhLWJFZHRwVVlOdmFkOGpQSkFCS0tDZGtoR096dVcza0JmeWlHaWUzSkV5eHdQX09HNGE0cEZjM3gyV3VKRDhnZjcyT2p1SUNualdqR2RnMFZjOHFhOTViVElXN3R1WU96Y0hNTVdUam9WbWdyWnVDU3BTTUJLVXFMTDA?oc=5",
+       "publisher": "San Jose State Spartans",
+       "created": "2026-12-10T22:59:06+00:00"
+      },
+      {
+       "title": "Austin Peay State vs. Air Force: Where to Watch, TV Channel and Time (Dec. 10)",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQlFzNWxNR3llX19Wd1VRbGZ1eFFITFVHa0R6UjJqeDZBNllncnh0QTVGRlpCRjlWZjFvMkpHWEhmSDBEZXZQUjdneEFBRVpmSnI2SGtselNYdjV3R1N1QTZ0T1ZrZno3ZG1PcHMzY3E3eEZTUThvN0JkQWhaalc3WkxfOUlMNFE2dHIwd2Y3QTlsOG1nY0xFbGN3?oc=5",
+       "publisher": "Fubo",
+       "created": "2026-12-10T12:22:12+00:00"
+      },
+      {
+       "title": "Michigan State Faces Maryland in Big Ten Basketball Showdown",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUjl5a01lZ0E3ejBsckdmdF8tZ2djc3ppWFc1alJuLVZzVjlfckgyNTNBM0k4OXQ3c3RpRkRqZkl1dWhJOWpnSU56WHVmU0xURFd1cE5sWkRKWHVvOTdXRVN3QlNXYWlJbVp3anphMjRUM3FoRkx3cmRNWjQ3cUhVR2lmYlllbTFoR2N3?oc=5",
+       "publisher": "cwibc.co.id",
+       "created": "2026-12-10T02:26:53+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Stanford men",
+     "errors": [
+      "news: HTTP Error 429: Too Many Requests"
+     ],
+     "record": "7-4",
+     "standing": "1st in ACC",
+     "espn_url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/24",
+     "last": {
+      "date": "2026-12-06T21:00Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": true,
+      "neutral": false,
+      "opponent": "Pacific",
+      "opponent_rank": null,
+      "us": "62",
+      "them": "49",
+      "won": true,
+      "tv": "ACCNX"
+     },
+     "next": {
+      "date": "2026-12-15T03:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/14 - 10:00 PM EST",
+      "home": true,
+      "neutral": false,
+      "opponent": "N Colorado",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "ACCNX"
+     }
+    },
+    {
+     "name": "Stanford women",
+     "errors": [],
+     "record": "6-5",
+     "standing": "5th in ACC",
+     "espn_url": "https://www.espn.com/womens-college-basketball/team/schedule/_/id/24",
+     "last": {
+      "date": "2026-12-03T00:15Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": false,
+      "neutral": false,
+      "opponent": "Auburn",
+      "opponent_rank": null,
+      "us": "62",
+      "them": "69",
+      "won": false,
+      "tv": "SEC Network"
+     },
+     "next": {
+      "date": "2026-12-13T21:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/13 - 4:00 PM EST",
+      "home": false,
+      "neutral": false,
+      "opponent": "California",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "ACC Network"
+     },
+     "headlines": [
+      {
+       "title": "Oklahoma State QB Drew Mestemaker declares for NFL Draft, will miss Pop-Tarts Bowl vs. Clemson",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tcW5KN0NRZFNWMWIwRS1rMjJRRWdhbTBlUVI4N1lYV09qSFp6M18wZzZVWXA4b1RyRlBCbndUYVdnSWtDT1ZxMTZkd1hEWmpMeVJuM3g2QjN6RTZVSHpOeGFBcnh0SGtibi1xTmRiN0czTU5zdFU0WmhnTQ?oc=5",
+       "publisher": "ACC Sports Journal",
+       "created": "2026-12-12T20:37:20+00:00"
+      },
+      {
+       "title": "Women’s Basketball Wraps Homestand Versus Eastern Washington",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbXBSOHJ1c1BvU0lyelh6SnBnNllGaTNSalc5Vlg4NkdTeTk2VmVzN05mNGUybDhyUENxWGpjOV9qdXZNcDhKaXRsLU1QTkt6RlNDRDk3bDN5UHZtS05XSnJOdTNLUUdUOGpYYTY0dzMwaHJVWmhkUUNjUkdSVk80SndQcjJUaWE3cWhjUXZmRkRQN1FKU3UxbktLcVNZUGllVEZXSG1hVnFXRms0QnB3T1dB?oc=5",
+       "publisher": "Cal Poly Athletics",
+       "created": "2026-12-12T19:10:29+00:00"
+      },
+      {
+       "title": "ACC Men's Basketball Roundup, Dec. 11: NC State",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iY1hhNFFseGZwc2FKUXBQUXIxZDVkeG5tM1JFWDRKdklUNGFwektYUS1pMjBrcUh1SFUtOWRiYWNUUG5sNG5BdzczWmlCNG9jNWltaXZQNS12MXFTbEhfTGVMTHl6NDhuRU5yVWk5VQ?oc=5",
+       "publisher": "ACC Sports Journal",
+       "created": "2026-12-12T11:50:25+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Santa Clara men",
+     "errors": [],
+     "record": "8-3",
+     "standing": "1st in WCC",
+     "espn_url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/2541",
+     "last": {
+      "date": "2026-12-06T01:00Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": false,
+      "neutral": false,
+      "opponent": "Grand Canyon",
+      "opponent_rank": null,
+      "us": "78",
+      "them": "83",
+      "won": false,
+      "tv": "MW+"
+     },
+     "next": {
+      "date": "2026-12-13T04:59Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/12 - 11:59 PM EST",
+      "home": false,
+      "neutral": true,
+      "opponent": "Murray St",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "CW"
+     },
+     "headlines": [
+      {
+       "title": "Racers men's basketball looks ahead to a major test against Santa Clara in Vegas",
+       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQSk4wS0tVRTRhaFNuZFk0TVZCZ0NjblFGNlp4Y3lkX1Zua05nU0NHaUtLTTdnX3lZRHNBZmp1WjhNbnFvMVV1aTdkX3Q5Z084UWlzVXhaamNtNS0ya1RKN2VUUGozZ0g2UHJjWFdEQ2lsdDdDQmNsRGxyNUNENTFvMk4yU0djZkdDbDBQNTQ3NWJOeTZJWWRSMDBWYWc4bmxPeEtsNjZwQzJKYzNxLTZSV0Z3d2NjcDVvUXRHcFhBOXBOQzAyeUlNLWRERTdUUXgtVnBkeVVtUEdobk9PMjlFamU2dWJNdzRHM1FXN3ktWlY1aWoxYWc?oc=5",
+       "publisher": "WPSD Local 6",
+       "created": "2026-12-12T14:40:31+00:00"
+      },
+      {
+       "title": "Defensive step-up, star duo grab gritty OT win at Memphis",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdlduTTNlOURUUDlMblYwVXc4YmN3WHI0ekRyQ0NNSDlQajV5bWU2YjhydkxhVUVGY0x4czd3aGtWY3lUODFSOFpoWkN4N2ttZS16STM2LTlIaWZ1dlNzOVp3aTBDMUR2Vl94clh2UTBTamxZZEhKNDhpREtrLUU4OGRDVUFvS1VDTFpzM1EzdXVsYnE0?oc=5",
+       "publisher": "BVM Sports",
+       "created": "2026-12-12T08:15:23+00:00"
+      },
+      {
+       "title": "Boise State vs. Texas A&M - Corpus Christi - Broncos All-Access - Powered by SIDEARM Showcase",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92ZWFldC1vZm80UE4wejJYUktCY3RkUVB0SGEtY2JkMFdPam9LREtoYVZaMHB4NThiWjNZenRjSUd3T1FrQ0FQQ05VS3k0SGdvV3hEUmhCZFBORGJvaXc?oc=5",
+       "publisher": "Boise State University Athletics",
+       "created": "2026-12-12T05:02:38+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Washington men",
+     "errors": [],
+     "record": "7-4",
+     "standing": "14th in Big Ten",
+     "espn_url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/264",
+     "last": {
+      "date": "2026-12-09T03:00Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": true,
+      "neutral": false,
+      "opponent": "Southern Utah",
+      "opponent_rank": null,
+      "us": "87",
+      "them": "63",
+      "won": true,
+      "tv": "BTN"
+     },
+     "next": {
+      "date": "2026-12-14T01:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/13 - 8:00 PM EST",
+      "home": true,
+      "neutral": false,
+      "opponent": "UCLA",
+      "opponent_rank": 12,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "BTN"
+     },
+     "headlines": [
+      {
+       "title": "3 UCLA Players Who Must Step Up Against Washington",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPd0FjRmZ1NXdjUlJUTHFNaFd2V2lGT3RiNTlzVlc0M05lNTVFMzctaktKeUJkTEZjZHNub2M3M0FxS2FCTW4wUWhUaTdFOGZOTHBJVGU2V0ppcmROWW5SbmVQYlpKQUlDcEpjN2pRUzBIQlZRdzFCQUlGQWo5bEVLQTJhTQ?oc=5",
+       "publisher": "Sports Illustrated",
+       "created": "2026-12-13T03:05:42+00:00"
+      },
+      {
+       "title": "UCLA Men's Basketball: Washington Preview",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcFhrVklUY19JXzh0RVlqVkR5bWRtYXJ5dF9fMnNhWTNnRkRDNzFWb0JfbFk1VDVDZDh2VllHdWQtREFKbGptZ3h1c2lnRTIwN1lmVERmemtMU1N4bk5qREZFeHl6Q29vcVhwc0lQWG1BVkRjbUVZcFQ2SDlTTGt0WnpfeXhZdkhTQnptV1VJeGdaZGVYWXliVA?oc=5",
+       "publisher": "247Sports",
+       "created": "2026-12-13T01:08:19+00:00"
+      },
+      {
+       "title": "No. 12 St. Cloud State Men’s Basketball Upended by Wayne State on the Road",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONnkzREhjTlFid2RXLXlaMTJQdFZHMkJtZUlmanl5WFkxeGVIZ19Hb3llQ2FrMmtfOUlqblkyNWp6R1gwbXd4ekRGTHlZNU50bkdhX2hObm1ldU1iTkxXZEtWcVBEUXY1YXc0RmJTN0VJaU5fUXBaVk9obmJJc0k5cExQckFROVB1V25penM2UlVNZ05oYl9Ra0VWOEpTQUhySkYtMWNRYVI2cktJTTBQeWdhNXJOeExuUjlpQ2dIcTlmdzREOUE?oc=5",
+       "publisher": "St. Cloud State University Athletics",
+       "created": "2026-12-12T23:01:46+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Washington women",
+     "errors": [],
+     "record": "10-1",
+     "standing": "10th in Big Ten",
+     "espn_url": "https://www.espn.com/womens-college-basketball/team/schedule/_/id/264",
+     "last": {
+      "date": "2026-12-12T22:00Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": true,
+      "neutral": false,
+      "opponent": "N Colorado",
+      "opponent_rank": null,
+      "us": "75",
+      "them": "58",
+      "won": true,
+      "tv": "B1G+"
+     },
+     "next": {
+      "date": "2026-12-18T03:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/17 - 10:00 PM EST",
+      "home": true,
+      "neutral": false,
+      "opponent": "Santa Clara",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "B1G+"
+     },
+     "headlines": [
+      {
+       "title": "Sarah Strong has 29 points, 14 rebounds and 8 assists to lead No. 6 UConn over Tennessee",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQalRFZko3LTNaMEx5QnB5cVdXeElQSXhqV1EwMTdPblZZanpKRllWT19uNkhSZDl3YTBTZkRTZ3NSSVV0VmFFRlhHeWxRUlBqMGp2b0FVejBoaUdrY2NCMGVMU2VRaS1Cbk9kNnZGclpZS3hQWmRwLWJTbHBxRkZZY3ZPVzJDYXhfRVR1c0d0emRvRldGajdvUnNBOGVUdV9sYXdlYWpXc050ZW02V0U1Mm4tU1dfSGNBT18weHpkZlRpVmVyUGc?oc=5",
+       "publisher": "The Washington Post",
+       "created": "2026-12-13T03:57:55+00:00"
+      },
+      {
+       "title": "Washington Women’s Basketball Postgame Press Conference: Northern Colorado",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc3FWNjEwM2pYQ2xiUk9lRnRRbkRTVzNCQll6dlhqLWZGNUtIVlk2QXdTZUxaSXgtUVhIVUU4REpmN0hGVXp3M2V3Tk93S1RoTFVRa1pyNW1BNVFOYlQ5TEwzYTBOUTV5dEVSTUdhVTltMnhSeHlSTUNnYnh5RXpkT3liMlJ4bHNMcDZGMkJoY1Npb3BWMElrU1hpWEFReUlrczJjS3RGUENsQQ?oc=5",
+       "publisher": "BVM Sports",
+       "created": "2026-12-13T03:29:26+00:00"
+      },
+      {
+       "title": "3 UCLA Players Who Must Step Up Against Washington",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPd0FjRmZ1NXdjUlJUTHFNaFd2V2lGT3RiNTlzVlc0M05lNTVFMzctaktKeUJkTEZjZHNub2M3M0FxS2FCTW4wUWhUaTdFOGZOTHBJVGU2V0ppcmROWW5SbmVQYlpKQUlDcEpjN2pRUzBIQlZRdzFCQUlGQWo5bEVLQTJhTQ?oc=5",
+       "publisher": "Sports Illustrated",
+       "created": "2026-12-13T03:05:42+00:00"
+      }
+     ]
+    }
+   ],
+   "method": "espn+news",
+   "source": "Results from ESPN, headlines from Google News",
+   "status": "ok",
+   "items": []
+  }
+ ]
+}
