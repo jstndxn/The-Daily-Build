@@ -1,0 +1,627 @@
+{
+ "title": "The Daily Build",
+ "motto": "Projects, workflows, small computers and the home teams, collected every morning.",
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T20:01:55.885687-08:00",
+ "timezone": "America/Los_Angeles",
+ "lead_section": "research-papers",
+ "sections": [
+  {
+   "id": "side-projects",
+   "title": "Side Projects",
+   "status": "error",
+   "error": "HTTP Error 404: Not Found",
+   "items": []
+  },
+  {
+   "id": "claude-workflows",
+   "title": "Claude Workflows",
+   "status": "error",
+   "error": "HTTP Error 429: Too Many Requests",
+   "items": []
+  },
+  {
+   "id": "raspberry-pi",
+   "title": "Raspberry Pi",
+   "status": "error",
+   "error": "HTTP Error 404: Not Found",
+   "items": []
+  },
+  {
+   "id": "research-papers",
+   "title": "Research Papers",
+   "type": "papers",
+   "method": "openalex",
+   "tracked": 12,
+   "unmatched": [],
+   "period_days": 7,
+   "source": "New papers from OpenAlex, published in the past 7 days",
+   "status": "ok",
+   "items": [
+    {
+     "work_id": "W7250207513",
+     "title": "Intuitive Judgments of Task Difficulty",
+     "url": "https://doi.org/10.31234/zhbsy",
+     "flair": "Peter Zhu",
+     "authors": "Peter Zhu, Adani Bennett Abutto, Mika Asaba, Aalap Shah and 5 others",
+     "publisher": "Preprint",
+     "published": "2026-12-10",
+     "forthcoming": false,
+     "type": "preprint",
+     "excerpt": "How do we know how hard it is to complete a task before even trying? Although an intuitive sense of difficulty is critical to many of our everyday decisions, its underlying cognitive processes are not well understood. Using block-building as a case of long-horizon object manipulation tasks that…",
+     "abstract": "How do we know how hard it is to complete a task before even trying? Although an intuitive sense of difficulty is critical to many of our everyday decisions, its underlying cognitive processes are not well understood. Using block-building as a case of long-horizon object manipulation tasks that require extended action sequences, this work brings together online adult behavioral, developmental, cross-cultural, and virtual reality methods to investigate how humans (n = 535 adults, n = 445 children) judge novel task difficulty. We find that judgments of task difficulty reflect an intuitive understanding of action costs (e.g., time needed to complete the task, Exp. 1), emerge early in life (Exp. 2), show similar patterns despite significant differences in cultural experiences (Exp. 3), and flexibly adapt to changes in the latent properties of one's physical environment (e.g., friction between blocks; Exp. 4). These findings suggest that human intuitions about difficulty involve more than just simple visual heuristics or extrapolations from past experience. Rather, they raise the possibility that these intuitions are grounded in an abstract understanding of how we plan actions in the physical world, which supports powerful and flexible reasoning about the difficulty of novel tasks.",
+     "score": null,
+     "summary": "How do people judge how difficult a task will be before attempting it? Researchers used block-building tasks and online behavioral, developmental, cross-cultural, and virtual-reality studies with adults and children to investigate these judgments. They found that people’s estimates reflect the actions’ likely costs, appear early in life, show similar patterns across different cultural experiences, and adapt when the physical environment changes, such as when friction between blocks changes. The findings suggest that difficulty judgments may draw on an abstract understanding of how actions are planned, rather than only on visual shortcuts or past experience."
+    },
+    {
+     "work_id": "W7248777807",
+     "title": "Remembering the details : interactions between goal representations and episodic remembering",
+     "url": "https://doi.org/10.25740/zg122zd8193",
+     "flair": "Cameron Ellis",
+     "authors": "Douglas S. Miller, Anthony D. Wagner, Cameron Thomas Ellis, Justin L. Gardner and 3 others",
+     "publisher": "Stanford Digital Repository",
+     "published": "2026-12-08",
+     "forthcoming": false,
+     "type": "dissertation",
+     "excerpt": "",
+     "abstract": null,
+     "score": null
+    }
+   ]
+  },
+  {
+   "id": "pro-sports",
+   "title": "Pro Sports",
+   "type": "sports",
+   "teams": [
+    {
+     "name": "Giants",
+     "errors": [
+      "r/SFGiants: HTTP Error 429: Too Many Requests"
+     ],
+     "record": "65-97",
+     "standing": "4th in NL West",
+     "espn_url": "https://www.espn.com/mlb/team/schedule/_/name/sf",
+     "last": null,
+     "next": {
+      "date": "2027-03-25T04:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "TBD",
+      "home": true,
+      "neutral": false,
+      "opponent": "Rockies",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "MLB.TV"
+     },
+     "headlines": [
+      {
+       "title": "Yankees Strike Deal With Giants to Acquire Infielder and Right-Handed Pitcher",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwMEs3ZGRJekt0NmYwa1pnNmh5R2kxOGNmbWlYTWpDSkxXaklPQXVLMzZVWFAyS19VTDhWWWhTaDQ1YnE4TmV0WElNaWtSQmRRS19Z?oc=5",
+       "publisher": "شبكة تواصل الإخبارية",
+       "created": "2026-12-14T03:48:44+00:00"
+      },
+      {
+       "title": "Brock Purdy’s Emotional Admission About Leaving Daughter’s Birth for 49ers-Giants Game",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU0xtRHllczVfbFYzXzdHTm9oNE5IbHA1bUZEX3QyNGFhM1NiOXpBd3hDQzhublVSVEtXcG5pQzRqRnlGbHVjRnJ5TGFHRG1tR3FwY3BWeklGT2tTSVpfWjRVZUR4aVhHTklLOFktbC1oN0l4SkVXSFlGMTJCWDZ6VTNHaWY5MzhrUlZKUENsNjFETTc5MENCOXRpN0JtUFdxdHk1T0dEX1U1SkdFaU5B?oc=5",
+       "publisher": "Heavy.com",
+       "created": "2026-12-14T03:44:00+00:00"
+      },
+      {
+       "title": "Yankees make trade, acquire two prospects from Giants",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONDNPdmJvbTRNSE9PVXZUcnNORVpJN2VLSVJheVFPSnZUem4wZGFEaEJRSkw4RVhOYlU5WTNfWVUyRTFMNWVaRGR3NFVwaTRJOVlVLUZBNzBSRHhPVnppMndHaWl4c1NsRGRWTEpxb2FMbzdHX1kyUDAwSGZtdi1Da3I1V1Q?oc=5",
+       "publisher": "The Big Lead",
+       "created": "2026-12-14T03:31:41+00:00"
+      }
+     ]
+    },
+    {
+     "name": "49ers",
+     "errors": [
+      "r/49ers: HTTP Error 404: Not Found"
+     ],
+     "record": "12-1",
+     "standing": "1st in NFC West",
+     "espn_url": "https://www.espn.com/nfl/team/schedule/_/name/sf",
+     "last": {
+      "date": "2026-12-13T21:25Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": true,
+      "neutral": false,
+      "opponent": "Rams",
+      "opponent_rank": null,
+      "us": "27",
+      "them": "12",
+      "won": true,
+      "tv": "Fox"
+     },
+     "next": {
+      "date": "2026-12-18T01:15Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/17 - 8:15 PM EST",
+      "home": false,
+      "neutral": false,
+      "opponent": "Chargers",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "Prime Video"
+     },
+     "headlines": [
+      {
+       "title": "49ers’ secondary takes a crucial injury blow late in win over Rams",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQclZjY1FuYUdXUk1lbmVIWVRoTlM1NEEtUjU1YWNVYm41cXRXX2lWLUkya3M5WDBsNkNhd0dqcmotTlkwaE1laWxWdjA3SXFxWlBJb25zVlpOeE40cnRuUF9ndlJtUk1YQVcxVi1WZFJpMldFYU9LTW5RTXRZbmJ4RmdvT3o2TFkwY0NhR3VfN2VEejQ?oc=5",
+       "publisher": "Yahoo Sports",
+       "created": "2026-12-14T03:55:50+00:00"
+      },
+      {
+       "title": "How the 49ers made the Rams most feared weapon disappear — twice",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbmdmSHJsMUd1WUNvdkZmNGpDVEc0ejZXQXFsbF9iUF9tUk1VeXQxX2Fkc0FCTVBGQXNRODJHSlBPYjhDUUlEQjlsY1h4U3haY3Q1Q2pidGtzU0R5aDBackZtT25NVlVoNGJ2X19sSnJkdnh0UGQtZGZlcjQ5b29UV1NBUWpqbVk?oc=5",
+       "publisher": "Yahoo Sports",
+       "created": "2026-12-14T03:35:00+00:00"
+      },
+      {
+       "title": "Nick Bosa throws subtle shade at Rams QB Matthew Stafford, refs after 49ers' win",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObDZWRzZmWVI3eWJZY25pWFRSeDBfR2tZWHF5NW5lbDhWZDREamNsS2xteC02ckZVTE4wMU5NeEVEWUJoQ3ZMVHZvQl9qN0gzYlVucGUyQU9aMUxQejlrSzJ3UEtRd2ViVXptSHJwcnM2aG5HbFZ4RjlPRmJGS1c2d0pXMGdJbmxZazZ2RWRSVk01Z3k4NVh2SVlvdHZYWVZ4TFBaQm42QmhFd9IBsgFBVV95cUxQWXN2Tk9kMi1xRVFsaHdxelJDVjdKR1ZpczBoaG1wTUt2cUIxVTlNYTB4bUVNOU1IQkFSNFRkdjZoN0g2UlZVdTN2WnNvR2NzOERJa1NCekJjOWNKd3RlSnNkTnplUmdJWkVJa2oxT2N3QjFNRnBITE00bHJ1SE5rcVpkRFUyVnVzdm9oQ0hVY0xFSE1Ydjl0c1hnNVBQZ2ZmOFY3WHdFZExSTERMMFRtM2Rn?oc=5",
+       "publisher": "NBC Sports Bay Area & California",
+       "created": "2026-12-14T03:33:45+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Seahawks",
+     "errors": [
+      "r/Seahawks: HTTP Error 429: Too Many Requests"
+     ],
+     "record": "8-5",
+     "standing": "2nd in NFC West",
+     "espn_url": "https://www.espn.com/nfl/team/schedule/_/name/sea",
+     "last": {
+      "date": "2026-12-13T21:25Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": true,
+      "neutral": false,
+      "opponent": "Giants",
+      "opponent_rank": null,
+      "us": "38",
+      "them": "10",
+      "won": true,
+      "tv": "Fox"
+     },
+     "next": {
+      "date": "2026-12-19T22:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/19 - 5:00 PM EST",
+      "home": false,
+      "neutral": false,
+      "opponent": "Eagles",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "Fox"
+     },
+     "headlines": [
+      {
+       "title": "Full Highlights: Seahawks vs. Giants | 2026 Week 14",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMnNqU25SU2hQV1JCZ19qUmdXYjlzZ0hhNzQ2TkZGUUhkMDNyTkFvVjUxQlpfX3F6cHUwZzl5NE1xQ1VGUDc1UTRSa1RkMnpNYkM1UWItQm5JbTRLdHhUQU16aUszX3c4R1o4a0dUMmRzS0xCbi0wcnc0Zk5LOGFqTG1kZw?oc=5",
+       "publisher": "Seahawks.com",
+       "created": "2026-12-14T03:56:15+00:00"
+      },
+      {
+       "title": "Seahawks dominate Giants, 38-10, as Sam Darnold throws five touchdowns to keep playoff hopes alive",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNelRaRFVfZ3UzSXhQOEI2akVqSzBrMXZnU3RsRGRYaktrSUstVUlzNFA2TTVCdE5XLWVSZDFhLWFHeGpSd1Q5M09yV0tCeWpSNXNCLTg1RE1yNkNqS0dMWnpwM2VoMEU0SVl0aTgyS2YtTEtTcS1lNWdQVWVUMWhjS1JxQU5HSnNQSHVXSjBiUHhRSUVxUUNJakR6c2RmeHB5ZXFPOVFmamREUnlUeEpVOVdZUXNpT2NvU08tX3NEUjBvLWRfbWJ2V1ZFclhnMWhQVS1sU0dhWGFCd001Z0hQZnBjOTgyZ9IB-gFBVV95cUxPcVNhZ0hCV3Q5VXBxU3RZcnY1elBOcXlOa0NRbTBYSU9ULUUxMTVKbmR1ckRPZ3NLNHVjRDNKdjgzQ2cxUXMzM3M2UVpoNUF1VWlhV243VWo5ZHRXSExGZ296bUstaGk1N3F1UmZWcnlGclpMNG9tc3dnb09PYVBQUFFDN1d1YW9NanFzZTJTOUllSFotbkNydjFjZFN2bzhjZURGTjZ4RlVrZkpYQjNGc0VRTUVXQlpLcmxrR0FzMTFTSFpaTVNmZHA5YnpnaS1xV09GUm84ODA0dzNOd1JLYV8xWGZfVURjaXVNMHFQaXRydURlN3lOM1V3?oc=5",
+       "publisher": "KIRO 7 News Seattle",
+       "created": "2026-12-14T03:53:00+00:00"
+      },
+      {
+       "title": "Top Seahawks takeaways from 38-10 drubbing of New York Giants",
+       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdklkYVh2MlB1M2NtQ3BpUVVhb0VERmhfVnpTczJxVHVMYkVxdVZ0aG51NnFUQXVDQU5aNXZ6cFdkLXhxQmZKekhITHdwXzZiTUJCVHR0bU8zaEVlcGNlcjNGNG5DQWluaHJ0dk8yTFkzWWZDaWtweUtKMmpIcko5UmNYRE53b2NrQ1JEbHM1SnJ4TWI4d3ZWZjJmWEVOM1E3bXRyb0t3VlFQZnZnOGZmZ0hINkR1X3JDamJhNFIxVlh6eWhHZ2dMSXB4YmlkX0djc0xOaEt3Yk4?oc=5",
+       "publisher": "Seahawks Wire",
+       "created": "2026-12-14T03:43:00+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Mariners",
+     "errors": [
+      "r/Mariners: HTTP Error 404: Not Found"
+     ],
+     "record": "76-86",
+     "standing": "3rd in AL West",
+     "espn_url": "https://www.espn.com/mlb/team/schedule/_/name/sea",
+     "last": null,
+     "next": {
+      "date": "2027-03-25T00:10Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "3/24 - 8:10 PM EDT",
+      "home": true,
+      "neutral": false,
+      "opponent": "Red Sox",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "MLB.TV"
+     },
+     "headlines": [
+      {
+       "title": "Seattle Mariners Quietly Add 3-Year MLB Player in Free Agency",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMmVTSTFHZDJ4bUhUcXRVV19Fd3poSFM4RThGS3ItN1U2X3QyN3NhdFFUZTVFOTY1aWh5OHY5aFB0bmhzaGpadzh1cXRMLUV3WWRSMmNaZlBRLTBkTmc1TTRtd0VsRlNaVkRDaVVhZ2FUcW1vRG9IdlFqQjloMW5KQUsyVjBSRFIxUzNR?oc=5",
+       "publisher": "Yahoo Sports",
+       "created": "2026-12-14T02:18:00+00:00"
+      },
+      {
+       "title": "Seattle Mariners Minor Leagues: 3 Team Prospects Who Can Contribute to Bullpen in 2027",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQWoyOGlTNzh0VldUY19TelJOdEF3UWNVZ2ZJMHBYbmRKUEJBNFFWaHc4SEVqZ3ZFeE0xLTRRMVpEZFk2c3RJN3BnVUpVbTh6dFREZkxZalhDUHJYQlY1MXVjOVZIMk9PaDFOTDZENFpEV2MzVzd2NFRVRXpXaW5hT0Vkcy0xRmo4aDdIREZR?oc=5",
+       "publisher": "Yahoo Sports",
+       "created": "2026-12-14T02:02:00+00:00"
+      },
+      {
+       "title": "Mariners Sign Outfielder Steward Berroa to a Minor League Contract",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUXlORUs3OHFBOU0yRXY5OUMtZVVTS0liM29tdlFzdXpXdFg2TW8zQjl6NjZuWmtnZHdNcDV6U19IRzlYSkJzYVBWWkJkUFFoaFhSUi0zdFJYZjlEZnVWNmE3QnVMN3NlM1FiY3p4R3V4MWFDMkY4YURxUEZLQlIyOGRKRlczVm1LR043SjJGellXMV9seVZIWDZn?oc=5",
+       "publisher": "Wisevoter",
+       "created": "2026-12-13T23:54:00+00:00"
+      }
+     ]
+    }
+   ],
+   "method": "espn+news",
+   "source": "Results from ESPN, headlines from Google News",
+   "status": "ok",
+   "items": []
+  },
+  {
+   "id": "college-hoops",
+   "title": "College Basketball",
+   "type": "sports",
+   "teams": [
+    {
+     "name": "San José State men",
+     "errors": [],
+     "record": "7-4",
+     "standing": "1st in Mountain West",
+     "espn_url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/23",
+     "last": {
+      "date": "2026-12-13T02:00Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": true,
+      "neutral": false,
+      "opponent": "Southern Utah",
+      "opponent_rank": null,
+      "us": "82",
+      "them": "71",
+      "won": true,
+      "tv": "MW+"
+     },
+     "next": {
+      "date": "2026-12-19T03:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/18 - 10:00 PM EST",
+      "home": false,
+      "neutral": false,
+      "opponent": "Stanford",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "ACCNX"
+     },
+     "headlines": [
+      {
+       "title": "12-12-26 MBB SJSU Highlights vs. Southern Utah",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTFVVU2ZOeVQ3S3dYNGF3ZWNJcEoyeE16QjBWNHRqZkFSaTNFUVBvRVNCOW9uMEpQZXFqTkVkY0tjZW10Nl9Pei1uUjFzZUZqbnBsYUpoYV9SVkwwS1Aydno3THhURndhZl9NaDF3cDd3dktZZHJpWkRZQkpzeExHMm9xNmYybXpmTGlDMHRROA?oc=5",
+       "publisher": "San Jose State Spartans",
+       "created": "2026-12-13T07:36:56+00:00"
+      },
+      {
+       "title": "12-12-26 SJSU Highlights vs. Southern Utah - SJSU Athletics - Official Athletics Website",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVmJib1djMXl6Vkl1Uy1tM3JFa2pkY3VyTENiUTdWc3dwM2Z6dkpuWnpKZ0stZ202NlR6ckVsVEZQWnV4R2hoUVI0bmZpbnB0VEQtR25mNGdDMkpYblJ3bXZtRU5jaFpNcjJPN1pIMjFuU0E2THc0ZWdmYmVDZUtmdFlYWlRNNTdXMHc?oc=5",
+       "publisher": "San Jose State Spartans",
+       "created": "2026-12-12T22:30:43+00:00"
+      },
+      {
+       "title": "Spartans Soar Past Thunderbirds Behind Big Games From Mason and Vaihola",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMGxHaEY3TVg1R1c4azhUWkR1Sk1PVktuNHlWTDFqUGdFV1FGQVFVVlF2V3pkc1BGak03aUQ5OFAyYjBNSUNKc1F6U3VIa3dTT0xJQnVUeTV4N0N1aVdSWUFCbXNUZkd0VGpmeFdsd3Q2YUl6M2lTNlJxQmR0VF9vMFFSSlhfZ1VaRUhmejJtYlBQNVJFcXI2U0wtNzNodw?oc=5",
+       "publisher": "San Jose State Spartans",
+       "created": "2026-12-12T18:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Stanford men",
+     "errors": [],
+     "record": "7-4",
+     "standing": "1st in ACC",
+     "espn_url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/24",
+     "last": {
+      "date": "2026-12-06T21:00Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": true,
+      "neutral": false,
+      "opponent": "Pacific",
+      "opponent_rank": null,
+      "us": "62",
+      "them": "49",
+      "won": true,
+      "tv": "ACCNX"
+     },
+     "next": {
+      "date": "2026-12-15T03:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/14 - 10:00 PM EST",
+      "home": true,
+      "neutral": false,
+      "opponent": "N Colorado",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "ACCNX"
+     },
+     "headlines": [
+      {
+       "title": "December 17, 2026: Arizona St. vs Stanford Women's College Basketball Prediction Market",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWUIycExhZ3FUdk5SOGlqNEx3VEZ5eDY4aXVaU2xBbVU4OWl2cnc3Tmw4VE9PQk5tbjltYmhiVVZvLWVtY3lhbEMzaC12UTdMLTRTQUN4Tl8xNzlMLWtzMlc0b01kMGw2LXR5NllET0tpR2pfSlBVbkNXNkJ4UDk5b3I2UG5oZ3J0a3Vfbk95V0NtSkFGemcxTUFoNlI5M1YtZE5DUXVqVzdsRTRRa1lxVGV0NUk4dw?oc=5",
+       "publisher": "Robinhood",
+       "created": "2026-12-14T03:20:25+00:00"
+      },
+      {
+       "title": "Cal Women's Basketball : Tell the Whole Damn World This is Bear Territory",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTlJsMkRQMERvMUN5LXpUUVhiOVlDTWYxcFV0Qlo4OGE2WjNnbFZwWjVZZ25udmtKRFI4UXlFZ1Y3dlNRYjRPbFhQWVc2aV9hQjZCX0dXZnZzY2JRZVNRMllCWUZ0SGNoVTBKRWtacUxpRjRZS0RScl9iNVM3VmJBbVVwS2xkUQ?oc=5",
+       "publisher": "Bear Insider",
+       "created": "2026-12-14T03:00:49+00:00"
+      },
+      {
+       "title": "Stanford Women’s Basketball: Cal Postgame Press Conference (12/13/26)",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPemtWY05wVUtVVEgxOUNDWTJSa2JBbGZ3YjRrQ0JRV05jZ1VhSDdmWWQ0dTU3NllOU0RCVWljazJEQXVKcGxsR3FHc0xxTC16U0pFMHl2cERVRFdycGl5TlQtMl9IYy1FTE14ZFFkZ2JPR2NoTVR5T2R3Z3I0SElMVDNWMjZ2NmJuWV93TC1zOG4tdmg2WjdreDBmMGQ2WGs2ZUlkNA?oc=5",
+       "publisher": "Stanford Cardinal",
+       "created": "2026-12-14T02:27:56+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Stanford women",
+     "errors": [],
+     "record": "6-6",
+     "standing": "11th in ACC",
+     "espn_url": "https://www.espn.com/womens-college-basketball/team/schedule/_/id/24",
+     "last": {
+      "date": "2026-12-13T21:00Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": false,
+      "neutral": false,
+      "opponent": "California",
+      "opponent_rank": null,
+      "us": "57",
+      "them": "66",
+      "won": false,
+      "tv": "ACC Network"
+     },
+     "next": {
+      "date": "2026-12-18T03:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/17 - 10:00 PM EST",
+      "home": true,
+      "neutral": false,
+      "opponent": "Arizona St",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "ACCNX"
+     },
+     "headlines": [
+      {
+       "title": "Cal Women's Basketball : Tell the Whole Damn World This is Bear Territory",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTlJsMkRQMERvMUN5LXpUUVhiOVlDTWYxcFV0Qlo4OGE2WjNnbFZwWjVZZ25udmtKRFI4UXlFZ1Y3dlNRYjRPbFhQWVc2aV9hQjZCX0dXZnZzY2JRZVNRMllCWUZ0SGNoVTBKRWtacUxpRjRZS0RScl9iNVM3VmJBbVVwS2xkUQ?oc=5",
+       "publisher": "Bear Insider",
+       "created": "2026-12-14T03:00:49+00:00"
+      },
+      {
+       "title": "Cal women’s basketball holds off Stanford, one win away from tying best start in school history",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORkwya2NZNmtZU1NHZy0wUWw4V21rNGhuMjZzbHg3VTN3TnMwVVBEdjZvblpiLW5EWjg0YkpBLUVXSVFIenQ4T3FIVC0ydzhzSTY1OUZaWVhjWl9JZm52RV9NejlzNUlkVi1JUmljWGN6VFpXbXFCMGV1bWlaY0RmdFJKUW1KdEtPMlYxVHBLMU5QWDg?oc=5",
+       "publisher": "The Mercury News",
+       "created": "2026-12-14T02:51:36+00:00"
+      },
+      {
+       "title": "Stanford Women’s Basketball: Cal Postgame Press Conference (12/13/26)",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPemtWY05wVUtVVEgxOUNDWTJSa2JBbGZ3YjRrQ0JRV05jZ1VhSDdmWWQ0dTU3NllOU0RCVWljazJEQXVKcGxsR3FHc0xxTC16U0pFMHl2cERVRFdycGl5TlQtMl9IYy1FTE14ZFFkZ2JPR2NoTVR5T2R3Z3I0SElMVDNWMjZ2NmJuWV93TC1zOG4tdmg2WjdreDBmMGQ2WGs2ZUlkNA?oc=5",
+       "publisher": "Stanford Cardinal",
+       "created": "2026-12-14T02:27:56+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Santa Clara men",
+     "errors": [],
+     "record": "8-4",
+     "standing": "1st in WCC",
+     "espn_url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/2541",
+     "last": {
+      "date": "2026-12-13T04:59Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": false,
+      "neutral": true,
+      "opponent": "Murray St",
+      "opponent_rank": null,
+      "us": "65",
+      "them": "83",
+      "won": false,
+      "tv": "CW"
+     },
+     "next": {
+      "date": "2026-12-15T02:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/14 - 9:00 PM EST",
+      "home": false,
+      "neutral": true,
+      "opponent": "McNeese",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "BallerTV"
+     },
+     "headlines": [
+      {
+       "title": "Women's Basketball Beats Boise State for Fifth Consecutive Win",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaFRUbjJNX3FWNm1ZU3JVajlpQjZNVWViblZnRlNVLXZ4a01zcXljV293LTdZWlNjZGtJQVVDWmJSTUxkQ0lKOUV4SkdPeVZwLWc1b0tyQjhYMUM2TkRMcGhqb1ZFQTVtM1llS3F2NG9tSWxNalFoLTF5cEhzbmdSZElKLU1rekNtcHB0QmZtNU5OZnlyZE1tWnFDclBLVV8xeGFOajZWa0F5cnB3MTlPc0JB?oc=5",
+       "publisher": "Santa Clara Broncos",
+       "created": "2026-12-14T01:38:09+00:00"
+      },
+      {
+       "title": "Racers extend winning streak to six following a win against Santa Clara",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMS1kb0pVRTBOR0E4dmVyY0YzTEhWZkFYTVhKTTlBWlU2SzFVU0VZY0hMaEEydElCS1Zva05ONFNHV1B3QjhtTC1RM2JZRVRJdEZpdXoyZ2lKQkNWS2k1X1RwZVB5Ui1mUnVrQXplTTVnb0pfVkF2X0FCd3BWNzNLYmZObEdqOS1meVJQaGhYc0FCczlzXy1QQXAwdUViem1vU3hUdFZySmIwX0VTUWU1MzNPNmw1YTdf?oc=5",
+       "publisher": "The Murray State News",
+       "created": "2026-12-13T21:00:34+00:00"
+      },
+      {
+       "title": "Magwood’s Career Night Pushes Racers to Vegas Win",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLTYzLWlOdjdKa3RpY2ZiSWVNVFNtU3lZdGN2QmktbDNrRlJVLTlyR2R3MmdJV2VEaVBCcHM0LTg2WVpDancxRTd5NXNnTnRCYVhJNzVzWWRuVnpKOXFZYzZEaV91VEJBMFVRclN2MEp0Rzc3YUZWb0Y4Q1kydjZkSVhJVVYxeHJXMWU4bFJHd3BLVEVxM05uWTBJRy14QWZJOXVJ?oc=5",
+       "publisher": "Murray State University Athletics",
+       "created": "2026-12-13T10:35:36+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Washington men",
+     "errors": [],
+     "record": "7-5",
+     "standing": "14th in Big Ten",
+     "espn_url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/264",
+     "last": {
+      "date": "2026-12-14T01:00Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": true,
+      "neutral": false,
+      "opponent": "UCLA",
+      "opponent_rank": 12,
+      "us": "78",
+      "them": "91",
+      "won": false,
+      "tv": "BTN"
+     },
+     "next": {
+      "date": "2026-12-20T03:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/19 - 10:00 PM EST",
+      "home": true,
+      "neutral": false,
+      "opponent": "Baylor",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "FS1"
+     },
+     "headlines": [
+      {
+       "title": "Despite second-half surge, UW men fall to No. 12 UCLA in humbling loss",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdFNQOXQ4aGRDdVE1bDV0MWtnT0Q5dDBrZXdxRmRKNHVUVG1OdXFsbW9kZ2dBTTBvUW11bGN0cmh3U0JEd2Z2YnE0dUJYNnBzZUg1TnhuT1V0TWw3REo3Z1NHd1pDZmtrcFA5d0ZBVnRyMklZS0Q4aFRaQUx1eTBtOWlIV2QxUjF4S2pIMnM2QWxsUjYybkNTbWFnSDc3YW1KZkJvNnQyNEpvdUU0djZWcklqOF9vRHF1Y0NQYVB3?oc=5",
+       "publisher": "The Seattle Times",
+       "created": "2026-12-14T03:59:21+00:00"
+      },
+      {
+       "title": "Trent Perry’s career high leads UCLA men’s basketball to road win over Washington",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdTFuYzlFTEFBU1ZKN2lRT0lqN3QtZkNEYkY4MnA5RFRyNXpKWEg1ejVPdVVhS2FrdWdqTFU0MVNKUUJpN0hoYUxLZ3dMYXdpeDNIMTR6anZGZXBEWVIyRGVkNkxxcnBOa1pUTmFSVGxYb2NYemM3OFFSUlpDaWpJdFl6cEI1MkJOWDFnbzdSendJWTBvU05oajlkNWpFQ19VTDBWVnEtbVFXQ296ZVNEZHNkNA?oc=5",
+       "publisher": "Daily Bruin",
+       "created": "2026-12-14T03:40:00+00:00"
+      },
+      {
+       "title": "UCLA's Trent Perry sets a new career-high in win over Washington",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOUJKX2l0RTlOVHlNTk92eUJCZnBDSkNpUUE4ZklGY3JnSVZYc01jR0JjV2FVeFZnWTFDMkozRjFrWklLdHFpcXJxSVZvX2F4cF9uMDNNR3BRU0lTWDd6ZFpvMGxveXc2aWtKZE5FNXRPdHZaQTNDUUs3QlRNYnZHcjFMaWNtZTdiZjlicnR6SE9BbzdsaldmeS1ONTRORS14bkYtSw?oc=5",
+       "publisher": "Yahoo Sports",
+       "created": "2026-12-14T03:16:00+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Washington women",
+     "errors": [],
+     "record": "10-1",
+     "standing": "10th in Big Ten",
+     "espn_url": "https://www.espn.com/womens-college-basketball/team/schedule/_/id/264",
+     "last": {
+      "date": "2026-12-12T22:00Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": true,
+      "neutral": false,
+      "opponent": "N Colorado",
+      "opponent_rank": null,
+      "us": "75",
+      "them": "58",
+      "won": true,
+      "tv": "B1G+"
+     },
+     "next": {
+      "date": "2026-12-18T03:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/17 - 10:00 PM EST",
+      "home": true,
+      "neutral": false,
+      "opponent": "Santa Clara",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "B1G+"
+     },
+     "headlines": [
+      {
+       "title": "Trent Perry powers No. 12 UCLA past Washington with career-high 31",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcF9NNXFrNERyT05UWmZFb2w0aU9lRC1Rc3VKODlPbzNnaU9TdmthSEt1Mi12QTdJWUNoMVhCMGpNT0FzdU1GSWV0cHlfX3FNd3owTWJXZGhqbnd2OC1pNlZhdnBKWTJpaXRLaVVPVkFTNC05U3FBcHdad0paTjhLWDVNYVNpVHA0aFNwNHpsRDJ6SmJKWFFTRk1abWFVQk5tWGVUSE83T0ZXYkpPd0ZSYjN3Rll3dlU?oc=5",
+       "publisher": "CBS Sports",
+       "created": "2026-12-14T03:25:00+00:00"
+      },
+      {
+       "title": "4 Instant Observations From UCLA's Win Over Washington",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbmdNWGM5WTRQOTJlU2tjb29lakhUTDE1ME9JQ21YMF9RdVFSOFFCam1nSUd4R3BQSGlkTzBtWkx3STFKWkRlZENWVldEaF93bFdxWjhUVm5EVVNsWVFxdFBlRkFBZTlDMU9hSkpwYi0ta1dBcW1IdW5jTWE0aTIxTGFLMFBoeEJhakZFdFJiOA?oc=5",
+       "publisher": "Sports Illustrated",
+       "created": "2026-12-14T03:06:47+00:00"
+      },
+      {
+       "title": "Watkins' 26 Points Leads USC Women's Basketball Past Youngstown State",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdkxtUVFXRDhVZXJGeG92cEdOM3JuSGVHUTJLNzVoYThtN1EyNFNrUUVIbVlLSEV0YWVlRXp2bFNmRzBqYWl5OWM5VEw2RG5EaDg1OFJ2V2xEWG5qY1FWeGdwQmdsY29uZGFkZTR1RWk4UEZkS01rVkdsclZxcHJQMmVaSDdwaUEwTWVmNVFBWGFFY0cxNnU0MEZYR3U0UUpZN201bHdXVHBxaTV0VkE?oc=5",
+       "publisher": "roundtable.io",
+       "created": "2026-12-14T01:06:55+00:00"
+      }
+     ]
+    }
+   ],
+   "method": "espn+news",
+   "source": "Results from ESPN, headlines from Google News",
+   "status": "ok",
+   "items": []
+  }
+ ]
+}
