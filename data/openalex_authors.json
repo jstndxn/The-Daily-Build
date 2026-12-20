@@ -1,5 +1,5 @@
 {
- "resolved_at": "2026-12-13T04:59:07.880519+00:00",
+ "resolved_at": "2026-12-20T17:34:58.868340+00:00",
  "fingerprint": "fc36db34887f3ea4cb4aa7eaec2a7853589fd54c",
  "people": [
   {
@@ -11,9 +11,9 @@
     {
      "id": "A5052244076",
      "name": "Alia Joy Crum",
-     "works": 136,
+     "works": 144,
      "fields": [
-      "Health Professions",
+      "Medicine",
       "Neuroscience",
       "Nursing",
       "Psychology"
@@ -47,15 +47,13 @@
    "name": "Judith Fan",
    "ids": [
     "A5003160263",
-    "A5136176527",
-    "A5164027474",
     "A5071853217"
    ],
    "profiles": [
     {
      "id": "A5003160263",
      "name": "Judith E. Fan",
-     "works": 180,
+     "works": 192,
      "fields": [
       "Computer Science",
       "Neuroscience",
@@ -64,35 +62,14 @@
      "orcid": "https://orcid.org/0000-0002-0097-3254"
     },
     {
-     "id": "A5136176527",
-     "name": "Judith E. Fan",
-     "works": 2,
-     "fields": [
-      "Neuroscience",
-      "Psychology"
-     ],
-     "orcid": null
-    },
-    {
-     "id": "A5164027474",
-     "name": "Judith Fan",
-     "works": 6,
-     "fields": [
-      "Arts and Humanities",
-      "Neuroscience",
-      "Psychology",
-      "Social Sciences"
-     ],
-     "orcid": null
-    },
-    {
      "id": "A5071853217",
      "name": "Judy Fan",
-     "works": 10,
+     "works": 8,
      "fields": [
       "Computer Science",
       "Engineering",
-      "Neuroscience"
+      "Neuroscience",
+      "Psychology"
      ],
      "orcid": null
     }
@@ -108,7 +85,7 @@
     {
      "id": "A5039540205",
      "name": "Tobias Gerstenberg",
-     "works": 459,
+     "works": 462,
      "fields": [
       "Computer Science",
       "Decision Sciences",
@@ -129,7 +106,7 @@
     {
      "id": "A5055286510",
      "name": "Ian H. Gotlib",
-     "works": 756,
+     "works": 763,
      "fields": [
       "Medicine",
       "Neuroscience",
@@ -149,7 +126,7 @@
     {
      "id": "A5043402161",
      "name": "Kalanit Grill-Spector",
-     "works": 274,
+     "works": 275,
      "fields": [
       "Computer Science",
       "Medicine",
@@ -188,7 +165,7 @@
     {
      "id": "A5082558628",
      "name": "Jeanne L. Tsai",
-     "works": 174,
+     "works": 184,
      "fields": [
       "Psychology",
       "Social Sciences"
