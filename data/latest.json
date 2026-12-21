@@ -1,8 +1,8 @@
 {
  "title": "The Daily Build",
  "motto": "Projects, workflows, small computers and the home teams, collected every morning.",
- "date": "2026-12-20",
- "generated_at": "2026-12-20T09:33:02.173087-08:00",
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T13:21:10.099349-08:00",
  "timezone": "America/Los_Angeles",
  "lead_section": "research-papers",
  "sections": [
@@ -24,7 +24,7 @@
    "id": "raspberry-pi",
    "title": "Raspberry Pi",
    "status": "error",
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "HTTP Error 404: Not Found",
    "items": []
   },
   {
@@ -51,20 +51,6 @@
      "excerpt": "Children born following hypertensive pregnancies have elevated rates of neuropsychiatric difficulties. Yet how and when these risks first become evident in the infant brain is unclear. Hypertensive pregnancy frequently necessitates earlier delivery, shifting a critical period of brain development…",
      "abstract": "Children born following hypertensive pregnancies have elevated rates of neuropsychiatric difficulties. Yet how and when these risks first become evident in the infant brain is unclear. Hypertensive pregnancy frequently necessitates earlier delivery, shifting a critical period of brain development from the intrauterine to the extrauterine environment. Existing neuroimaging studies are limited to small samples of very-preterm infants and single imaging modalities, so the consequences of hypertensive pregnancy and the earlier delivery it often requires for the infant brain remain unknown. Here we analyzed multimodal MRI data from a national U.S. cohort of 1,620 infants, born across the full range of gestational ages and scanned at similar postmenstrual ages. Infants born following hypertensive pregnancies had greater cortical thickness across more than one-third of cortical parcels, concentrated in motor, attention, and frontal regions. This difference was robust to adjustment for extensive demographic, clinical, and imaging-related factors. In contrast, white-matter microstructure and functional-network organization did not differ consistently. Earlier delivery was associated with greater cortical thickness and accounted for part, but not all, of this difference. These findings reveal a selective cortical signature of hypertensive pregnancy in the infant brain, providing a target for understanding its association with later neurodevelopmental and psychiatric outcomes.",
      "score": null
-    },
-    {
-     "work_id": "W7252432494",
-     "title": "From Language to Weights: Models Can Inspect And Control Their Own Learning",
-     "url": "https://doi.org/10.48550/arxiv.2612.20352",
-     "flair": "Judith Fan",
-     "authors": "Linas Nasvytis, Barak Widawsky, Usha Bhalla, Satchel Grant and 13 others",
-     "publisher": "arXiv",
-     "published": "2026-12-13",
-     "forthcoming": false,
-     "type": "preprint",
-     "excerpt": "Language models can learn from their own experience using reward signals, but reward alone does not reveal what strategies a model has learned: it may acquire exploits alongside useful skills. We study how models can improve task performance while inspecting and controlling which strategies they…",
-     "abstract": "Language models can learn from their own experience using reward signals, but reward alone does not reveal what strategies a model has learned: it may acquire exploits alongside useful skills. We study how models can improve task performance while inspecting and controlling which strategies they consolidate into their own weights. We first show that models can learn strategies as modular, individually tested natural-language insights and consolidate them through insight distillation: fine-tuning on solutions generated using those insights. Insight distillation preserves in-context performance gains almost exactly, outperforming rejection-sampled fine-tuning (R-SFT) on all 12 task-model pairs and tuned GRPO on 10 of 12 at matched rollout budgets. We then show that models can inspect and control their learning: they can identify and remove insights before distillation, reducing performance gains on a specified skill while preserving gains on others. They can also identify and remove harmful insights, reducing the transfer of hacking behaviors into their weights. Leveraging this ability, we introduce CORE Alignment, in which models learn their own alignment principles in natural language alongside task-solving insights. Models judge their attempts as honest or hacking, then contrast them to write principles that discourage hacking. Both insights and principles guide the solutions used for distillation. This substantially reduces reward hacking relative to insight distillation alone and improves honest task performance over the base model in all 12 task-model pairs. In contrast, GRPO trained on the same reward learns to hack in most pairs and achieves a lower honest success rate than CORE Alignment in 11 of 12 settings. These findings show how learning in natural language can give models transparent control over their learning, connecting capabilities and alignment in one learning process.",
-     "score": null
     }
    ]
   },
@@ -76,7 +62,7 @@
     {
      "name": "Giants",
      "errors": [
-      "r/SFGiants: HTTP Error 404: Not Found"
+      "r/SFGiants: HTTP Error 429: Too Many Requests"
      ],
      "record": "65-97",
      "standing": "4th in NL West",
@@ -98,29 +84,29 @@
      },
      "headlines": [
       {
-       "title": "Latest Giants 2027 Season Projections Leave Little To Be Desired",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObC1sQkZuLWxJS2JoaXNNZ1ZQSlBGRnJpVlc5VDF4WmhYTEk2dk5Ka2xVZUh1VjBTQTRBTzlHS2NQSTFlQ3pYdzBrVXZDOFpCNnFiUXo2aWpWSlNUcXZ0OGJ4LVNKb25RenF3SWZWNWRoMjZSMk1ET3dlTU9BQXFpXzJxaGFmRWlENG1nVk1Ec0E4NDlHVnFjb3hFRjVjSkt1?oc=5",
+       "title": "MLB’s Pride Night uniform ban bails out Giants. Rebuilding fan trust won’t be as easy",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVS1meEhKdkdLQjhxYkFvbC1rbEhOZWZqS1VCNEVNYTA5aktRYUg3bGFCN083aHR4MFJhaUFETEhZaDZvS1dRRUJvVlpiSnlfaDFaTXFCREZDc1JfV1VMak1yZ0pkcllFNWdHSGxCb2pSNXpjMTlvRFNIc0ljRDRuaWd4MlVQMll3U2ZIMWpuakFxV0FLcW9heFZtYkJ4b1AtNkNYemU3aXk5WFJaNVl3Mg?oc=5",
+       "publisher": "San Francisco Chronicle",
+       "created": "2026-12-21T20:56:34+00:00"
+      },
+      {
+       "title": "Rob Manfred locked out MLB players. Then he gave the homophobic ones exactly what they wanted.",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGRneXE5OFpJbHlKbEJON2t3LVBENlMtNDlRLWIwcGJSVXBFdk1kNHJ2Q3NIdGx1U0QzRHFIN1NranhCMVBPMndNelhfMEdBNWk0MXRBQnJsUHE3SkI1T24ycS1sTld3aV8wdG5Vc2J5Yml2TE42UEhzcnUyUUZxVE5DODNVT0RMalpmakNLNXpnMHA5NmM4cE9SNGFlalhHRkpTb09DNmc5eU16UVZYSUFzTlZaTE9ZQ1ZUOHpB?oc=5",
+       "publisher": "OutSports",
+       "created": "2026-12-21T20:20:00+00:00"
+      },
+      {
+       "title": "Giants’ Young Lefty Has a Strikeout Trend to Reverse in 2027",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZU55SzVRb0lVamhZQ1lkUDJQZWE2aVpQMVotMlZDVWF5N0tJdDN6cV9TMDdMdGhrdmpUSE9mNnZTY2R2d3dGY2RCU01VaE1LSVNVMThMX2wtd3JSdHBNWXlBVnREREhKVTdHUUJtQ0VDMnBSYWpuQy01NGZtY2RYN3ZYb3dZZTluSjJ6MkVQYw?oc=5",
        "publisher": "Sports Illustrated",
-       "created": "2026-12-20T16:00:00+00:00"
-      },
-      {
-       "title": "Logan Webb Reacts To San Francisco Giants All-Star Signing With Yankees",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ0EzWUYzN05WV1R2cE1KN3FIRDVTUnVob0RMMmQzeVJOTVFtSmk3X2k2bi04R2ZrRUZHc1I1d3BiS1YyTDlNQTRTQ2JzVTZWNGlTY01VU3V3dF8zQVpIRWVjMGJTbVBnSDVfOGFRMFJHcFlWcklxcVVmeXdfSnhjZU5jOGdyY0RUTDdBdk82UktkWXRvSFdDY1NDNzBNTWJRQUJEbHU5ajVqaEUwamhSajdQZEduY1BpVjFSQ3I3Yw?oc=5",
-       "publisher": "Heavy.com",
-       "created": "2026-12-20T15:44:02+00:00"
-      },
-      {
-       "title": "MLB bans teams from wearing Pride Night uniforms",
-       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOU3R5NWlrTGFzRC1TZndKVnRyV2FRT1M5NkJYdlZjbHI3NEloVmhUcXlfUi13dWJyUDc1Vm5uNV84NmlsTVM5bmNCOUJwMXF1a3Y5eGJCMElydTk2M3lOUmtFdklWV1pRUXZIMUQwQXhrYU5KQmtWZEFKMGdIdUhPUFFCTDFRRHRvQmcw0gGQAUFVX3lxTE9NeUdFRnBBMTk5YUp0YXJyRjNUeW01ZGoySUZuNV9VcUpTQnRraW9MREtZLUtfbWtVU0hmVFRUVnIyb0xPT3Y5emNVOC05dkkzVEw5bFFZZjNtM3dLY0E0V19BMXJpVUdHNW0wZnlsbGNlM09vVWY3OHhWaUZMREo0QjB0WmdvdU04OEp5Zmk2OA?oc=5",
-       "publisher": "Inquirer.net",
-       "created": "2026-12-20T13:34:00+00:00"
+       "created": "2026-12-21T20:00:00+00:00"
       }
      ]
     },
     {
      "name": "49ers",
      "errors": [
-      "r/49ers: HTTP Error 429: Too Many Requests"
+      "r/49ers: HTTP Error 404: Not Found"
      ],
      "record": "13-1",
      "standing": "1st in NFC West",
@@ -155,29 +141,29 @@
      },
      "headlines": [
       {
-       "title": "49ers WR Mike Evans Has Achilles Tendinitis In Both Ankles",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNklLZjhDWEhTT2lDRTV6eXNUZzdsQ3lOWVlHYzZtWV9POUdiUkh3T0NnWE4wQTVHdHVWTzkyTFFSdUlPZS1EQ1NiQTlocDhZcW5hdHdsd0tOaVdVSlN2M3dhT3ZGVXJralllUktmNzZGVmNmS2lKRm1DdExLZWNSNjg0bmFaeHBlMW5GYVJ3?oc=5",
-       "publisher": "NFLTradeRumors.co",
-       "created": "2026-12-20T17:08:00+00:00"
+       "title": "NFC West Week 16 power rankings: 49ers leave Seahawks and Rams in a fight for No. 2",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdVpCMFBXcUpXcXNQbzloelpLdFgybW9PRU1VeWZpajZZT092SjNqQk9yWGM1b2VHT2M2dGIzYjFWZ0Z2cVdwZm81a3RzNW8wV3BMb25INXIzd1pzTTV4RW5UazhFVUNiMlQzNlpyMFRaZFpQZXI4WGlsUWp4c1dGcG9qT1JpOUtVYmJnVkwtNjlRTi03dkE?oc=5",
+       "publisher": "Niner Noise",
+       "created": "2026-12-21T21:00:00+00:00"
       },
       {
-       "title": "Kyle Shanahan: 49ers May Bring in Kickers for Workouts Amid Eddy Piñeiro’s Struggles",
-       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mUUllSm11RnMtSUxRVjRTSnUzdnA3X0QzTUItWDA4bUt6cDZrS0lWa1JLV3lZNmZRcmx0bHZOXzZ4MzlvQkgzNEZOWGdkN0tXRGtGa1ZDamFqTmlJUnc1ZUNrZ0JybzlCS3g0ZzRqeEpTeDJ1dEQwZ3NUMjJHOGM?oc=5",
-       "publisher": "Athlon Sports",
-       "created": "2026-12-20T17:00:00+00:00"
+       "title": "Steve Wyche: 49ers’ depth & culture could fuel a Super Bowl run",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xY0JPVjVHSE5mcXZOSTJ0UDhkSE0zaEFqV3FuLVRuRi15Tm1uZ1Bwamw2QV8zMC1jeWUyUE0wZ3ZFVUlUVHdMeFlEMUs2NFVjVjBMblh1M3hKdDZhVkhqQVA1anNPXzZQckFpLVh3a0dtQQ?oc=5",
+       "publisher": "Sactown Sports 1140 AM",
+       "created": "2026-12-21T20:51:49+00:00"
       },
       {
-       "title": "Giants lineman CJ Okoye brings big coat energy to NFL Week 15 arrivals",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2lLZnM5OWhMVWhseTVDM3hHTk00Umh1YVBTdlZTU2hOQWRkVG5mckZZa3kwWWFUTXFKd1B4QUxtZGdpei1TcnotT25WZ3JOelZCTl9iOTVyU25IZjVrczdUd3VxbFItbll3bjJXa1lZQmdwZXlIV2p6d1VoVVdZRF9WRHVGTXdJUjB6MnF1aWw0SkNROVlSdWFtd0lpQWc?oc=5",
-       "publisher": "ABC13 Houston",
-       "created": "2026-12-20T16:57:06+00:00"
+       "title": "Steve Wyche: Why the 49ers Look Built for a Super Bowl Run",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOemJDV1lkN2h3S3BoQllzZGw0cEJ3MzBlSGV3X2xrTmxHWjFJNXptekJlUlFXeTV6X0o5T1FxdnBMVDdPYTJfS1ZDemRDMTQycXlWYnQxejlUU2g5Y1htQVk3WXlZV3gwNUZrTTNJOS11Qk9oSlZjd05KazRvR1RQWHd3Q2NrVzZnTVM0cFBKb21FVDNBWDJDdGpOLWYxUmc3T3R4anE2UlozV0t0RVQ5TTdJMWNqY0VQWS1BWEphRlVuWERC?oc=5",
+       "publisher": "Sactown Sports 1140 AM",
+       "created": "2026-12-21T20:45:51+00:00"
       }
      ]
     },
     {
      "name": "Seahawks",
      "errors": [
-      "r/Seahawks: HTTP Error 404: Not Found"
+      "r/Seahawks: HTTP Error 429: Too Many Requests"
      ],
      "record": "9-5",
      "standing": "2nd in NFC West",
@@ -212,29 +198,29 @@
      },
      "headlines": [
       {
-       "title": "NFL Week 15 Sunday games open thread, Seahawks playoff rooting guide",
-       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV2xMLTFZN2w2LTVLdXdsUTFCNmlMVWhHMGV2NmVvdmtXOEMzT3FTUjBWQnZhaUhUQ0NGRndGcU1FVk8zUDhtOFNhZG1OaWplWVFMQ21senRaWFBOd3p0Z3FNSlU5aHNrZEM0R0FoUXpMSXRVNWRaX3p4cUlPbFFXTVk4MXRPTC1POXhWZk1tNVhDZTBXUEJmODNoTXpLOE9iWVhLZHM0cnkteTZaYzJGSGxyNDVTQ0RBaXZkN3Y5SUZtaGJwSVZNVQ?oc=5",
-       "publisher": "Field Gulls",
-       "created": "2026-12-20T17:15:34+00:00"
+       "title": "First Look: Rams travel to Seattle in Week 16 for first of two matchups with Seahawks in three-week span",
+       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUG5wVWNJbERLMWo1Sjl1VS03WjBaeHlLbzNjLXhkVVlCY2l2NGpkRGRBaURvVWViZTZPY1JxZkdFMFFFLTJWOEkxUnNrOXhhZzBnczdVMHhxN0t4R2ptZktCd0lxNjRVU3ZnWXFUcTBUX0ZjdElNSndSaUlSZEFMZXhsZHJwNjNJZjRxSjlRUWJ5THRnRHFDM08yY21aSkttdHBaYVVybUc5Ty0zQjI3ckQ2QXliZjVPVkZzbXUzN295Uk02YXBDQ0JzSlk?oc=5",
+       "publisher": "Rams",
+       "created": "2026-12-21T21:18:18+00:00"
       },
       {
-       "title": "Even in winning ugly, Seahawks show progress that could pay dividends in the playoffs - The Athletic",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS2RGMUJQRERRUlJjOWdEUW5KeDNpNkhNaG92cXoxU3FUSUg2S2JuYkgxRVhGOFZMVjluY1dmaXNYdVlhN0R6Z1RiS2xEV2dOV3ZpRUhZa0MzeU02SWh1Z0VlZGM0bkkwRVRHQTgzcmRYM2dBT3FWSXZfQzNqb2VTaFNVNzZZSnpPcmV4T2Q4YmE2VHBOX09XaGZn?oc=5",
-       "publisher": "The New York Times",
-       "created": "2026-12-20T17:00:57+00:00"
+       "title": "Seahawks’ Macdonald: Defensive adjustments will be key vs Rams",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQW1PX3ZiV3dMejhNa1BZam11MVRDQjVWVHV2cUNMMnQybTJ5aDBtXzVvNW9kaG5xYlZ5NFR3NHBtUXAxdlJFbHpBWXE1M3lHMGxhMFRRYS1uZlRPLTRGY0lKSWRkRFVHTGJROWVtT21ySTYzYzVPQlN4OE91ZllZRWl5dVZLb2RxLW1aQ1NrSG0zeGZCc1ZaQzJvVi1YSVJZYzJaRzBFaHBqVmp3RTU3QXREQkFfWk9t?oc=5",
+       "publisher": "Seattle Sports",
+       "created": "2026-12-21T21:00:04+00:00"
       },
       {
-       "title": "Mike Macdonald sums up Seahawks' Byron Murphy perfectly in five words",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbTMwMEpsTzFGbG1SelZaUjZNNVRkMGUwLS1ZSm5Uc0xyLVhXNHk0czlNVlN3Z3JuQmttWEc2Y3VHTkJDTUZFRmRBd2duRzhZbGoxalUxRjg3Z2k0REtwUGM5QjRWbVhGQlpSQ0R0WkVwT29HNkpKVy1pdnpuRHNYNHptaXNvOGt0aVB0UEZPRm9wcWF0azFtUUwzb1RCYlZu?oc=5",
-       "publisher": "12th Man Rising",
-       "created": "2026-12-20T17:00:00+00:00"
+       "title": "NFC West Week 16 power rankings: 49ers leave Seahawks and Rams in a fight for No. 2",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdVpCMFBXcUpXcXNQbzloelpLdFgybW9PRU1VeWZpajZZT092SjNqQk9yWGM1b2VHT2M2dGIzYjFWZ0Z2cVdwZm81a3RzNW8wV3BMb25INXIzd1pzTTV4RW5UazhFVUNiMlQzNlpyMFRaZFpQZXI4WGlsUWp4c1dGcG9qT1JpOUtVYmJnVkwtNjlRTi03dkE?oc=5",
+       "publisher": "Niner Noise",
+       "created": "2026-12-21T21:00:00+00:00"
       }
      ]
     },
     {
      "name": "Mariners",
      "errors": [
-      "r/Mariners: HTTP Error 429: Too Many Requests"
+      "r/Mariners: HTTP Error 404: Not Found"
      ],
      "record": "76-86",
      "standing": "3rd in AL West",
@@ -256,22 +242,22 @@
      },
      "headlines": [
       {
-       "title": "Caption’s LLog: Sunday Photo Caption Contest (12/20/26)",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOEFhZ2VrSUJTWFVBZUpVNzI2a0IwRm9GRjZSRXd5cVJuT213Q0hfUkVTZGVwYjR2RzIzWFdsd2djRlBzSG40Tm1hazdWRnNlMGM0S29Tei1vSVlfM3VZRlVmQXhSTVBfRmFHRE5hZXFqRTBJMVJqd0hmV2RseGpOWWNGUEpsVE83WmdVY2RlaVlFVldCMmJKV281bDNJRzJjWjJaS2VHd2xqdTRYZjhaaE10c1N0SFhW?oc=5",
-       "publisher": "Lookout Landing",
-       "created": "2026-12-20T16:59:02+00:00"
+       "title": "Jazz Chisholm Jr. Reacts To New York Yankees Trade With Mariners",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMjBseXNhZG1wanU3YllqODVsd21NOEk2bVNiZFpQZ1k1Wm44TVYyOFlGYTI0eWpBaDhjbVM0Rlc2LWh3aENtbktkdnZfRDYwUHg2TnRkdFdHbmZoMUFhcnM2Wlg2OTdoQmJYM2lOcVBkTnpLRWJHWFBycDgxOXN4ajhKY284RGUzOUgwNkVB?oc=5",
+       "publisher": "Heavy.com",
+       "created": "2026-12-21T20:26:22+00:00"
       },
       {
-       "title": "Mariners History: A former prospect cost himself with cash-in before home run history",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFRsTzd2RWlhYjV5d3FwajRaU2M0LXFTWkQ5NHZad0o2cGx2RFVfZm8wX0haam9uZ0lJcGlQblBkZlUyUG4tTkZQdlZHc2lIN2ROSU42T2JVdm1wamRkYkhpaFQ1TG9TUDNjeEJaMkNRYmRQdU5wRlJnOFpZSVp0VWZadXowMUtmM0I5SU44NjlJZWpRVWMyemlWc0VzWkpiNkJhUzEzWjk?oc=5",
-       "publisher": "Sodo Mojo",
-       "created": "2026-12-20T16:06:46+00:00"
+       "title": "2026 Mariners Legends Photo Day at T-Mobile Park",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ3d3azRBLVBYTlJjY0ZxaEpvd0w0WTBVM2xwdVFGaVJFX0hPTmNvZzQyOTIzakdITjJLM1M5Yi1HN284Y3drRV9HbENZeGR6Y3ltclJDRVh3N3VXSFV5YW1WWldYOGtCSHV0anBCeTRILVhIODdvUVRiWVQ4NU1ZV3Njckh0UkZOSnc?oc=5",
+       "publisher": "BVM Sports",
+       "created": "2026-12-21T19:54:57+00:00"
       },
       {
-       "title": "Rick Rizzs' Toys For Kids Event Continues to Bring Community Together",
-       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMzR5X3BmZnlNQ1VvZW9qbVhScTNOLTZwSkF0Um9qT0xJV1ZZVmVkMFB6NDg3MHA4cGxQbG1CcGVtWmZKOFMwemZKc0ZRQUJhLXhLb1hneFFFbUdyVmpnTG1Rd0puejhRdWNjME9HakRRT1J2Z2Q0R0NFd1NEMTE2X1AwdlBpanR2R0dackcwY09DZ3FOTHZkQ2M5UmxYNUFlR2dlRFJCX2dFVW1QTno2RDRTZHExQQ?oc=5",
+       "title": "Seattle Mariners Won't Get to Sign Top International Prospects Yet",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVng5SnFLZzZIMlltWGR3ZjZlYl9fWjdSZFFaQ21KUHJkblhFSHdrOW9HTFdRVDE4VzJRc0dSS0NKcDMzZU9xUXV6MmdGZjNqRV9uRHoxNTVFOEg1RHFTOTRTbjdPOHcwXzN1d3JoVGhrN09pNm5QRThqeVR2bHlKbVVVakZ2UnRmTlJSYjM0NjFIa3VPMS1VTUdrY3Z5M2VKdUJRR3BWbWJpNkxweDRHWk1B?oc=5",
        "publisher": "roundtable.io",
-       "created": "2026-12-20T16:04:44+00:00"
+       "created": "2026-12-21T19:34:24+00:00"
       }
      ]
     }
@@ -322,22 +308,22 @@
      },
      "headlines": [
       {
+       "title": "San Jose State vs. San Diego TV & Stream – Dec. 21",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMG5qbkR3MmhBNFBibERuQVBEMDNlSXlTUTVVejBjRldWMkJDMk45YldpOFdNOG00XzItMmhOSVJjeGdKRUpjM3prQVA0VFBxRkFXNUo1b3cya0tJZEhaR2VCdnliVlJEc1hPZHAybzlKMWZnY2NHTXVfblpWMkJTVVlOOHkxWXVqLWNsTDZTbkZyRzRMdnk0?oc=5",
+       "publisher": "San Diego Sports 760",
+       "created": "2026-12-21T05:31:38+00:00"
+      },
+      {
+       "title": "San Jose State vs. Stanford Full Game Replay | 2026-27 ACC Men’s Basketball",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM2RJclZaSmJadnV4V1AwTUtqd09mZ2Y2eVZfODQySUdfRUdvTkNYSTBOeVpFeTk0VWtMTTdncDVteE9mTk9xeDZjTGw4WDFZSk1GN2ttcDlYY013dlBqUERDazRvZWFnX045OVk1ODczRDBtTDRyMEo4NnN4eVc1aVhGeHBrUTFfTWdDUGlDVkgyUVNoSUdsQmRoQ19FUWppNWJudFBQM0Y?oc=5",
+       "publisher": "BVM Sports",
+       "created": "2026-12-20T17:23:18+00:00"
+      },
+      {
        "title": "No. 4 Michigan State takes over down stretch to slip past Gonzaga 76-74",
        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQjlmdmJSXzlzUzNxaURJeWZ4d1NiYnBlbkgweDNiZUJVM0pIeWk1Ymhpd09vZEF4dGQ4aFZBM19XMEZsRWNZOGlqb01lVUJRNnhJYUtuUTk1c3B0bEZqVmV4MW4wdmFoRXFxWmREdGhaeTBxR3p5YUxDQkRMSldsbVlxckswMDEzMy16el9CWDVVM1UtWHpiZWR0bm5aRFBMMVphdXU0RFphbW8zNUZBQ0lCTnI2SnFDUzJTS1pfcEdudUNnQ2JfX01wcFEwUHRESkdDR0I5b0k3LWtrVnpNWmMwQlNmdzdoTS1IaEI4Mks?oc=5",
        "publisher": "dailyrecordnews.com",
        "created": "2026-12-20T17:00:00+00:00"
-      },
-      {
-       "title": "San Jose State vs. Stanford Game Highlights | 2026-27 ACC Men’s Basketball",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWmJVTm5JVm5OZE1PbVMtOE96Q2JpOTVWLVR6aTNZNWRsWnphY3M1a3doREdoclVTVGJKT1M0Ykx5cS14SjJfVTF5N1kwOUROem1hVl9McUh0VjNBdDBSRW9ZZjJYY3RtcEx5Wm1KQjZCbU9VaHdWNlRwTTZmZlNmRkoyX1M1aW16M2RoUDBUZnhRdUxkeEp1RC01eXpCd1lVR0tKVzNXdw?oc=5",
-       "publisher": "BVM Sports",
-       "created": "2026-12-19T08:14:22+00:00"
-      },
-      {
-       "title": "San Jose State Visits Undefeated Stanford at Home in Friday Nonconference Game",
-       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYkFTYlFSV09JRjhkYS12QnJWQzFVblh1YlF5Q1NueDdYZ2oydlFtTF9LV3lIWTJsVlVCUjE4emN3RFJCVjN2S1QxNlg2Y2dyTnpUMW5iaDBvSDlQbFVWZHNJYkZTbEY1MXYyeWpDVWpUOFdUQ2NmaGktMWh0RkhFM0dYbjNlZUVsbTZMUWx5NlZVTndJd0Zn?oc=5",
-       "publisher": "gadget.qoo10.co.id",
-       "created": "2026-12-19T04:19:35+00:00"
       }
      ]
     },
@@ -377,77 +363,77 @@
      },
      "headlines": [
       {
-       "title": "St. Thomas Takes 3-Game Streak to Stanford for Historic Matchup",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQenk5UnpKZlJFWFhud1I3NEVoY3RSNXg3bXFua1l0VURFck1RUWwyQ0YxcjRqaGtQMTJDb29rQ2J0ZTdHLWRqTVkxMG1HYnNxSG1QU0MwaHZOcXZiZDR1V0xkdTgwWndYaGc5RjNLUWNTMDVldFNQREpQVER1QVhZREZ0NFFkN0ZzdGpKTzVIT095MkJjMG03SzJLOU0?oc=5",
-       "publisher": "BVM Sports",
-       "created": "2026-12-20T16:18:04+00:00"
+       "title": "Men's Basketball Closes Non-Conference Slate with St. Thomas",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZVYtX29tYkdBcXN6TnVidjkzTWtUbS1FY0RIQ1R5Q2tVXzZkdTByN0diN0N5dE90c1N3VVJfdGM3VEJGNnRraXVWUmdkNzJJSkJZU3lrRy1wLUhBTnF0bHNBa2Qtd3BjcEhfdnRiM180djRza2JZemZRY1JMVklZMHVQekxvMlhkU0NfUF9rbzJUYUtNYi1NazlSTHhrUQ?oc=5",
+       "publisher": "Stanford Cardinal",
+       "created": "2026-12-21T19:49:28+00:00"
       },
       {
-       "title": "Stanford RB Champ Hampton is pumped for the Poinsettia Bowl",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMWJkbjZ5ZU5UOTg4eElDNGgyZU41ZnR4Qy13Vl9iMkU2UFhVSk1MdWEyNmMwZ0h0c3ZKUFY0RlRIUXgyYm1EajVVNm1ua1BkSDAwVlVSS0k2UVVmcjVUbW8wUnU5QUtaT2FvQzhtWjJha3pleUJHaVhwZnlmVGNjTTRENEVjeU5zd2EyNm9qS0J1cXZkcUZ2a1J5emtOOFRaM1NOdzdCM2NOamh0QlYzYnBaOGU?oc=5",
+       "title": "2026-27 ACC Basketball Champion Polymarket odds updated after Week 7",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRC1qd3BMYWNkeXlPR3RHV3lLWm1LOFppaDFzazB3NXBqSWtqc2hLQ014a1RiM2xkZEY3UWlJTC1YTXU4LVVpUG85TW1iYUtwXzJLMWZPRWx6YkxiMHRqX3BTVHF6Sjljcm0tUUlqR1dHY09fWWdZeHZCQXVWcFRpVW5yMGlvY2FkdHhvZzNkMlJ2NFpBTUxQcWUxV1NfQTJvZjZGbDlNc2RWRFBsSk1zMlV3MThyZ1JNckJzM1hkUkc?oc=5",
        "publisher": "On3",
-       "created": "2026-12-20T10:26:08+00:00"
+       "created": "2026-12-21T18:09:19+00:00"
       },
       {
-       "title": "‘Blissmas’ comes early: Stanford men’s basketball guard hosts holiday giveback",
-       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtLVZVaHlMVFNFdjl4c2dzTFBNOGJGREh1V25tMUJWYzNoUjUyUzhXMHdmY2xQR2JiTjhQZWFuVFR2OXJCZFFMZzUzU1dWRXhEYmsyZHY2c293TzJQcmFHTVJHVHNkZWRZYUo0T2RjT0JaVV9kdkZ4UWU0Q1M?oc=5",
-       "publisher": "The Stanford Daily",
-       "created": "2026-12-20T03:47:25+00:00"
+       "title": "Louisville Vs. Stanford Condensed Game | 2025-26 ACC Men's Basketball Travel",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE01bFBKZGk0emF5MkZrdzBJNDhKak5jMmhrMGVpNDJySGp3RnV5LTFpQWhGeU9ZT0ZaWW5iRFNJSWd2MUZQM2VwUkQteW5tZXVRUXdvN1RGQjJ1d3dJ?oc=5",
+       "publisher": "Fathom Journal",
+       "created": "2026-12-21T16:48:41+00:00"
       }
      ]
     },
     {
      "name": "Stanford women",
      "errors": [],
-     "record": "6-7",
+     "record": "6-8",
      "standing": "12th in ACC",
      "espn_url": "https://www.espn.com/womens-college-basketball/team/schedule/_/id/24",
      "last": {
-      "date": "2026-12-18T03:00Z",
+      "date": "2026-12-21T01:30Z",
       "state": "post",
       "completed": true,
       "detail": "Final",
       "home": true,
-      "neutral": false,
-      "opponent": "Arizona St",
-      "opponent_rank": 25,
-      "us": "53",
-      "them": "74",
-      "won": false,
-      "tv": "ACCNX"
-     },
-     "next": {
-      "date": "2026-12-21T01:30Z",
-      "state": "pre",
-      "completed": false,
-      "detail": "12/20 - 8:30 PM EST",
-      "home": true,
       "neutral": true,
       "opponent": "Ohio State",
       "opponent_rank": 17,
+      "us": "63",
+      "them": "77",
+      "won": false,
+      "tv": "BTN"
+     },
+     "next": {
+      "date": "2026-12-28T22:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/28 - 5:00 PM EST",
+      "home": true,
+      "neutral": false,
+      "opponent": "Cal Poly",
+      "opponent_rank": null,
       "us": null,
       "them": null,
       "won": null,
-      "tv": "BTN"
+      "tv": "ACCNX"
      },
      "headlines": [
       {
-       "title": "Ohio State vs. Stanford Women's Basketball Predictions - Dec. 20",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbVBIVkFGY09TSDhvYndHSlU2a1ZZRFhGVkxFU1AybVdWalctS1pHNjVqNHVTdklnVDN4Y1FJaGM5TVA1TWxwU2phTzFoY2dtMFpHRDdGOWVPUGJ6d3V4YjFRbFlXbjNOV3VKRkx1VjBUYVctT3EzUTVuVFM4dGllQThfdTZUem11WEJBNWNFVzJJbTJoLUtGa2hHQ0ZhckhjSThVZENpTUVlZzg?oc=5",
-       "publisher": "San Diego Sports 760",
-       "created": "2026-12-20T14:51:43+00:00"
+       "title": "2026-27 ACC Basketball Champion Polymarket odds updated after Week 7",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRC1qd3BMYWNkeXlPR3RHV3lLWm1LOFppaDFzazB3NXBqSWtqc2hLQ014a1RiM2xkZEY3UWlJTC1YTXU4LVVpUG85TW1iYUtwXzJLMWZPRWx6YkxiMHRqX3BTVHF6Sjljcm0tUUlqR1dHY09fWWdZeHZCQXVWcFRpVW5yMGlvY2FkdHhvZzNkMlJ2NFpBTUxQcWUxV1NfQTJvZjZGbDlNc2RWRFBsSk1zMlV3MThyZ1JNckJzM1hkUkc?oc=5",
+       "publisher": "On3",
+       "created": "2026-12-21T18:09:19+00:00"
       },
       {
-       "title": "How to Watch Ohio State vs. Stanford Women's Basketball: TV Channel, Live Stream, Time",
-       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORDBRY3pPeFlUVERRU3hydGNBMzJLM1l3X1BOS1BGMWc3RjY0Ny1RT2RadHMyZXljZGJSLUJLbE9SNGwtOHlLanZWTmpYZzlUQ3FmNHZrM0NHeFJnaUJGRjhyenpNV2M1bWF3czRzVk5FTEI0Z0ZyNThucldKWDh0MkdPTk1BWWl4WnhYdWVpc25CRm5LNkctNExFQzU3eFZkRVhQOFdxZDFsbVAwWmd2X1BfbEhwaENETHdmTmtkbFhHRWQta2JTcmhtVE80UzBDWjk0RlJVQnZ2LUpNSDlHeWo3YWo?oc=5",
-       "publisher": "FOX Sports",
-       "created": "2026-12-20T13:22:45+00:00"
+       "title": "Hartman: Cambridge’s 30-point Streak Continues as Ohio State Downs Stanford",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ0pFMG16d05IbmViLVJNaHNyWGxhaHBudllWbDZONlNJbnNlaGJkdUhGM3M2OHQtTU9tbU9JSjJXZmI3Q0FUcnNDcFFHcGZfUHF6QnlNcnh3WncwOWNueDNMTGVXZ3VMQXljcHlDSjk3NEI0WFJsTkhLekY4UGx5bEkyRHNDNFMzblNMR2EtT2FmTXV2T0FmS3liVFJHNFlKZXpDWDNwMGFEeWQ2dUJIbWFIeXhsdw?oc=5",
+       "publisher": "Press Pros Magazine",
+       "created": "2026-12-21T12:57:36+00:00"
       },
       {
-       "title": "Stanford vs. Ohio State Women’s Basketball: Free Live Stream, TV Channel, How to Watch",
-       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMkVyQ1lMZGVQV242NzNpMVJOX0FWSGdTVnFfMzVrWjBfdHZDUW5RVkxwaDAzRVNqOEQtOFdJVUVCZFZLTG5KMkJWb0ZYbS1qeURtcFVaaGdNYml6WlYzTy1FSWFSOHgzMmpsU290QmZxWUNmQi13Y2Z1bkh0Q2JnUWN4TXpoYUcyU2MxdFc5dWUyWldJUkltbGFMeDluUVJCbHlCd3g3WFF3SWkxRzRILWNrOWxsOGhFSjNMeTVvS09jZmJLeDIyREVveWhqaGh6U1ZZ?oc=5",
-       "publisher": "Bleacher Nation",
-       "created": "2026-12-20T10:26:46+00:00"
+       "title": "Chase Center Announces the Invisalign® Bay Area Women's Classic for Dec. 20, 2026",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcTZTRmRUTlRjUDg5VVpiUnZOd0RlZEliWTVNMlg5MjB5RHE1bG9WNXdHTEY4Rkx4R1pEM2lHR2FsWGtxblFjMFFJLTZib1N3MGVvVm5BSHNCano5MjdfdEVtY2l0MzhWTWlVRndjZHh0TnEzbXFPbGYyQjN0VUlTdVREUTEwb3Zxa3A2X0VYMEhrNUxG?oc=5",
+       "publisher": "Chase Center",
+       "created": "2026-12-21T07:49:37+00:00"
       }
      ]
     },
@@ -487,22 +473,22 @@
      },
      "headlines": [
       {
-       "title": "McNeese visits Northwestern State after Johnson's 24-point game",
-       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMVpqUV9LQjRzUXFpVlMxTnZPN0ZEMkRrV1dxajNJRERCd0JVeC12SzZJX0dPcTRpaGVpVEZvbnpsWmRHaEtmYTNkdURjemlweWRsSVZXR1l1VHVJQ3hzT01Ddkxxa3VsMzB2b291V3l6MjBReXBkaXg3S2twanlkaEsyaERvT0drNk13YUdERjFPakNsSGsxVTExbEZucVY1bXc1U3ZxeWFsaTMxbTcyV0I3dmVfQQ?oc=5",
-       "publisher": "Yahoo Sports",
-       "created": "2026-12-19T09:23:00+00:00"
+       "title": "Montana State Bobcats vs Santa Clara Broncos | December 21, 2026 | NCAAW Matchup",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zSm9uYlJUY1ViSnJaWFJrQ2RpV2dtVEJRU2ZiYnZCRlpDWWtNdFNSV1VmZmxsUFlRV2RQNEVuX043dkxCTEJ3VlB4bFBlZ055dkVDcVdudWpWWGdJeUxveUR6VG1nNWV3X09fOTNfVQ?oc=5",
+       "publisher": "theScore",
+       "created": "2026-12-21T18:15:13+00:00"
       },
       {
-       "title": "Santa Clara Broncos vs. Washington Huskies: Game Highlights",
-       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NUDdvMHRwMFRzdTdJQzdOOTdwNTl1UzNkSW9NOWxuel80MkZzZkVmTmVoWVU2cnFsRFhuNDE2bjlibTk1X2N6QndtMGxGSzJJaDNQNE5LS0pzZw?oc=5",
-       "publisher": "ESPN",
-       "created": "2026-12-18T05:22:11+00:00"
+       "title": "Men’s Basketball’s Majstorovic Named WCC Player of the Week",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZW5tTHQ0TnFIYkNncnppeVE5U0FFSWhhM1d6OGlkV1pKR1R4N09Sak0zbjdTM25IbXRHVDBndnFETU4xS0ZCRjFqZ1BXa0tyUFhjVlZMR1JRNFp5amdoT09peUJocjNQdDFVa2VUdE14Vzc5NlZJZGxNaVM4cTdaUzFQMFVQeDVrY0QzNG5yNU1pbi1rLWQwdUhaVkJUdWR6VThqQVhnMHlQTHdhMjNucUtfeUNMdUZF?oc=5",
+       "publisher": "Pepperdine University Athletics",
+       "created": "2026-12-21T18:05:39+00:00"
       },
       {
-       "title": "Women's Basketball Falls at No. 15 Washington",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYl92STdJMGoybFk3dHptYWcwaUdNUGxMaUdwQk9KS0E4cDJjdWxDMDhkZzcyNTZjUXpVWUtSSzNzLU9IWTMzcnZydDRYcWZpSkJkSTRMUUpiN1V4eDJjVjdrcEYwTUNRdERHY21VTlJwS1NwQTlDSklHdW9oNjh6empEdW1SRWhHQ2xJTWxRM3hBVXQtMWppR1Jn?oc=5",
-       "publisher": "Santa Clara Broncos",
-       "created": "2026-12-18T05:01:41+00:00"
+       "title": "Waves’ Majstorovic, Dons’ Bordón Named WCC Men’s Basketball Players Of The Week",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONzRtYzVFLTdlQkpLQzE1LXd1TURnY3NyVmIwRGdxNGJKSEtJWFFYZlh4Z2x1UG1lNndyd0otY0FrenIwVG5CSGQ5OGJIVkQ5RGpaSVczS25IRGc1aXR4VUhrLUk3Rmo0RzF2WXJBaUFhejNVaXJLcnQzRGZrSjhLd2trYllHMkVXWUtr?oc=5",
+       "publisher": "West Coast Conference",
+       "created": "2026-12-21T18:03:01+00:00"
       }
      ]
     },
@@ -538,58 +524,58 @@
       "us": null,
       "them": null,
       "won": null,
-      "tv": "Peacock"
+      "tv": "NBCSN"
      },
      "headlines": [
       {
-       "title": "Despite loss, Washington men's basketball draws praise from opponent",
-       "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOanhsMm4xa0FJclJlYlBFVHp6cmhBNlQ5WmFWb0xEUjlCbnp5cl9weVZ1TFhRSGpJMWpzNXhCcWpYMXdxSFNTRDFGbXpBcnhGakxUTmJlcVJWZXpQUHVEY3kzSTlzY3JlY2JOLTNyUWZEb2FFN2F2alREN094d3NoVEFRdXkwM0Zhd3NTUVNraEo5TURDNGZoODZNVmJHUF9UeGxXcTNLWWhOeHRudE5BeGtMeHVjX2xONnVac2hVVk1ZdmZBM2pNdFMwbEVESFpDSUNqSU9HZU1EZlVCaEZOM19Ccng0aDY1LXZNUXd0X1hiUUwtQkhxb3VGYW9hLVNYNERmUW1zT0hPVURkLUJBdmpNY0t2NEVvM1ZiWldR?oc=5",
-       "publisher": "Huskies Wire",
-       "created": "2026-12-20T17:00:00+00:00"
+       "title": "Southern Utah Thunderbirds vs. Washington Huskies: Game Highlights",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84V3JQX2tEa0lrQUxDUXdKTC1JX0gxOXNQVzlnYzRvWlo4YmlVbWtkLVlFdHM5UU55NHdQekZmU1dPbS1DbHF1RmxrOE9mQnUzbVpyanFvYzNMZw?oc=5",
+       "publisher": "ESPN",
+       "created": "2026-12-21T19:17:18+00:00"
       },
       {
-       "title": "Wyoming basketball splits doubleheader at Portland",
-       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPejlqdk8yRkVxYTBiWFBVdTVxMndfOURDUHZub0J3VE1mazdpUUFoT01JbFV0cF81RVFNX2xvMlhuTTN6aTNfYVZPbFlHMDBzYzhUblk1N21yMFVONW1NMEhyRkNsXzRUZWpJaG51dzk0U1Q3eHVzeXJXRjVTVTFQVGZlQ2FMWFhDV0tMR1ozSmJBYlpCTC1rZUlteXFnRDVzNEZDS2NUM1gtdWRxcXdXcldVRFg0cWJpSGFlN2p5bU1qOTdOckNZODhMM0RWUDl6aDk1S2hKTVFfaGNCWTI4?oc=5",
-       "publisher": "WyomingNews.com",
-       "created": "2026-12-20T12:00:00+00:00"
+       "title": "Men’s Basketball AP Top 25: Kentucky sneaks in, hits milestone",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNnJMNW03MVpmeERuMmtJaTZnYjhybmphZ2xybWNiTmtDbWZia3NZYzlUUE5xVXo4dlhBUVlCaXdfVVF3T0M5enpQaUR2R2cySXBuLVM1OE8zUGZaNTRJcFJQTmZnNmtoeDBmdlE2ZC1pRzVQRFRuZExDSEt0UkxiOUhWRW5BLUMwY012T3dVZWFCbUZtRVlmdXM1dw?oc=5",
+       "publisher": "Seattle Sports",
+       "created": "2026-12-21T18:51:07+00:00"
       },
       {
-       "title": "Portland State vs. Washington TV & Stream – Dec. 20",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaThaclpoM3hpeW9zRFBpeHp5TVRxZXJicGE1VDBLdTByc0hBLXA2a1h1WktDbDdYazYxZ1pSUGEyTEJtYVZGa2RlUHlYUUNWTk91Zms0MjV3TjJfQjRyVWd0STF2aE5vSEF5d3RUUlFtZUpkVHhLTnRnelI0TWkybEVrMGFkZVdZS3pUWWxJU3JnQzJMSVE?oc=5",
-       "publisher": "Sports Radio 93.3 KJR",
-       "created": "2026-12-20T11:27:45+00:00"
+       "title": "AP College Basketball Poll 2026 Week 8 Rankings Released with Top Risers and Fallers",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMEdadHYzSXFjRkZfSEZZcUJlZVlOaDIwSVpTZ3RqWlpjXzd3d0J3QkdwZzNOVmd1SVhxRXZLU2hrRXhYbUFYbURlUWpUOHNzLS0ybElwMG5CRGM2MXgwd3ZRRGdRVTJJR2FzcUNGaXZFYTdnTEhKVVE1SDUtUHo1M05lY2pxSXV2aEhpSHhWWGFUQzQ2S0p4RzN1cUdtTWNpb05uWXpXYVFNRHNLYXBGNEg0SmRRYUdRWFNPa3NOYmJndw?oc=5",
+       "publisher": "Bleacher Report",
+       "created": "2026-12-21T18:18:29+00:00"
       }
      ]
     },
     {
      "name": "Washington women",
      "errors": [],
-     "record": "11-1",
+     "record": "12-1",
      "standing": "10th in Big Ten",
      "espn_url": "https://www.espn.com/womens-college-basketball/team/schedule/_/id/264",
      "last": {
-      "date": "2026-12-18T03:00Z",
+      "date": "2026-12-20T22:00Z",
       "state": "post",
       "completed": true,
       "detail": "Final",
       "home": true,
       "neutral": false,
-      "opponent": "Santa Clara",
+      "opponent": "Portland St",
       "opponent_rank": null,
-      "us": "96",
-      "them": "47",
+      "us": "91",
+      "them": "36",
       "won": true,
       "tv": "B1G+"
      },
      "next": {
-      "date": "2026-12-20T22:00Z",
+      "date": "2026-12-30T01:00Z",
       "state": "pre",
       "completed": false,
-      "detail": "12/20 - 5:00 PM EST",
-      "home": true,
+      "detail": "12/29 - 8:00 PM EST",
+      "home": false,
       "neutral": false,
-      "opponent": "Portland St",
-      "opponent_rank": null,
+      "opponent": "Nebraska",
+      "opponent_rank": 25,
       "us": null,
       "them": null,
       "won": null,
@@ -597,22 +583,22 @@
      },
      "headlines": [
       {
-       "title": "Washington Women’s Soccer 2026 Season In Review",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOGVOcUdXdUcySjhHTkw2LTJfd3NmUlAtZWFZVUJ0SlJJbk5WU0h2a0E3OXVoRnZUclU4U3RUdWRiUDBTSnpUTGxFei11Q3pvaGVIRnFWT2hIZ04xUDFYMEFscVNOLWE4UmxQXy13VHNRZ1dkcHFuLUQzSnYzdUQ3SVEwMndmN0otZ25nRk5hVTNoOUVIY3pveGJOaVJveEk?oc=5",
-       "publisher": "University of Washington Athletics",
-       "created": "2026-12-20T16:26:38+00:00"
+       "title": "Southern Utah Thunderbirds vs. Washington Huskies: Game Highlights",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84V3JQX2tEa0lrQUxDUXdKTC1JX0gxOXNQVzlnYzRvWlo4YmlVbWtkLVlFdHM5UU55NHdQekZmU1dPbS1DbHF1RmxrOE9mQnUzbVpyanFvYzNMZw?oc=5",
+       "publisher": "ESPN",
+       "created": "2026-12-21T19:17:18+00:00"
       },
       {
-       "title": "How to watch Portland State vs. Washington women’s basketball: TV channel and streaming options for December 20",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOc2VNZzZGdlBsandvR2ZUSnQyZ0M4NUYtRmxWcHBSOWhDYXIxRTc1TUhaUWR4ZXRtXzFzV3dqandZYzZPTm9YSXNOeThwRXptbTdkcnJ5bWJMbnN2d0xJc1YtTGMxcDhhNU5qc0F0VjZjVjZQUmJVa05PQllsYXdsd1FPOWFPZzhZVVhKT1Uzb18tME9xSE1oU0NJMll2WGV0Z0hxVVdfRGlnRU9a?oc=5",
-       "publisher": "The New York Times",
-       "created": "2026-12-20T14:44:14+00:00"
+       "title": "NONCONFERE­NCE NIGHTMARE",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41OUlNdzNBRUVETFd4UkNYdUN2eEtIMFB3dVJUdHhzY0VUU0l5akNnN2VuUjJFMG13Y1pQSFAyeTRHYnZSZ3N2NkU2XzJrUWRjZ016bmpIVUNvbHR2VFZ6SHNaeTFpTXdsbGo1ajRIcUp2b2tKSDJ3dG16TQ?oc=5",
+       "publisher": "PressReader",
+       "created": "2026-12-21T18:48:09+00:00"
       },
       {
-       "title": "Where to watch Washington vs. Portland State today: Time, TV channel",
-       "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPVC1neWo5cVhKN3lhZzR5Q3RNajFvS08ycTlmTV9JQXhvdkZSaExhRkN0SzAtX3VCdHBGaC11WXNBN2E1WlhzcC1IUmdnTVR3S0pzUGg4a3FSMm1tZ1g2MzRMRE9yZnJaWEhkcHZ5YWxzX0ZVUVU3M04wOFpPT1FUR2NkdXpEOEUyaDY3WnVJM3Y3SFFRZzBMd2VXZWlGWkF6c25TVnlIZy1MSFdHLUdSam5wV29xT2l3MU83WHM2SVB3YnoxWG5mM1I3MGE5TFMyUUZFV0RDdHdRY3lOVmZqTG1iWFIwRmZaS21NRWp6aEtULXJUUk1tWW5yb0paaXlZQWZCd0xScjU3bGk3ZE5GdWx3?oc=5",
-       "publisher": "Huskies Wire",
-       "created": "2026-12-20T13:01:00+00:00"
+       "title": "Women’s Basketball AP Top 25: UW Huskies move down despite blowout wins",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOEM1YVZCY3NhNC1RWDNpenBSbkhUR2FxWklmTWZOZzBsc3M3X19mQm5ZaWVHbkRlaW9UbV9hMEtLZEZfd244aHVZR2gyX0FDek4zeHBPa1lsdnZlR29ta2RYaGJDMUZ3Q3VZZk1ac0R3cFIwRzk0ODAwa3JsVVRoTHlSXzRiMVVtOWpFMlZtZmlkQ0ttZ252dzBsNEo1SEtSQmc0Vk4yaGU5WUJM?oc=5",
+       "publisher": "Seattle Sports",
+       "created": "2026-12-21T18:32:08+00:00"
       }
      ]
     }
