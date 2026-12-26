@@ -1,8 +1,8 @@
 {
  "title": "The Daily Build",
  "motto": "Projects, workflows, small computers and the home teams, collected every morning.",
- "date": "2026-12-25",
- "generated_at": "2026-12-25T11:06:33.302294-08:00",
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T09:52:31.439222-08:00",
  "timezone": "America/Los_Angeles",
  "lead_section": "research-papers",
  "sections": [
@@ -65,34 +65,6 @@
      "excerpt": "This experiment tests how explanation quality affects navigation performance. For each of the 10 maps and each field of view (FoV) condition, we will pre-select three human-written explanations (good, medium, bad) using the model ranking. These are the same explanations as in Experiment 2, whereby…",
      "abstract": "This experiment tests how explanation quality affects navigation performance. For each of the 10 maps and each field of view (FoV) condition, we will pre-select three human-written explanations (good, medium, bad) using the model ranking. These are the same explanations as in Experiment 2, whereby the Experiment 1 explanations are ranked by the model explainee, each ranking is divided into terciles, and one explanation is randomly drawn from each tercile. Participants navigate each map under partial observability while reading one explanation per map, written for their own FoV condition. We compare navigation outcomes across explanation-quality conditions and to the no-explanation baseline.",
      "score": null
-    },
-    {
-     "work_id": "W7253827335",
-     "title": "Explaining How - FoV - Evaluate Explanations",
-     "url": "https://doi.org/10.17605/osf.io/ep2j9",
-     "flair": "Tobias Gerstenberg",
-     "authors": "Hanqi Zhou, Zhenze Zhang, Charley M. Wu, Tobias Gerstenberg",
-     "publisher": "Open Science Framework",
-     "published": "2026-12-18",
-     "forthcoming": false,
-     "type": "study-registration",
-     "excerpt": "This study evaluates the perceived quality of the navigational explanations from Experiment 1. For each of the 10 maps and each field of view condition, we use our model to rank human-generated explanations and select three per map (good, medium, bad). Participants see the map, are told about the…",
-     "abstract": "This study evaluates the perceived quality of the navigational explanations from Experiment 1. For each of the 10 maps and each field of view condition, we use our model to rank human-generated explanations and select three per map (good, medium, bad). Participants see the map, are told about the explainee's field of view, and rate each of the three explanations written for their own field of view condition on a continuous slider (0-100) indicating how helpful it would be for guiding the explainee to the chest. The main goals are to test whether the model-based ranking aligns with human judgments in each field of view condition.",
-     "score": null
-    },
-    {
-     "work_id": "W7253867503",
-     "title": "Explaining How - FoV - Navigate without Explanations",
-     "url": "https://doi.org/10.17605/osf.io/ktvxb",
-     "flair": "Tobias Gerstenberg",
-     "authors": "Hanqi Zhou, Zhenze Zhang, Charley M. Wu, Tobias Gerstenberg",
-     "publisher": "Open Science Framework",
-     "published": "2026-12-18",
-     "forthcoming": false,
-     "type": "study-registration",
-     "excerpt": "This experiment measures how well participants can navigate the 10 landscapes with limited observability and without any guidance. Participants see only the cells within their field of view (FoV) around their current position, plus cells they have already revealed earlier in the same trial, and…",
-     "abstract": "This experiment measures how well participants can navigate the 10 landscapes with limited observability and without any guidance. Participants see only the cells within their field of view (FoV) around their current position, plus cells they have already revealed earlier in the same trial, and attempt to find the chest on each map (i.e., goal) without any explanations. This provides a baseline measure of task difficulty (e.g., path length and success rate) for each map under each FoV condition, against which performance with explanations (Experiment 4) is compared.",
-     "score": null
     }
    ]
   },
@@ -126,29 +98,29 @@
      },
      "headlines": [
       {
-       "title": "3 Christmas stocking stuffer gifts Buster Posey can get for SF Giants during lockout",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSnBrc1FPT1RUTGJHN0hhU1lfWXVJcXNBX3c0a1NIZFJpeXd3YXd6M0NrMlk3YnRWNUZLcjE1Q3ZyOWFOdUhDU2Y1MHVLVS1TMmxPQWVLTl9GcHhyLUxMY0UzTFZnZGp6VWg2WmFjc2Z5X0swOHNrSzRBUkJ6ZURNMEZPamlnZkxYWnlNSlR4U3ZNLVBQMFp0Yzl5N243SjRWTGZwb3lxVURQUDZMNm82U05UVQ?oc=5",
-       "publisher": "Around the Foghorn",
-       "created": "2026-12-25T18:00:00+00:00"
+       "title": "Breaking Down Guardians’ Catching Options Right Now",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON1pFQ3BuTGVrWm5fTzk5NzJwTWpWLS1mM1ZLNExISW84OS04Ullmb2RuWVREWHpSbTdZZGFaaTJtVHRSTGxhWFJ4R1p5VmthbEJWb2kxMUlYSC10NU00N1FfajRQeDZFQkxHQW5oNFlhdEoyRDVxa290R25wTnlJQU1sdnFLVk1aWllmTUJBdmZZd0czbnlqQjFZRGdSVGs?oc=5",
+       "publisher": "roundtable.io",
+       "created": "2026-12-26T17:30:31+00:00"
       },
       {
-       "title": "Ex-Giants Top-10 Prospect Lands New Deal With AL East Contender Amid MLB Lockout",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNHhQMGpvdDRvRXp5eFNJbTJwejlEYkJiQ3g0OVdCTHNCT0J3UEVjU29uUmpXdzUtM3hDSlNoUGFKOW93NzVNWkpFTnhpdUEtRmwtaWE5OHNadDRHcVZwNUpZWGwwcjRXSldwNF91WVpzaDdFRXhUUWRwNzlXc2tHYTdHXzFWbkdGN0o4UW1zbjlMZ2hnSXc?oc=5",
-       "publisher": "Heavy.com",
-       "created": "2026-12-25T17:43:44+00:00"
+       "title": "Giants Prospect Approaches MLB opportunity After Triple-A Promotion",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdk1ZejdhZFdFNGd6ejdIeUd2RXlSZlZJa2JFU2Z2aE45c29zeXNSeE5nVUxJRF85MDZPQk5FcU9ZNzhkTlRBcHFaYWgzYmowSzZubFB4Z0hEX1U2TjV5RHFsZ0ZEU3J2a0RYcUpmdnlCUWxMajVXUnh0TkROZ193R1ZOMkF3Q2tyc1hVcTRsV3FkWUtqMW9EOFBjejBtUnRZR1o4WmdqenNORmx5UDZjT3dn?oc=5",
+       "publisher": "roundtable.io",
+       "created": "2026-12-26T17:02:27+00:00"
       },
       {
-       "title": "Christmas Coal or Gifts for Giants’ Devers After His Big 2026?",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSmUtWlJwMy1PQTdCT0JEaU5MbWJsLUtFU1Byell4WVFMTFV5QW1CMFpnMnpHNks0NjVvM1FZaU4yTF9SWmNCdHdUTTVnN21La1ZIeHl5RFVfNHpnVzZEc3J1UlBUQWV6ekFWLUY1LU56UlhHQWpVSEVPblYtN1R6UlEtcUptellOZUVjQmtud0I?oc=5",
-       "publisher": "Yahoo Sports",
-       "created": "2026-12-25T17:00:37+00:00"
+       "title": "MLB Bans Pride Uniforms: What It Means for Baseball",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEV1FyaDZjSm5jRllha0lzTDlSamRpRnY3UDFFNHg4XzA2RGxLSnNqOVVJWFd3RlBpLVoyZF9VQnRmRnRFQ2Q2N2NYLVA5RVBneVhDWkdoSG9yVVQ3cTg4aUR4Vk5sbTJaVE5welVCNG5VenRFY2YwbmlfWHRwOFE?oc=5",
+       "publisher": "NGSC Sports -",
+       "created": "2026-12-26T16:50:46+00:00"
       }
      ]
     },
     {
      "name": "49ers",
      "errors": [
-      "r/49ers: HTTP Error 429: Too Many Requests"
+      "r/49ers: HTTP Error 404: Not Found"
      ],
      "record": "13-1",
      "standing": "1st in NFC West",
@@ -183,86 +155,86 @@
      },
      "headlines": [
       {
-       "title": "Chiefs-49ers Week 16 game and score predictions from Arrowhead Pride",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSXV6WFRNYUYySXhiU2lnSmVMQnhxdUFUdmU4Ml9hT2g5Q0hQZEFaTG0xWEtIaTB6VGhDRXhUbk1GR1A1Z0Z6aC1rUzZYWVVoZXI2Q1dITllJUzBQdllXSXFFeU5JeWNFamNMZFlzRmpKb2p1WWlVT1hHczEtY1hKUkNlZWZLQ1A2ZHNqT19Fd3RyZGw5WThFZUxKM0FrUnZBbm5JT2x3?oc=5",
-       "publisher": "Arrowhead Pride",
-       "created": "2026-12-25T18:30:00+00:00"
+       "title": "49ers vs. Chiefs: 3 Keys to Ending Kansas City’s Winning Streak Against Shanahan",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2dKZzJlZ3EyQnlqM3Z4a01YbERCUHZlY1pLQ1gySUtPS0NSVnZVNmxqbzhMNnNsUEYyVUxlT25GcDdvMVlPWENiMjVHUFE0TnhwSlhSanVqYkpNWmlTUGt5cjF5Ym9yNEhBdE80Q2lIbmlnM213cXQteVdYYWxBTGtuZ2t6MmZUN2pmMw?oc=5",
+       "publisher": "49ers Webzone",
+       "created": "2026-12-26T17:44:00+00:00"
       },
       {
-       "title": "3 49ers who can go from naughty to nice by the end of the season",
-       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TdzIzeGVRcTB4YWlZbkNpU1F5MC1LQWEzQU04akktVThmR3pFaXR0WDl4WjVxRGRkMkZMck1Yb2t4bUJNcWZ2aFY1Qm1RMmlydWxYZTk3eERaQ2Y1c0tZNjF6eV9mZw?oc=5",
-       "publisher": "Niner Noise",
-       "created": "2026-12-25T18:00:01+00:00"
+       "title": "What’s behind 49ers pass rusher Nick Bosa’s resurgence?",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZHVqbVY0ZWdiQ2VDQmVqYkoxQjZadG91N2RJZ1dvZWZCT3ZLZm1Pc25xYzJpcUtPQmRKeXh0RXRuQVBCVDhMNF8yWlh4c0tLSmxubkNublZmbXlmQTZmV2NFLXBvWTVWcVdBdjBKTjNQTUNfQnRyQk1feVdiZ1BQYWw2Y1pFamtzUWc?oc=5",
+       "publisher": "49ers Webzone",
+       "created": "2026-12-26T17:25:33+00:00"
       },
       {
-       "title": "49ers' high-powered offense presents a massive challenge for Chiefs defense",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOejNZWHdVaUxRMTRyb1VldHpkejJHaGdLeHBCMnp0ODl0VVdlUmlET1FMRXRvSml0VVg0bndQZTRMZHY4ME9qYVhTalprcldBbnF2ay1NOXBjU0p4b1FnVGVFaUNjQWNyNnR2OWlLV0dvVUpZelh4WEJvLWVEdWZfRU0yeGJsTGd5T0RzZmZtQjliNDBMaGRQLS00OHZNeXhMOG43Ql9kMUtaa25GTWc?oc=5",
-       "publisher": "KC Kingdom",
-       "created": "2026-12-25T17:45:00+00:00"
+       "title": "San Francisco Loses Two Key Receivers Before Chiefs Clash",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRWJLR3RKVlhlNjRjQmRIWnFMc2xWc1d6WVp4UGxNQjlYUUZpZklJc0FnLUJRZnlUYUlUdjg4TllBemFXZk51VHRBVEhoOTk1NmdScUpHbUJfREE2MTdpRU1EMkZVOHgwLXhkc2wzNVc3cnJHQVJMb09TZng4Wk1YenRkcGJSY2c?oc=5",
+       "publisher": "Yahoo Sports",
+       "created": "2026-12-26T17:12:31+00:00"
       }
      ]
     },
     {
      "name": "Seahawks",
      "errors": [
-      "r/Seahawks: HTTP Error 404: Not Found"
+      "r/Seahawks: HTTP Error 429: Too Many Requests"
      ],
-     "record": "9-5",
+     "record": "10-5",
      "standing": "2nd in NFC West",
      "espn_url": "https://www.espn.com/nfl/team/schedule/_/name/sea",
      "last": {
-      "date": "2026-12-19T22:00Z",
+      "date": "2026-12-26T01:15Z",
       "state": "post",
       "completed": true,
       "detail": "Final",
-      "home": false,
-      "neutral": false,
-      "opponent": "Eagles",
-      "opponent_rank": null,
-      "us": "25",
-      "them": "17",
-      "won": true,
-      "tv": "Fox"
-     },
-     "next": {
-      "date": "2026-12-26T01:15Z",
-      "state": "pre",
-      "completed": false,
-      "detail": "12/25 - 8:15 PM EST",
       "home": true,
       "neutral": false,
       "opponent": "Rams",
       "opponent_rank": null,
+      "us": "20",
+      "them": "13",
+      "won": true,
+      "tv": "Fox"
+     },
+     "next": {
+      "date": "2027-01-03T18:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "1/3 - 1:00 PM EST",
+      "home": false,
+      "neutral": false,
+      "opponent": "Panthers",
+      "opponent_rank": null,
       "us": null,
       "them": null,
       "won": null,
-      "tv": "Fox"
+      "tv": "CBS"
      },
      "headlines": [
       {
-       "title": "Seahawks select star Notre Dame DL No. 22 in PFF's 2027 NFL mock draft",
-       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOc0hSaU4telRhd1kxbUJaRlFxdmlnWHJ6ZEo2dy00UmY5SHViQjJFS291MmcwVFB3ZmtBcXhkdWZOdTdBZ3d6UDc5VUV2d2tmWUo5Qkc5d2Y2OU9Ecm9qNTV3ZTZWT0swU1RQajl0UlcyVHdubXh2R2hNWlFxTFdsZFJDbkw0UUtpdmhVS3A5bVM5WndMaUxpWVVucGoxVHhwZ0ZKR3pZY0JQTUh1eVE1X0dRS2ZMcVpWeGFkYWkydUVYWTNvWHM5SFE3X1VBemt2aGRQQ0tudlhNa1ZEXzJFa1Zudw?oc=5",
-       "publisher": "Seahawks Wire",
-       "created": "2026-12-25T19:00:00+00:00"
+       "title": "Seahawks' Velus Jones: One catch in Week 16 victory",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONTB1VHpIZHd6WFpObUJVMlpISGwtd01XaXd0dEpNaWJnOVZrTHFzM0ZMQXplRkVYQ3pZeVItNS1USlRDWFpDN1haNWtMMjdxX2E2a2VaWWo3VlpfbjA4V3NkRVRsUnBvbHBTRFV0QWV5VXhYZDRta0V5b0Nzc21tNDlGSmJuZ0lxNHZKUVdJQXYxS2JuRmdkT00tQjRzMzA?oc=5",
+       "publisher": "CBS Sports",
+       "created": "2026-12-26T17:38:25+00:00"
       },
       {
-       "title": "Seahawks call in rock and metal legend Zakk Wylde to handle Christmas Day anthem duties",
-       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM0pRVF9UVF9WMFlBaE53QXRYMG5EZWd3LWVmdzhfNEhrMDNibFZnaTFyTm1DUTBxcWFVRkRGWXRlckliSlhsTXZnbUlIMENmSGJZSmhWSFE0ZUtzX0gyOTROejd1WWpKazc1ZWFBYy1rRHZLZXNjXzNldlpXQlpmYTZRNWs4SGlIOEExdTh5S1E3OXFBaTdYMTRkeWtoWHNXbkZIeld6SWozd1drWngzU3U0dG82cXc?oc=5",
-       "publisher": "Fox News",
-       "created": "2026-12-25T18:35:20+00:00"
+       "title": "Joe Mixon's mysterious previous foot injury is 'similar' to avascular necrosis, Seahawks GM John Schneider says",
+       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQSTFSRk10NFBJRm1wYkstcndPYl90TVJ4RktzVkk5a2Zqa3JRc3JQMThNc29qcXpBNVo1RjVzNXdoTEtsU1EyX3BnXzFKRDA3NVpUdXNfMUlvZFVEWlpSQk1DakI5d3pYWXJMaHhRcWJwd0FiSm1td1ptc283UER1SnlBWmdCZGEtUEJqbFpJRWxjWWtQRFVaU0Fqdk1FS0YyUTVON0tPcmM2VDlaZXZxekpTQ0V4VFVneVhmU2gwZ01iV1ZpUWdMM1l0cVRZRW9xMXlCNnNFVUZJdlM0OTlsYlJXR3ZhbnFpbW1paElQZXR0STVLTG9Mbm5DcXAxc25KNUxj?oc=5",
+       "publisher": "Yahoo Sports",
+       "created": "2026-12-26T17:24:53+00:00"
       },
       {
-       "title": "Sam Darnold can win back hope, while the Seahawks can close the book on the Rams",
-       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZk5GZ3pXNXo1N1djY0pZUHBmLUVQV3VnS24tTG9Udkk2UXFIcmc0YUloU3h4WHFBSjh1Z045VG00S3g0Zk9XMEc3d09EeTlGbldUYzVfSU5sUS13Y2gzYTlqcW0zRU1NR1ZOZjVsQmNtNEx4aHREUUs0NjZORC1SV3lxanFRWk1LWVNtMTVOM2xXeWNyWi02dzRuUjB6aWFYMkF6ZUhXeDA2ZWJuS1o3WEtkdmxJOVl6VUlDNHdLck41dw?oc=5",
-       "publisher": "Field Gulls",
-       "created": "2026-12-25T18:34:30+00:00"
+       "title": "Seahawks’ Live Hawk Mascot Lands on Fan’s Head During Christmas Game: ‘Seattle Knows You’re Naughty’",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOTd1UEdEZXM5ZUxhdUdUdDhxNUdIU0xhcjBiNFRiQmFWZ1phcHlOZTlUbVdVV0NhejJWbC14M0dMTVJaVXBQcGhXbVdrdl9nTmtjWC01T1dySEJyeGhHamRwU1JtdE1Gdld5UFBhc3RVTEFZbHFYOVF5YWx1c1hXYmZBOGpQZlVpRUVPTHp1RnlVQzljN2pXY0ZlVkxpVFk4M0VndEZvTDAyRlJVM0JTRw?oc=5",
+       "publisher": "People.com",
+       "created": "2026-12-26T17:24:32+00:00"
       }
      ]
     },
     {
      "name": "Mariners",
      "errors": [
-      "r/Mariners: HTTP Error 429: Too Many Requests"
+      "r/Mariners: HTTP Error 404: Not Found"
      ],
      "record": "76-86",
      "standing": "3rd in AL West",
@@ -284,22 +256,22 @@
      },
      "headlines": [
       {
-       "title": "Ken Griffey Jr Tops List of Greatest Mariners Center Fielders",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWi03QmpHT0dtUGdqUVZVQ1Y2c2t4OUY1bExnVmwzRmE3MDRuMHJSdTZld2ZXbU5RcDNYS3M3TGRTTjhEOWpTVm5fdnlPWnYxcUNGTmdJUUN6LVRhSXBFdTZjYzQ0MjROY19NeDhTeGxlSHJBdk9lTEI2bHNfd0hEM2k1dHRkQ1ItbzY2azRUNkhCWWs5UXUxdDR3?oc=5",
-       "publisher": "CollegeNetWorth.com",
-       "created": "2026-12-25T19:02:24+00:00"
-      },
-      {
-       "title": "The 12 Days of Mariners Christmas: A 2027 Wish List",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVHM0TDJVNHNpX1BxbFR4OUEtMzZkSTVqV2VPcXpsT1FaMEFSclNPZ29vVFBvenBGSF85VllfOW4xVUhLQkdkY3ZVNHU0Sk1QcWZNRDVWeno2d0FsRm42by1na05oSlI4RkUyeFprMTJIb3ZuNHA5R0lYWmpjcndxVEZmQ0tCc3VHcWk1MW5JRDI?oc=5",
+       "title": "Patrick Wisdom Signs With Hanshin Tigers After Mariners Comeback Falls Short",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY3B5b2FfX1hoTnhBaUxMTUMxQUFsdFVWdkdQV24zbHJUd3NZenFNcFNYNHNKaWdub0RWc19lM2s4RXNCYWJYcEpVUU9mRURsemZwNlJQQjNjZkVqVER1TmJOS09OUE41eDFSNHkzSVB4bzZwTXdtX09DcloyYTY5WVROdVU0MUFpQUw1dlJNTlcxZk40d0pjRXJQdGFvT0ZCeDlwak9oZDFENmppcEdtMC1IOA?oc=5",
        "publisher": "Sports Illustrated",
-       "created": "2026-12-25T17:15:00+00:00"
+       "created": "2026-12-26T17:42:00+00:00"
       },
       {
-       "title": "The 10 best nicknames in Seattle Mariners history",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNU80S0hRNmh6UGlNbmdZZmFKLVBXOG5QMGpvRDB6YjA0U0s3QTNIQkEtX1dWb0RNQll2MXNKeGU3YjZHdDVJVTFvbm1aR3RQQ2toVFpmR3l2V1RodTRsMVlMVElCZkdVLXpZcjZmWGdZZFNKNk9HN2tYdFNLYkdWVGN5ZXduVWRwU0hicWp3ejcwSDZwWWxBanVtdTMxbGFrbzZ4ckt3aW4?oc=5",
+       "title": "Mariners truth-teller Justin Turner is a future shoo-in for the Hall of Pretty Good",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdnc0SFZyNW9OTWMtbnhHNFhFNkFmN3dyRGZQZzhTbGRTcmZHWG5iNU5BVTJJSVZPbW93VXRXbG9jOXpqSjhyM1JFc0puZFRYOG5uYUFYcWpIODBPeUhpeWdqMDQyc3hJUXo1YUxfNl9rQ0ptc3JxTGtrWEVHZldVZVhEWmVXRTFMc3gwaFJvaXA0OTlYdXJCRERGWHZWVzNhWG11d2wwOA?oc=5",
        "publisher": "Sodo Mojo",
-       "created": "2026-12-25T17:00:00+00:00"
+       "created": "2026-12-26T17:00:00+00:00"
+      },
+      {
+       "title": "Seattle Mariners: 3 Big Questions Now That Christmas is Behind Us",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNzZELUpHMjFsXzFlY3pJcjhOQ0k4d3B0OFhkQmV0b1BESGdCcVFLVzNNT2J6US12OUdzMm83UUJZbTB2OXltZThyLUNjNGdremRWak9FRTFDNnpReVFyTnhPSFBYSUtJOVA1Vmc3cF9PaUNiU0UyeGFGa3dYWTlBMGpQR1ljNWFCcFdXMEZB?oc=5",
+       "publisher": "Yahoo Sports",
+       "created": "2026-12-26T16:00:30+00:00"
       }
      ]
     }
@@ -356,16 +328,16 @@
        "created": "2026-12-23T22:38:10+00:00"
       },
       {
-       "title": "Spartans Best Tritons in Non-Conference Finale",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbllXU01CemYzYzNlVEoybEh3QjUxc1hmV25seGIzejlpdTItNEVGNU5lNkg0cUpVcDdVNmhVUVdUbkktWXBUaEhibFJHa3VaNVQ0LVlsMjI5bjQwbjJHNkFGUS1WdmhyczVVVjZGOVUxcDlpWHB3dHYwVm9jeEJaczloMWZ5VENGYWVjQ29weW5DaEdaX3NTX3ZmV0c2SFVmdmF0WlBDcnBrbWM?oc=5",
-       "publisher": "UC San Diego Athletics",
-       "created": "2026-12-23T02:37:16+00:00"
+       "title": "Cal star Sagapolutele expected to enter transfer portal",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeFNpSm5UamJ2WXd1bjJVUXl2anpyMzRYUEl1Y3dfdlRmMTFIR2djOFUtZGxNa3ZESHpRX3lpYUp0NjhnUkNyeVoxV1pqSnJnbzlvMlpFMUphZjNhWEg3WWMxckQ3SkVGNDdZeEoxcnVFVXRKOE5aLWl5MW5KTUpfT2dCbjdVNVROV0RWaU5WZnlldGFiVGExNGRmTExXdk1WRnZmcDBPaw?oc=5",
+       "publisher": "The Press Democrat",
+       "created": "2026-12-23T18:33:15+00:00"
       },
       {
-       "title": "Goodarzi Ties SJSU Single-Game 3-Point Record as Spartans Rout UC San Diego",
-       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaXd3NlEyZnRsVVhtbXhOVlg3WVBNNE9sZmFWYk1GRGpXRGtSNGpBOFQ2VXpnMmFNeFZZaktTZ2wwN1h0d1M5eVNrTUNkQW5PMWljOGdlRVpBck16SEZQanpUYzJvUmJPVVREUGpCOXZHMndvcDlTdFc3d0I0ZFU1OEVhaWVRVUJoQjF0QlVMUVhzaXd5UVZ6MzFPRjdQWWdyTTI0ZlpnWXFObGlLWm1nNWV3V1ZmVkE?oc=5",
+       "title": "12-22-26 SJSU MBB Postgame vs. UC San Diego",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbF9WakZMUWpIQ3dhdDlLdVlYQ3IyVjhtY2ljVFo4QVB2R1pJNlNibW5qQzRKSWNLVDAzdk1Ubl9SWjI0dC0waTgwdU41bEUxbnRiUmR2YUJMT3U5UWtXd1BLMEpQNG9qY0x3NHhmcG93VkZVNVNPMVRjT1hieHpfUlRjQW1GWTRveHlj?oc=5",
        "publisher": "SJSU Athletics",
-       "created": "2026-12-22T16:30:00+00:00"
+       "created": "2026-12-23T04:06:56+00:00"
       }
      ]
     },
@@ -411,16 +383,16 @@
        "created": "2026-12-25T17:15:15+00:00"
       },
       {
+       "title": "Cal Poly vs Stanford | Prediction Markets",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ2FSTzR0UmVVanNYVFYxdWU3dWF2TnpkZ2NkTVlQNkFsS0VTSFNUVk9tR0kxMjlhNXhhci15eGtNRFlId2VRaHJjSzVRWDFJQ2ZtUHFwMVZMRUZwR1VVb0hHUXBkeWxrWlpQTDQ4d2kyMnJrcHRuZWd3WHZpSFlpWnVXaDgtbkEzVjNyazNZeGNYRjVaMk5vVkswNVczY3dRdXR0Tm1vZ1lEMHZXbHNzRUU4VkRQZ2dTUUJuUUhB?oc=5",
+       "publisher": "Coinbase",
+       "created": "2026-12-25T08:25:48+00:00"
+      },
+      {
        "title": "December 28, 2026: Cal Poly vs Stanford Women's College Basketball Prediction Market",
        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbE5BSWp6LVBGdi1MUmxYQ2pMNlVqTHlBd3p4aDZlV3o1bllzVXMtaG52NFR5aGZ1Y2h5d2Q2a3huRVNNZTI3R2UteVJaYzF5VEUzRjBtSC1La3JOZVVzNUdEUlA2SlI1LUdfeE5TU1ZleTdqNkhIRDBLenhMZkF3cFpxakxjUDNCRktnZXZlbWhya2UzZGhzeWt0dXpqWnpMSGtueVRvS1VoYmV5R2ZScUcwSQ?oc=5",
        "publisher": "Robinhood",
        "created": "2026-12-24T22:20:44+00:00"
-      },
-      {
-       "title": "Stanford Men's Basketball: St. Thomas Postgame Press Conference",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZHQzVThnUmh5WFVBc1lXOHZsa19ZajgzY05aMXZJakZCTGMwOE94bEJ0OTFvSmk1RXJPZ25DQ2JPMVc1R3MwWGltNElmcGVCYWJTV05CTXc0YThrTURBcGFmbkJLZGpHR1dhU1F0a1FTd2JfR0tNZjFPdXh4MzJnNUx4TktqQ0E5aFo0azlSM0ZTUFhYWXRPbHRnMllnU21s?oc=5",
-       "publisher": "Stanford University Athletics",
-       "created": "2026-12-23T05:39:37+00:00"
       }
      ]
     },
@@ -460,22 +432,22 @@
      },
      "headlines": [
       {
-       "title": "Stream Basketball Videos on Watch ESPN",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNXRpTVNKTFRjMTMyVUh0aXlXSXdtdlVSbmp3R2I1RVRZX3hFS3FTNzYzQndPQ2llenZMVFpBQl9OazJFSGRsdUNwME9hRkFUWjQxd1VZVUxqbExPQmh4MjNEOG1UWkx6MEFINzJCSHAtdWpTaGZuSWZQTEh6bktKakFqczVGWkhu?oc=5",
-       "publisher": "ESPN",
-       "created": "2026-12-25T14:28:42+00:00"
+       "title": "Duke women’s soccer 2026 season review",
+       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUTZ0QTFpd1ctYUdRZUpDajBKUEZNbTFJZHZYVjA1MFpmUDYwTWthTkgyUkZwWENRR2dQT1pGRGZmLXZjd1psMzJvVGkzS2tzMGpFRll5VnZPTG0wZDRTR3ZLZjNlTXdiVFN5ZDZWR3lHNVJGd0VhVEpqNkRQbUp0cXJYYXN2T1VwQjBZTUtCZzJZMmZtRGxkV0RmNVVMZUJFelp2UERvVkxBaDhPd3puZnloNkViX3V5MDU2T2JxV25RT0VEY3NwblAzS0piLXJibElaU2NEMVgzbWpFaU14UnM0dmRUVFFqeFY0?oc=5",
+       "publisher": "The Duke Chronicle",
+       "created": "2026-12-26T16:15:46+00:00"
       },
       {
-       "title": "Beaver football’s triumphant 2026 ends with bowl loss vs. Stanford",
-       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQWkZLb0I0M0VhSnR3LWFZR2NQdzJJeG53RnRGZ1N3Qi1hOTZ3aFRMVDlfcmxBSl8yMnJET3FTR0Vsc2NQMkppQTUyN01CekRTTWMxcHRMSXVrX0dmb0lXTEZicXZ2ZUcyVDAtc1JHLTNFVm9ZUVNvVTZ1dml2bmFHemhrbFVGVE5lSk9wZUtXZ3NnYmwzVVlLYWFaTk9vT0ZCcllQcTlKSm5Cdk5XMHpzN20xejdpYkJ3MFIwY2t2UjQ1OVZJTG9LclRsYkJKb21DUW1MOTJYV3d3c1dKd2NJcmIxRFdSUUp5UTlOeDNuMTFIeHZlc2tCdWFZZw?oc=5",
-       "publisher": "The Daily Barometer",
-       "created": "2026-12-24T20:12:20+00:00"
-      },
-      {
-       "title": "Stanford scores 50 for first time in a bowl, beats Oregon State 50-35",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNalRrUTU3VWNzZEdZV0dxNnJHLS1wMUZ3clpHZHJDNjdJTVBpZFdhdGtEUlhjcDhxNkFIV05FcS1BZG5ibjRla0gzcV9KUFhUR3RZclBmVGl1RDVNbHRYbVk4YlJuUWFIbE82TDNrbG4wVy1Od3h1X0xPUVRoRVRJaGo5RUhWNVBlSHY1NjlaY3ZGMC02Ung5ZlpBS20?oc=5",
+       "title": "Cal QB Jaron-Keawe Sagapolutele plans to enter the transfer portal",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSnFpWHc4R0FYRDMwQ3hCY1ZhNllaU2dTQ2dNNndFREpVYTNqSklFdUtyS3ZLN0ZkczVNcFlMUmtXYmtQLUt1ZnRKUWlNdXotWElOeVExekFTVUt0V2FpRVJqOG1zZDdHUlB5cHhSNC04c0NEeEhmT3AyQ1JwWldodDNacU41WXFrUk1HbW9sR2R1QWhiVFpOQmV3?oc=5",
        "publisher": "ACC Sports Journal",
-       "created": "2026-12-24T14:37:16+00:00"
+       "created": "2026-12-26T00:04:35+00:00"
+      },
+      {
+       "title": "Beavers struggles leads to Poinsettia Bowl loss",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rN0k1Y3JWMDczbTRzMnVHZ296Z0d4bFhvRzA0aFZmdGtGT19wclhBTzVER3BPQkVPNmNxWjdkaWpnejkzc3J0SXlCTGdYb3J1V0h3elc3MVMtd2hWRlZfSFl4UGRNZHgySlp0bHIwYUFvS1NhSVVob1hIYw?oc=5",
+       "publisher": "KATU",
+       "created": "2026-12-25T00:18:02+00:00"
       }
      ]
     },
@@ -570,22 +542,22 @@
      },
      "headlines": [
       {
-       "title": "First Look at Illinois Basketball's Game 13 Opponent: Seattle Redhawks",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMzZVLXlJMGNxaW1heFA4UGVnN3Z1RTVmNnNYRTdjZUNLV191MHIwbnIydW04SEZtclhZa21RWUk1MnRtd19JaGpNUy1QXzg1SDNTTjUyT0RncWNKTGNtaHMyU0l6T1laUEpZZWo3TDhPdlM3bk9YRm9TcXNmWU96ZFZOQzlrRklFdUFVN1FwX2t6cEhmT20xRFN1Q1Y4c0tNYjRDVURnVW5uN3U2S1E?oc=5",
-       "publisher": "Yahoo Sports",
-       "created": "2026-12-25T13:36:00+00:00"
+       "title": "Who's playing for Oregon in the Alamo Bowl? Here's what we know",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWHY0ckNqRmctb01qSmx3ZnhzWUIzNDFzclMyMGJLQ1pTOTJ1cUR4aDdLbExYSURLZGJyM2FaMkFNUmdzZEZqblBrVTJXcWFtYkU2LWdCdWVUb0JZNXFSMzdSbDlqUk5ieXROSC04eWd1R1hMa0FDQ0RQVFUwRDdUVlV5WkJEcndMQ3BQckw4THV3MGxpTXlPUjJENEVYd3V6djNsT09EWWVmb1lPS09oSW1qS0dJZjUtblhneGtpem5uU29YVTg3MFRB?oc=5",
+       "publisher": "The Register-Guard",
+       "created": "2026-12-26T16:30:00+00:00"
       },
       {
-       "title": "UConn Athletics: Who is Interim Athletic Director?",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcURTam45VmFXUk54c1R0WnJKM2dSSkVvRDFYcWZvaUxQdjNjTXRlbnM0bGNtdTA2RlYzUFBCbkpNRTR0R25QbXZ6bU1TUWZfQ19Td01WS1lCVVB3WXRMTUwyVVlwSnhrX2VBN0ZITHFnZTFfNGpGaGxpNnJLQkdTSWxScy1iVk1wMnFoUWQyUEJIcUNBWDhDa0VUT2NsZw?oc=5",
-       "publisher": "roundtable.io",
-       "created": "2026-12-25T13:30:02+00:00"
-      },
-      {
-       "title": "Cowboys win first postseason game since 2023, Tyler Hughes plays unexpected role against Tulane",
-       "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxORVZuMU1ETm96UWRFVkVqYkd6dkFmVXpGRGVkZGR4a3lOaFBFbFBaX0o5eS1VbUhmMHoxRGJlYVQxVlpXcUIyMm5YU2hFLU5IZWVnc1drcnIxb29sdGJ4eF9fZy13MlpFdWpBUmVpaFg4TFQ4eDV6XzItQndtaHZrcFZVTHhFdFpRYTdySU1ReWhVbmEzMlJPcFdJSE5yLVlyTUZkWHdnTVJnMjF1RDRCbTZXSHBINUFDUEtqNjIyU3JZVHFZRWVZeHNzT3hDcENiUTRuQjNwZ2F6Sk04SG9GdnlOM0hGSDdmeEZIMVZSR0g3LVhJNS1fMTQ5MHhXSWpkZDFHamFPb1dnY21lSmVNbHlEZU9VbzdsWnc?oc=5",
+       "title": "Cowgirls basketball's Peyton Wohlford thriving as a sophomore, UW Nordic skiing sends 2 to World University Games",
+       "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPVGhYaXotUWNnMDNWQkI3d3JsOENlVlFXZzg4RFFlLTJGeW9abG8taHZ3TG9XTHJ2TUZTTUljN2duZHJSd1lGUjZjeUJIeXRUcERqX1dlb3lIb1c5aDJGOGNkdGpwaUExS19OTzA3aFNvX25hZEVBeWJjU2hHTEVaOEdKckFwU1NPSHRPbGRKbzhjT09fLUNBdkN1SlpLd3pnaWprWHR0X0Zjb3Q1NXRtZThpSEtwNXBKbjd6QzVUaVFDSXB3LWYyN042MFd1RXgxdEZ0anF2MGVnc0haUzRlOHItdHduSGpjZHhycjVLdTVybW5HUkRUWlQ1QlR0S0VHSEJWTGVpbXdROE9ROE5LOTFQVVpoS2RWalE?oc=5",
        "publisher": "WyomingNews.com",
-       "created": "2026-12-25T12:00:00+00:00"
+       "created": "2026-12-26T12:00:00+00:00"
+      },
+      {
+       "title": "Creators Sports Feed for December 26-January 2, by",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSWhsWWc5aWVIczZpOWJWMDF1UHc0OEdIcTkzTVlHc3h0bkxtVW1kZTRGY3B5VjlLaUtkWnJDcU4xNVdnZFo0ZHNfWUF4eWctSktkYmIzM21VbkNhQWNEd2prc19KUTVTSHhXc2Zyd1NvNnM4TXNSZjBQekNyOS1YdVBhbEo4MEhxVFdGTFhKU1QzMU81NUZGUTFaMExabFE?oc=5",
+       "publisher": "Creators Syndicate",
+       "created": "2026-12-26T08:00:00+00:00"
       }
      ]
     },
@@ -625,22 +597,22 @@
      },
      "headlines": [
       {
+       "title": "Cowgirls basketball's Peyton Wohlford thriving as a sophomore, UW Nordic skiing sends 2 to World University Games",
+       "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPVGhYaXotUWNnMDNWQkI3d3JsOENlVlFXZzg4RFFlLTJGeW9abG8taHZ3TG9XTHJ2TUZTTUljN2duZHJSd1lGUjZjeUJIeXRUcERqX1dlb3lIb1c5aDJGOGNkdGpwaUExS19OTzA3aFNvX25hZEVBeWJjU2hHTEVaOEdKckFwU1NPSHRPbGRKbzhjT09fLUNBdkN1SlpLd3pnaWprWHR0X0Zjb3Q1NXRtZThpSEtwNXBKbjd6QzVUaVFDSXB3LWYyN042MFd1RXgxdEZ0anF2MGVnc0haUzRlOHItdHduSGpjZHhycjVLdTVybW5HUkRUWlQ1QlR0S0VHSEJWTGVpbXdROE9ROE5LOTFQVVpoS2RWalE?oc=5",
+       "publisher": "WyomingNews.com",
+       "created": "2026-12-26T12:00:00+00:00"
+      },
+      {
+       "title": "Creators Sports Feed for December 26-January 2, by",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSWhsWWc5aWVIczZpOWJWMDF1UHc0OEdIcTkzTVlHc3h0bkxtVW1kZTRGY3B5VjlLaUtkWnJDcU4xNVdnZFo0ZHNfWUF4eWctSktkYmIzM21VbkNhQWNEd2prc19KUTVTSHhXc2Zyd1NvNnM4TXNSZjBQekNyOS1YdVBhbEo4MEhxVFdGTFhKU1QzMU81NUZGUTFaMExabFE?oc=5",
+       "publisher": "Creators Syndicate",
+       "created": "2026-12-26T08:00:00+00:00"
+      },
+      {
        "title": "ESPN shares updated Iowa women’s basketball power ranking",
        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUmpkeF9paVZIb1JhUWZuNG9pd19GcFZURzlQbEpqQ3R6WjIzMHhyX3B5dm5aSGVNVEJsUVd0ZlFzLWxKd212Z2hub0hVaGlkeHpCdVJ5Y0l2bkozeDJsd0RVSzNDZ2hnQWhGeG5PSFR6UW81aWtodDFaOGVVZDlXS1hETlc1dUNSelMyTVhMaG1HV2o3M3BIanRxY3NoREo1N0QwS3Y4VUg?oc=5",
        "publisher": "Yahoo Sports",
        "created": "2026-12-25T15:01:24+00:00"
-      },
-      {
-       "title": "Jordyn Dyer News",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORXBoV1VRY1dDa0wtNHN0WW51WU9tVE9qX0hTRTlBMWpzZnA1SGh0bTd0YXpfdjJEVTZWdERkTHRHNXNWSVJvTG12MDNoVm1RVjl5MUgxNDhmazdfcnU1U3pSY3IwYUZBNS12YnJuSWZYMEZTb1dyVy16TkxfbGpWSnVfR19OUkllTE1LUGxn?oc=5",
-       "publisher": "ESPN",
-       "created": "2026-12-24T21:04:17+00:00"
-      },
-      {
-       "title": "Me'arah O'Neal, Aliyah Boston & Others React After Washington WBB’s Leading Scorer Avery Howell Makes Season-Ending Announcement",
-       "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQMFhvekh6ZFF1Yk51MUN1a2NYQUV6UGNtNHBLdWduRW02VFU1OTBBcXBuS0taM2ZrR0Zaei1uaWNodzBJdmVUQ3NGbjdmcGI2d2wxY21FbkxUZXJYTC1Ea3F0WVphOHBSdDNCOGFEY2ZYLTZsclNIUUlacUdadDdsQ3Ffb3NEUHlnOFp2XzNzOUx6ckgwQ1NqNVVmdUpXSlItS01wcUJ3eHdvTkZuc3VXeFpYRTVrb3I3MXlja3FGY2ozLUVqLTlOb19vNXNfZVJDWUE1RUVXQUpzZHJiSkpXeTRvT1R5R3QwZkdsSUZiZ3BZdDQ4MXZjMWctbnlVRU5iMWFwSmNiRUhNcmpoeERGVy1TWVlKRlVNS1lOS0oyZw?oc=5",
-       "publisher": "NewsBreak: Local News & Alerts",
-       "created": "2026-12-24T03:38:35+00:00"
       }
      ]
     }

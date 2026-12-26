@@ -1,0 +1,626 @@
+{
+ "title": "The Daily Build",
+ "motto": "Projects, workflows, small computers and the home teams, collected every morning.",
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T09:52:31.439222-08:00",
+ "timezone": "America/Los_Angeles",
+ "lead_section": "research-papers",
+ "sections": [
+  {
+   "id": "side-projects",
+   "title": "Side Projects",
+   "status": "error",
+   "error": "HTTP Error 404: Not Found",
+   "items": []
+  },
+  {
+   "id": "claude-workflows",
+   "title": "Claude Workflows",
+   "status": "error",
+   "error": "HTTP Error 404: Not Found",
+   "items": []
+  },
+  {
+   "id": "raspberry-pi",
+   "title": "Raspberry Pi",
+   "status": "error",
+   "error": "HTTP Error 429: Too Many Requests",
+   "items": []
+  },
+  {
+   "id": "research-papers",
+   "title": "Research Papers",
+   "type": "papers",
+   "method": "openalex",
+   "tracked": 12,
+   "unmatched": [],
+   "period_days": 7,
+   "source": "New papers from OpenAlex, published in the past 7 days",
+   "status": "ok",
+   "items": [
+    {
+     "work_id": "W7128922438",
+     "title": "Functional fingerprints of high-level visual cortex reveal differential development of visuospatial processing during adolescence",
+     "url": "https://doi.org/10.1038/s42003-026-11653-3",
+     "flair": "Kalanit Grill-Spector",
+     "authors": "Jewelia K. Yao, Justin Choo, Dawn Finzi, Kalanit Grill-Spector",
+     "publisher": "Communications Biology",
+     "published": "2026-12-22",
+     "forthcoming": false,
+     "type": "article",
+     "excerpt": "Reading, social interaction, and navigation depend on how populations of neurons in category-selective regions of the ventral, lateral, and dorsal streams process visual space – a property captured by their population receptive fields (pRFs). However, how visuospatial computations vary across…",
+     "abstract": "Reading, social interaction, and navigation depend on how populations of neurons in category-selective regions of the ventral, lateral, and dorsal streams process visual space – a property captured by their population receptive fields (pRFs). However, how visuospatial computations vary across streams and categories, or develop during adolescence is unknown. Here, we use functional magnetic resonance imaging (fMRI) and pRF modeling in adolescents and adults, to investigate the development of pRFs and category-selectivity. Adolescents and adults show a consistent functional fingerprint whereby pRF location, pRF size, and visual field coverage vary by category-selectivity, stream, and hemisphere. While pRF location is largely adult-like by adolescence, pRF size, visual field coverage, and category-selectivity exhibit region-specific increases and decreases from adolescence to adulthood. Together, these findings delineate a timeline of continued functional plasticity during adolescence and provide a multidimensional framework for understanding the organization of high-level visual cortex.",
+     "score": null
+    },
+    {
+     "work_id": "W7254150583",
+     "title": "Explaining How - FoV - Navigate with Explanations",
+     "url": "https://doi.org/10.17605/osf.io/n9s84",
+     "flair": "Tobias Gerstenberg",
+     "authors": "Hanqi Zhou, Zhenze Zhang, Charley M. Wu, Tobias Gerstenberg",
+     "publisher": "Open Science Framework",
+     "published": "2026-12-20",
+     "forthcoming": false,
+     "type": "study-registration",
+     "excerpt": "This experiment tests how explanation quality affects navigation performance. For each of the 10 maps and each field of view (FoV) condition, we will pre-select three human-written explanations (good, medium, bad) using the model ranking. These are the same explanations as in Experiment 2, whereby…",
+     "abstract": "This experiment tests how explanation quality affects navigation performance. For each of the 10 maps and each field of view (FoV) condition, we will pre-select three human-written explanations (good, medium, bad) using the model ranking. These are the same explanations as in Experiment 2, whereby the Experiment 1 explanations are ranked by the model explainee, each ranking is divided into terciles, and one explanation is randomly drawn from each tercile. Participants navigate each map under partial observability while reading one explanation per map, written for their own FoV condition. We compare navigation outcomes across explanation-quality conditions and to the no-explanation baseline.",
+     "score": null
+    }
+   ]
+  },
+  {
+   "id": "pro-sports",
+   "title": "Pro Sports",
+   "type": "sports",
+   "teams": [
+    {
+     "name": "Giants",
+     "errors": [
+      "r/SFGiants: HTTP Error 404: Not Found"
+     ],
+     "record": "65-97",
+     "standing": "4th in NL West",
+     "espn_url": "https://www.espn.com/mlb/team/schedule/_/name/sf",
+     "last": null,
+     "next": {
+      "date": "2027-03-25T04:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "TBD",
+      "home": true,
+      "neutral": false,
+      "opponent": "Rockies",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "MLB.TV"
+     },
+     "headlines": [
+      {
+       "title": "Breaking Down Guardians’ Catching Options Right Now",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON1pFQ3BuTGVrWm5fTzk5NzJwTWpWLS1mM1ZLNExISW84OS04Ullmb2RuWVREWHpSbTdZZGFaaTJtVHRSTGxhWFJ4R1p5VmthbEJWb2kxMUlYSC10NU00N1FfajRQeDZFQkxHQW5oNFlhdEoyRDVxa290R25wTnlJQU1sdnFLVk1aWllmTUJBdmZZd0czbnlqQjFZRGdSVGs?oc=5",
+       "publisher": "roundtable.io",
+       "created": "2026-12-26T17:30:31+00:00"
+      },
+      {
+       "title": "Giants Prospect Approaches MLB opportunity After Triple-A Promotion",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdk1ZejdhZFdFNGd6ejdIeUd2RXlSZlZJa2JFU2Z2aE45c29zeXNSeE5nVUxJRF85MDZPQk5FcU9ZNzhkTlRBcHFaYWgzYmowSzZubFB4Z0hEX1U2TjV5RHFsZ0ZEU3J2a0RYcUpmdnlCUWxMajVXUnh0TkROZ193R1ZOMkF3Q2tyc1hVcTRsV3FkWUtqMW9EOFBjejBtUnRZR1o4WmdqenNORmx5UDZjT3dn?oc=5",
+       "publisher": "roundtable.io",
+       "created": "2026-12-26T17:02:27+00:00"
+      },
+      {
+       "title": "MLB Bans Pride Uniforms: What It Means for Baseball",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEV1FyaDZjSm5jRllha0lzTDlSamRpRnY3UDFFNHg4XzA2RGxLSnNqOVVJWFd3RlBpLVoyZF9VQnRmRnRFQ2Q2N2NYLVA5RVBneVhDWkdoSG9yVVQ3cTg4aUR4Vk5sbTJaVE5welVCNG5VenRFY2YwbmlfWHRwOFE?oc=5",
+       "publisher": "NGSC Sports -",
+       "created": "2026-12-26T16:50:46+00:00"
+      }
+     ]
+    },
+    {
+     "name": "49ers",
+     "errors": [
+      "r/49ers: HTTP Error 404: Not Found"
+     ],
+     "record": "13-1",
+     "standing": "1st in NFC West",
+     "espn_url": "https://www.espn.com/nfl/team/schedule/_/name/sf",
+     "last": {
+      "date": "2026-12-18T01:15Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": false,
+      "neutral": false,
+      "opponent": "Chargers",
+      "opponent_rank": null,
+      "us": "31",
+      "them": "21",
+      "won": true,
+      "tv": "Prime Video"
+     },
+     "next": {
+      "date": "2026-12-27T21:25Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/27 - 4:25 PM EST",
+      "home": false,
+      "neutral": false,
+      "opponent": "Chiefs",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "CBS"
+     },
+     "headlines": [
+      {
+       "title": "49ers vs. Chiefs: 3 Keys to Ending Kansas City’s Winning Streak Against Shanahan",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2dKZzJlZ3EyQnlqM3Z4a01YbERCUHZlY1pLQ1gySUtPS0NSVnZVNmxqbzhMNnNsUEYyVUxlT25GcDdvMVlPWENiMjVHUFE0TnhwSlhSanVqYkpNWmlTUGt5cjF5Ym9yNEhBdE80Q2lIbmlnM213cXQteVdYYWxBTGtuZ2t6MmZUN2pmMw?oc=5",
+       "publisher": "49ers Webzone",
+       "created": "2026-12-26T17:44:00+00:00"
+      },
+      {
+       "title": "What’s behind 49ers pass rusher Nick Bosa’s resurgence?",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZHVqbVY0ZWdiQ2VDQmVqYkoxQjZadG91N2RJZ1dvZWZCT3ZLZm1Pc25xYzJpcUtPQmRKeXh0RXRuQVBCVDhMNF8yWlh4c0tLSmxubkNublZmbXlmQTZmV2NFLXBvWTVWcVdBdjBKTjNQTUNfQnRyQk1feVdiZ1BQYWw2Y1pFamtzUWc?oc=5",
+       "publisher": "49ers Webzone",
+       "created": "2026-12-26T17:25:33+00:00"
+      },
+      {
+       "title": "San Francisco Loses Two Key Receivers Before Chiefs Clash",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRWJLR3RKVlhlNjRjQmRIWnFMc2xWc1d6WVp4UGxNQjlYUUZpZklJc0FnLUJRZnlUYUlUdjg4TllBemFXZk51VHRBVEhoOTk1NmdScUpHbUJfREE2MTdpRU1EMkZVOHgwLXhkc2wzNVc3cnJHQVJMb09TZng4Wk1YenRkcGJSY2c?oc=5",
+       "publisher": "Yahoo Sports",
+       "created": "2026-12-26T17:12:31+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Seahawks",
+     "errors": [
+      "r/Seahawks: HTTP Error 429: Too Many Requests"
+     ],
+     "record": "10-5",
+     "standing": "2nd in NFC West",
+     "espn_url": "https://www.espn.com/nfl/team/schedule/_/name/sea",
+     "last": {
+      "date": "2026-12-26T01:15Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": true,
+      "neutral": false,
+      "opponent": "Rams",
+      "opponent_rank": null,
+      "us": "20",
+      "them": "13",
+      "won": true,
+      "tv": "Fox"
+     },
+     "next": {
+      "date": "2027-01-03T18:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "1/3 - 1:00 PM EST",
+      "home": false,
+      "neutral": false,
+      "opponent": "Panthers",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "CBS"
+     },
+     "headlines": [
+      {
+       "title": "Seahawks' Velus Jones: One catch in Week 16 victory",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONTB1VHpIZHd6WFpObUJVMlpISGwtd01XaXd0dEpNaWJnOVZrTHFzM0ZMQXplRkVYQ3pZeVItNS1USlRDWFpDN1haNWtMMjdxX2E2a2VaWWo3VlpfbjA4V3NkRVRsUnBvbHBTRFV0QWV5VXhYZDRta0V5b0Nzc21tNDlGSmJuZ0lxNHZKUVdJQXYxS2JuRmdkT00tQjRzMzA?oc=5",
+       "publisher": "CBS Sports",
+       "created": "2026-12-26T17:38:25+00:00"
+      },
+      {
+       "title": "Joe Mixon's mysterious previous foot injury is 'similar' to avascular necrosis, Seahawks GM John Schneider says",
+       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQSTFSRk10NFBJRm1wYkstcndPYl90TVJ4RktzVkk5a2Zqa3JRc3JQMThNc29qcXpBNVo1RjVzNXdoTEtsU1EyX3BnXzFKRDA3NVpUdXNfMUlvZFVEWlpSQk1DakI5d3pYWXJMaHhRcWJwd0FiSm1td1ptc283UER1SnlBWmdCZGEtUEJqbFpJRWxjWWtQRFVaU0Fqdk1FS0YyUTVON0tPcmM2VDlaZXZxekpTQ0V4VFVneVhmU2gwZ01iV1ZpUWdMM1l0cVRZRW9xMXlCNnNFVUZJdlM0OTlsYlJXR3ZhbnFpbW1paElQZXR0STVLTG9Mbm5DcXAxc25KNUxj?oc=5",
+       "publisher": "Yahoo Sports",
+       "created": "2026-12-26T17:24:53+00:00"
+      },
+      {
+       "title": "Seahawks’ Live Hawk Mascot Lands on Fan’s Head During Christmas Game: ‘Seattle Knows You’re Naughty’",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOTd1UEdEZXM5ZUxhdUdUdDhxNUdIU0xhcjBiNFRiQmFWZ1phcHlOZTlUbVdVV0NhejJWbC14M0dMTVJaVXBQcGhXbVdrdl9nTmtjWC01T1dySEJyeGhHamRwU1JtdE1Gdld5UFBhc3RVTEFZbHFYOVF5YWx1c1hXYmZBOGpQZlVpRUVPTHp1RnlVQzljN2pXY0ZlVkxpVFk4M0VndEZvTDAyRlJVM0JTRw?oc=5",
+       "publisher": "People.com",
+       "created": "2026-12-26T17:24:32+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Mariners",
+     "errors": [
+      "r/Mariners: HTTP Error 404: Not Found"
+     ],
+     "record": "76-86",
+     "standing": "3rd in AL West",
+     "espn_url": "https://www.espn.com/mlb/team/schedule/_/name/sea",
+     "last": null,
+     "next": {
+      "date": "2027-03-25T00:10Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "3/24 - 8:10 PM EDT",
+      "home": true,
+      "neutral": false,
+      "opponent": "Red Sox",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "MLB.TV"
+     },
+     "headlines": [
+      {
+       "title": "Patrick Wisdom Signs With Hanshin Tigers After Mariners Comeback Falls Short",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY3B5b2FfX1hoTnhBaUxMTUMxQUFsdFVWdkdQV24zbHJUd3NZenFNcFNYNHNKaWdub0RWc19lM2s4RXNCYWJYcEpVUU9mRURsemZwNlJQQjNjZkVqVER1TmJOS09OUE41eDFSNHkzSVB4bzZwTXdtX09DcloyYTY5WVROdVU0MUFpQUw1dlJNTlcxZk40d0pjRXJQdGFvT0ZCeDlwak9oZDFENmppcEdtMC1IOA?oc=5",
+       "publisher": "Sports Illustrated",
+       "created": "2026-12-26T17:42:00+00:00"
+      },
+      {
+       "title": "Mariners truth-teller Justin Turner is a future shoo-in for the Hall of Pretty Good",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdnc0SFZyNW9OTWMtbnhHNFhFNkFmN3dyRGZQZzhTbGRTcmZHWG5iNU5BVTJJSVZPbW93VXRXbG9jOXpqSjhyM1JFc0puZFRYOG5uYUFYcWpIODBPeUhpeWdqMDQyc3hJUXo1YUxfNl9rQ0ptc3JxTGtrWEVHZldVZVhEWmVXRTFMc3gwaFJvaXA0OTlYdXJCRERGWHZWVzNhWG11d2wwOA?oc=5",
+       "publisher": "Sodo Mojo",
+       "created": "2026-12-26T17:00:00+00:00"
+      },
+      {
+       "title": "Seattle Mariners: 3 Big Questions Now That Christmas is Behind Us",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNzZELUpHMjFsXzFlY3pJcjhOQ0k4d3B0OFhkQmV0b1BESGdCcVFLVzNNT2J6US12OUdzMm83UUJZbTB2OXltZThyLUNjNGdremRWak9FRTFDNnpReVFyTnhPSFBYSUtJOVA1Vmc3cF9PaUNiU0UyeGFGa3dYWTlBMGpQR1ljNWFCcFdXMEZB?oc=5",
+       "publisher": "Yahoo Sports",
+       "created": "2026-12-26T16:00:30+00:00"
+      }
+     ]
+    }
+   ],
+   "method": "espn+news",
+   "source": "Results from ESPN, headlines from Google News",
+   "status": "ok",
+   "items": []
+  },
+  {
+   "id": "college-hoops",
+   "title": "College Basketball",
+   "type": "sports",
+   "teams": [
+    {
+     "name": "San José State men",
+     "errors": [],
+     "record": "8-5",
+     "standing": "1st in Mountain West",
+     "espn_url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/23",
+     "last": {
+      "date": "2026-12-23T00:30Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": true,
+      "neutral": false,
+      "opponent": "UC San Diego",
+      "opponent_rank": null,
+      "us": "83",
+      "them": "67",
+      "won": true,
+      "tv": "MW+"
+     },
+     "next": {
+      "date": "2026-12-30T00:30Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/29 - 7:30 PM EST",
+      "home": true,
+      "neutral": false,
+      "opponent": "Lincoln (CA)",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "MW+"
+     },
+     "headlines": [
+      {
+       "title": "Spartans Land Midfielder Cole Lomeli",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZzR5a1A4QkE3NDJ4MjR0Z012YnNIdTZtZEFFZXB2XzRLb0llWlZwMF93WmRKd0RPUjBwLWFKU0tra3BHTTdwMnlQdVZwSS1mckVkRndRMEVPdnFSQ1Myb2ZyUGJBczlyZ1ZQZjJoUHBJc0x0S2o3X3RNQ3JISnRWM3VUSQ?oc=5",
+       "publisher": "SJSU Athletics",
+       "created": "2026-12-23T22:38:10+00:00"
+      },
+      {
+       "title": "Cal star Sagapolutele expected to enter transfer portal",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeFNpSm5UamJ2WXd1bjJVUXl2anpyMzRYUEl1Y3dfdlRmMTFIR2djOFUtZGxNa3ZESHpRX3lpYUp0NjhnUkNyeVoxV1pqSnJnbzlvMlpFMUphZjNhWEg3WWMxckQ3SkVGNDdZeEoxcnVFVXRKOE5aLWl5MW5KTUpfT2dCbjdVNVROV0RWaU5WZnlldGFiVGExNGRmTExXdk1WRnZmcDBPaw?oc=5",
+       "publisher": "The Press Democrat",
+       "created": "2026-12-23T18:33:15+00:00"
+      },
+      {
+       "title": "12-22-26 SJSU MBB Postgame vs. UC San Diego",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbF9WakZMUWpIQ3dhdDlLdVlYQ3IyVjhtY2ljVFo4QVB2R1pJNlNibW5qQzRKSWNLVDAzdk1Ubl9SWjI0dC0waTgwdU41bEUxbnRiUmR2YUJMT3U5UWtXd1BLMEpQNG9qY0x3NHhmcG93VkZVNVNPMVRjT1hieHpfUlRjQW1GWTRveHlj?oc=5",
+       "publisher": "SJSU Athletics",
+       "created": "2026-12-23T04:06:56+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Stanford men",
+     "errors": [],
+     "record": "10-4",
+     "standing": "1st in ACC",
+     "espn_url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/24",
+     "last": {
+      "date": "2026-12-23T01:00Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": true,
+      "neutral": false,
+      "opponent": "St Thomas",
+      "opponent_rank": null,
+      "us": "72",
+      "them": "59",
+      "won": true,
+      "tv": "ACCNX"
+     },
+     "next": {
+      "date": "2026-12-30T19:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/30 - 2:00 PM EST",
+      "home": false,
+      "neutral": false,
+      "opponent": "Notre Dame",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "ACC Network"
+     },
+     "headlines": [
+      {
+       "title": "St. Thomas (MN) vs. Stanford Full Game Replay | 2026-27 ACC Men’s Basketball",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMHFtN3QzdjdaRW5wei02WlNtMTNfSnJpWktvREN2d1hzLWw3dTNiVlJxUkRxRFZ0NjR3azR3VkEwYjlQY01sSVF0U1RrNF9kUGNnTXdtYjJPblBLYlFFbVVzUXROUzdieWJLSGszU0dHaEtUUnF2ZzhUZkpmYk9SNG5vbGlsaDBnanMyc05sSVpwWjdTU2VmcGE0X3RaNjJWTnN3WUpn?oc=5",
+       "publisher": "BVM Sports",
+       "created": "2026-12-25T17:15:15+00:00"
+      },
+      {
+       "title": "Cal Poly vs Stanford | Prediction Markets",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ2FSTzR0UmVVanNYVFYxdWU3dWF2TnpkZ2NkTVlQNkFsS0VTSFNUVk9tR0kxMjlhNXhhci15eGtNRFlId2VRaHJjSzVRWDFJQ2ZtUHFwMVZMRUZwR1VVb0hHUXBkeWxrWlpQTDQ4d2kyMnJrcHRuZWd3WHZpSFlpWnVXaDgtbkEzVjNyazNZeGNYRjVaMk5vVkswNVczY3dRdXR0Tm1vZ1lEMHZXbHNzRUU4VkRQZ2dTUUJuUUhB?oc=5",
+       "publisher": "Coinbase",
+       "created": "2026-12-25T08:25:48+00:00"
+      },
+      {
+       "title": "December 28, 2026: Cal Poly vs Stanford Women's College Basketball Prediction Market",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbE5BSWp6LVBGdi1MUmxYQ2pMNlVqTHlBd3p4aDZlV3o1bllzVXMtaG52NFR5aGZ1Y2h5d2Q2a3huRVNNZTI3R2UteVJaYzF5VEUzRjBtSC1La3JOZVVzNUdEUlA2SlI1LUdfeE5TU1ZleTdqNkhIRDBLenhMZkF3cFpxakxjUDNCRktnZXZlbWhya2UzZGhzeWt0dXpqWnpMSGtueVRvS1VoYmV5R2ZScUcwSQ?oc=5",
+       "publisher": "Robinhood",
+       "created": "2026-12-24T22:20:44+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Stanford women",
+     "errors": [],
+     "record": "6-8",
+     "standing": "13th in ACC",
+     "espn_url": "https://www.espn.com/womens-college-basketball/team/schedule/_/id/24",
+     "last": {
+      "date": "2026-12-21T01:30Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": true,
+      "neutral": true,
+      "opponent": "Ohio State",
+      "opponent_rank": 17,
+      "us": "63",
+      "them": "77",
+      "won": false,
+      "tv": "BTN"
+     },
+     "next": {
+      "date": "2026-12-28T22:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/28 - 5:00 PM EST",
+      "home": true,
+      "neutral": false,
+      "opponent": "Cal Poly",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "ACCNX"
+     },
+     "headlines": [
+      {
+       "title": "Duke women’s soccer 2026 season review",
+       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUTZ0QTFpd1ctYUdRZUpDajBKUEZNbTFJZHZYVjA1MFpmUDYwTWthTkgyUkZwWENRR2dQT1pGRGZmLXZjd1psMzJvVGkzS2tzMGpFRll5VnZPTG0wZDRTR3ZLZjNlTXdiVFN5ZDZWR3lHNVJGd0VhVEpqNkRQbUp0cXJYYXN2T1VwQjBZTUtCZzJZMmZtRGxkV0RmNVVMZUJFelp2UERvVkxBaDhPd3puZnloNkViX3V5MDU2T2JxV25RT0VEY3NwblAzS0piLXJibElaU2NEMVgzbWpFaU14UnM0dmRUVFFqeFY0?oc=5",
+       "publisher": "The Duke Chronicle",
+       "created": "2026-12-26T16:15:46+00:00"
+      },
+      {
+       "title": "Cal QB Jaron-Keawe Sagapolutele plans to enter the transfer portal",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSnFpWHc4R0FYRDMwQ3hCY1ZhNllaU2dTQ2dNNndFREpVYTNqSklFdUtyS3ZLN0ZkczVNcFlMUmtXYmtQLUt1ZnRKUWlNdXotWElOeVExekFTVUt0V2FpRVJqOG1zZDdHUlB5cHhSNC04c0NEeEhmT3AyQ1JwWldodDNacU41WXFrUk1HbW9sR2R1QWhiVFpOQmV3?oc=5",
+       "publisher": "ACC Sports Journal",
+       "created": "2026-12-26T00:04:35+00:00"
+      },
+      {
+       "title": "Beavers struggles leads to Poinsettia Bowl loss",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rN0k1Y3JWMDczbTRzMnVHZ296Z0d4bFhvRzA0aFZmdGtGT19wclhBTzVER3BPQkVPNmNxWjdkaWpnejkzc3J0SXlCTGdYb3J1V0h3elc3MVMtd2hWRlZfSFl4UGRNZHgySlp0bHIwYUFvS1NhSVVob1hIYw?oc=5",
+       "publisher": "KATU",
+       "created": "2026-12-25T00:18:02+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Santa Clara men",
+     "errors": [],
+     "record": "10-5",
+     "standing": "1st in WCC",
+     "espn_url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/2541",
+     "last": {
+      "date": "2026-12-23T23:00Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": false,
+      "neutral": true,
+      "opponent": "Oregon St",
+      "opponent_rank": null,
+      "us": "100",
+      "them": "85",
+      "won": true,
+      "tv": "USA Net"
+     },
+     "next": {
+      "date": "2026-12-30T01:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/29 - 8:00 PM EST",
+      "home": true,
+      "neutral": false,
+      "opponent": "Dominican (CA)",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "ESPN+"
+     },
+     "headlines": [
+      {
+       "title": "Broncos Surge in Second Half to Take Down Oregon State, 100-85",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNc1Z0Q2pyZE5MYTlLelRkcExMYnNwcm4wOEJXOC12LWw1dzVpWk9SZ0xadXprY1hueGxWS1ZUR1pVT01OVVk1dmNSQ1JUeHJnRGZaUENkNmlBaXNHUlFZdEp4SVJJWkI0N0ZEQ3BLb3JlVVFDZGlpVV9CR3VZOFVxU2Jtb3lNVUc2NGQzdXhla0xWNW8zYlJMV19KbHVVT29jR0xiZmdXcGRQdDF1RnpQcnYwYmRJV2FZUEQzTkwyV0g0dnJVU2dV?oc=5",
+       "publisher": "Santa Clara Broncos",
+       "created": "2026-12-24T03:16:35+00:00"
+      },
+      {
+       "title": "Beavers men's basketball lose lead down stretch, fall to Santa Clara",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV3JLWExaZVd2RWpRdHRvaXhtbFJzUDgzdjhpZzJHdmlYc0h3N1d3MWw1TW9Oa1ltZUFibzZlRlU3TkotWVJvT2ZKWEg0eGNQb3ZtbXJ0R2dRV3l4T0ZfQUxPVG02TEowNENITmgzVm9UUS11YVJaTm9VSVlIZlNLMEVPclZ2RWU4OUc0OG1nMlRyQWNycHpJYVd6WkJaWTA?oc=5",
+       "publisher": "KATU",
+       "created": "2026-12-24T02:02:35+00:00"
+      },
+      {
+       "title": "Oregon State Faces Santa Clara in Neutral Site Basketball Clash",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FVVdfaDBlWDc2M2dDWjctSmFaOXVQbEtJbi1SQzlPaVFyWVVQbnEtam1CNjAzOXVGenBXTjZIX2ZVaHladUNlakJTd2RUZFhnQ3dSUUs1QmJKaUdZMklUR1BlMjdCTnpQNmtn?oc=5",
+       "publisher": "Limapagi",
+       "created": "2026-12-23T23:17:00+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Washington men",
+     "errors": [],
+     "record": "7-6",
+     "standing": "14th in Big Ten",
+     "espn_url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/264",
+     "last": {
+      "date": "2026-12-20T03:00Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": true,
+      "neutral": true,
+      "opponent": "Baylor",
+      "opponent_rank": null,
+      "us": "70",
+      "them": "79",
+      "won": false,
+      "tv": "FS1"
+     },
+     "next": {
+      "date": "2026-12-29T03:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/28 - 10:00 PM EST",
+      "home": true,
+      "neutral": false,
+      "opponent": "Cornell",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "NBCSN"
+     },
+     "headlines": [
+      {
+       "title": "Who's playing for Oregon in the Alamo Bowl? Here's what we know",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWHY0ckNqRmctb01qSmx3ZnhzWUIzNDFzclMyMGJLQ1pTOTJ1cUR4aDdLbExYSURLZGJyM2FaMkFNUmdzZEZqblBrVTJXcWFtYkU2LWdCdWVUb0JZNXFSMzdSbDlqUk5ieXROSC04eWd1R1hMa0FDQ0RQVFUwRDdUVlV5WkJEcndMQ3BQckw4THV3MGxpTXlPUjJENEVYd3V6djNsT09EWWVmb1lPS09oSW1qS0dJZjUtblhneGtpem5uU29YVTg3MFRB?oc=5",
+       "publisher": "The Register-Guard",
+       "created": "2026-12-26T16:30:00+00:00"
+      },
+      {
+       "title": "Cowgirls basketball's Peyton Wohlford thriving as a sophomore, UW Nordic skiing sends 2 to World University Games",
+       "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPVGhYaXotUWNnMDNWQkI3d3JsOENlVlFXZzg4RFFlLTJGeW9abG8taHZ3TG9XTHJ2TUZTTUljN2duZHJSd1lGUjZjeUJIeXRUcERqX1dlb3lIb1c5aDJGOGNkdGpwaUExS19OTzA3aFNvX25hZEVBeWJjU2hHTEVaOEdKckFwU1NPSHRPbGRKbzhjT09fLUNBdkN1SlpLd3pnaWprWHR0X0Zjb3Q1NXRtZThpSEtwNXBKbjd6QzVUaVFDSXB3LWYyN042MFd1RXgxdEZ0anF2MGVnc0haUzRlOHItdHduSGpjZHhycjVLdTVybW5HUkRUWlQ1QlR0S0VHSEJWTGVpbXdROE9ROE5LOTFQVVpoS2RWalE?oc=5",
+       "publisher": "WyomingNews.com",
+       "created": "2026-12-26T12:00:00+00:00"
+      },
+      {
+       "title": "Creators Sports Feed for December 26-January 2, by",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSWhsWWc5aWVIczZpOWJWMDF1UHc0OEdIcTkzTVlHc3h0bkxtVW1kZTRGY3B5VjlLaUtkWnJDcU4xNVdnZFo0ZHNfWUF4eWctSktkYmIzM21VbkNhQWNEd2prc19KUTVTSHhXc2Zyd1NvNnM4TXNSZjBQekNyOS1YdVBhbEo4MEhxVFdGTFhKU1QzMU81NUZGUTFaMExabFE?oc=5",
+       "publisher": "Creators Syndicate",
+       "created": "2026-12-26T08:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Washington women",
+     "errors": [],
+     "record": "12-1",
+     "standing": "10th in Big Ten",
+     "espn_url": "https://www.espn.com/womens-college-basketball/team/schedule/_/id/264",
+     "last": {
+      "date": "2026-12-20T22:00Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": true,
+      "neutral": false,
+      "opponent": "Portland St",
+      "opponent_rank": null,
+      "us": "91",
+      "them": "36",
+      "won": true,
+      "tv": "B1G+"
+     },
+     "next": {
+      "date": "2026-12-30T01:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/29 - 8:00 PM EST",
+      "home": false,
+      "neutral": false,
+      "opponent": "Nebraska",
+      "opponent_rank": 25,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "B1G+"
+     },
+     "headlines": [
+      {
+       "title": "Cowgirls basketball's Peyton Wohlford thriving as a sophomore, UW Nordic skiing sends 2 to World University Games",
+       "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPVGhYaXotUWNnMDNWQkI3d3JsOENlVlFXZzg4RFFlLTJGeW9abG8taHZ3TG9XTHJ2TUZTTUljN2duZHJSd1lGUjZjeUJIeXRUcERqX1dlb3lIb1c5aDJGOGNkdGpwaUExS19OTzA3aFNvX25hZEVBeWJjU2hHTEVaOEdKckFwU1NPSHRPbGRKbzhjT09fLUNBdkN1SlpLd3pnaWprWHR0X0Zjb3Q1NXRtZThpSEtwNXBKbjd6QzVUaVFDSXB3LWYyN042MFd1RXgxdEZ0anF2MGVnc0haUzRlOHItdHduSGpjZHhycjVLdTVybW5HUkRUWlQ1QlR0S0VHSEJWTGVpbXdROE9ROE5LOTFQVVpoS2RWalE?oc=5",
+       "publisher": "WyomingNews.com",
+       "created": "2026-12-26T12:00:00+00:00"
+      },
+      {
+       "title": "Creators Sports Feed for December 26-January 2, by",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSWhsWWc5aWVIczZpOWJWMDF1UHc0OEdIcTkzTVlHc3h0bkxtVW1kZTRGY3B5VjlLaUtkWnJDcU4xNVdnZFo0ZHNfWUF4eWctSktkYmIzM21VbkNhQWNEd2prc19KUTVTSHhXc2Zyd1NvNnM4TXNSZjBQekNyOS1YdVBhbEo4MEhxVFdGTFhKU1QzMU81NUZGUTFaMExabFE?oc=5",
+       "publisher": "Creators Syndicate",
+       "created": "2026-12-26T08:00:00+00:00"
+      },
+      {
+       "title": "ESPN shares updated Iowa women’s basketball power ranking",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUmpkeF9paVZIb1JhUWZuNG9pd19GcFZURzlQbEpqQ3R6WjIzMHhyX3B5dm5aSGVNVEJsUVd0ZlFzLWxKd212Z2hub0hVaGlkeHpCdVJ5Y0l2bkozeDJsd0RVSzNDZ2hnQWhGeG5PSFR6UW81aWtodDFaOGVVZDlXS1hETlc1dUNSelMyTVhMaG1HV2o3M3BIanRxY3NoREo1N0QwS3Y4VUg?oc=5",
+       "publisher": "Yahoo Sports",
+       "created": "2026-12-25T15:01:24+00:00"
+      }
+     ]
+    }
+   ],
+   "method": "espn+news",
+   "source": "Results from ESPN, headlines from Google News",
+   "status": "ok",
+   "items": []
+  }
+ ]
+}
