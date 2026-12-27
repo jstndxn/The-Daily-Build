@@ -1,5 +1,5 @@
 {
- "resolved_at": "2026-12-20T17:34:58.868340+00:00",
+ "resolved_at": "2026-12-27T18:19:02.461784+00:00",
  "fingerprint": "fc36db34887f3ea4cb4aa7eaec2a7853589fd54c",
  "people": [
   {
@@ -85,7 +85,7 @@
     {
      "id": "A5039540205",
      "name": "Tobias Gerstenberg",
-     "works": 462,
+     "works": 464,
      "fields": [
       "Computer Science",
       "Decision Sciences",
@@ -126,7 +126,7 @@
     {
      "id": "A5043402161",
      "name": "Kalanit Grill-Spector",
-     "works": 275,
+     "works": 276,
      "fields": [
       "Computer Science",
       "Medicine",
