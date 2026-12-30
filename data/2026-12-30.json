@@ -1,0 +1,612 @@
+{
+ "title": "The Daily Build",
+ "motto": "Projects, workflows, small computers and the home teams, collected every morning.",
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T15:43:00.316633-08:00",
+ "timezone": "America/Los_Angeles",
+ "lead_section": "research-papers",
+ "sections": [
+  {
+   "id": "side-projects",
+   "title": "Side Projects",
+   "status": "error",
+   "error": "HTTP Error 404: Not Found",
+   "items": []
+  },
+  {
+   "id": "claude-workflows",
+   "title": "Claude Workflows",
+   "status": "error",
+   "error": "HTTP Error 429: Too Many Requests",
+   "items": []
+  },
+  {
+   "id": "raspberry-pi",
+   "title": "Raspberry Pi",
+   "status": "error",
+   "error": "HTTP Error 404: Not Found",
+   "items": []
+  },
+  {
+   "id": "research-papers",
+   "title": "Research Papers",
+   "type": "papers",
+   "method": "openalex",
+   "tracked": 12,
+   "unmatched": [],
+   "period_days": 7,
+   "source": "New papers from OpenAlex, published in the past 7 days",
+   "status": "ok",
+   "items": [
+    {
+     "work_id": "W7255072125",
+     "title": "High-density single-unit human cortical recordings using the Neuropixels probe",
+     "url": "https://doi.org/10.82901/nemar.nm000511",
+     "flair": "Laura Gwilliams",
+     "authors": "Jason Chung, Kristin K. Sellers, Matthew Leonard, Laura Gwilliams and 6 others",
+     "publisher": "UC San Diego",
+     "published": "2026-12-29",
+     "forthcoming": false,
+     "type": "dataset",
+     "excerpt": "Intraoperative Neuropixels 1.0 recordings of single-unit activity from human cortex, converted to BIDS-iEEG from the original Dryad deposit. The dataset includes 21 recordings from 8 participants, each with 384 probe contacts plus a sync channel. Both action-potential band (30 kHz) and local field…",
+     "abstract": "Intraoperative Neuropixels 1.0 recordings of single-unit activity from human cortex, converted to BIDS-iEEG from the original Dryad deposit. The dataset includes 21 recordings from 8 participants, each with 384 probe contacts plus a sync channel. Both action-potential band (30 kHz) and local field potential band (2.5 kHz) recordings are included.",
+     "score": null
+    }
+   ]
+  },
+  {
+   "id": "pro-sports",
+   "title": "Pro Sports",
+   "type": "sports",
+   "teams": [
+    {
+     "name": "Giants",
+     "errors": [
+      "r/SFGiants: HTTP Error 429: Too Many Requests"
+     ],
+     "record": "65-97",
+     "standing": "4th in NL West",
+     "espn_url": "https://www.espn.com/mlb/team/schedule/_/name/sf",
+     "last": null,
+     "next": {
+      "date": "2027-03-25T04:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "TBD",
+      "home": true,
+      "neutral": false,
+      "opponent": "Rockies",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "MLB.TV"
+     },
+     "headlines": [
+      {
+       "title": "How Many Giants Prospects Are in MLB's Top 100?",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYmxCeHZQZUNwY3E5OFAxSE9sNUMya2RRbHJDQWlPN21hYlJ0MTN6MW54aU5Lam92VVYyLTViRFplRkYtNFUwQ3d0aFFraE5DYUdJWVBjYndPZGhDUUs5UUthSFV6TmVKMkJkZ0FEV0pkTXB3LWlKY0NETlNXT2lhZnIwaTRDNUxEajhEaEoxWHg2NFBJ?oc=5",
+       "publisher": "roundtable.io",
+       "created": "2026-12-30T21:52:13+00:00"
+      },
+      {
+       "title": "There is only one remaining player from SF Giants' 2018 MLB Draft class",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSGVIdkJfZEFDVWFpd3lYOHlxYU9fdElyREVNdWRDd1BVeUVkaE0zOVZqc1RJWmNQaVExWjVnV3NHWmhMS3hYVzc4RFBESlpYWHNvXzd0RFhIUXpZbUNnOTdjdFJ1Y0EzdS12YjZUS0xBTTlMMllLcEs1bWhTVm10aXVQcUNBNGFkX3F2cWdhSTlhM0pyTTBFeTVVSlQxanEw?oc=5",
+       "publisher": "Around the Foghorn",
+       "created": "2026-12-30T21:00:00+00:00"
+      },
+      {
+       "title": "Paul White (@pauldwhite)",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CSllsWUhvSEk3S1FqektNN3ZUUjgxMklxd1ZFTHdRV0ExclNkWFJROERLbFNRRExJVEJLbjFLTGpXbkZrVkdicEdBek9qcGNuQ1QyMzMyb1hrTUlmZGc?oc=5",
+       "publisher": "Substack",
+       "created": "2026-12-30T20:00:18+00:00"
+      }
+     ]
+    },
+    {
+     "name": "49ers",
+     "errors": [
+      "r/49ers: HTTP Error 404: Not Found"
+     ],
+     "record": "13-2",
+     "standing": "1st in NFC West",
+     "espn_url": "https://www.espn.com/nfl/team/schedule/_/name/sf",
+     "last": {
+      "date": "2026-12-27T21:25Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": false,
+      "neutral": false,
+      "opponent": "Chiefs",
+      "opponent_rank": null,
+      "us": "9",
+      "them": "20",
+      "won": false,
+      "tv": "CBS"
+     },
+     "next": {
+      "date": "2027-01-03T21:25Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "1/3 - 4:25 PM EST",
+      "home": true,
+      "neutral": false,
+      "opponent": "Eagles",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "Fox"
+     },
+     "headlines": [
+      {
+       "title": "The 49ers open practice window for rookie receiver De'Zhaun Stribling",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSDFCcnBWbGJiR1FOYUVvN1h4TW5FT2VvQVJodDRvNkl1SDRXM1c2RzZlVnFJM1Z2eGhTRHVCUUlRRHd1WVFuWGZuTUI1U0ZpN1UzTDZQb2UzRm43ZU9pc0k0ZTlQTDFtOWhGMFFld0x3N1JOTlJ4LWhPQXQ3alc5SVRYRUlFbTA0ZGVxSlNQN01LY0xSb1NpM0pzbEt2ZVhIejF1Uw?oc=5",
+       "publisher": "Jacksonville Journal-Courier",
+       "created": "2026-12-30T23:42:54+00:00"
+      },
+      {
+       "title": "Eagles DC Vic Fangio Weighs In on Brock Purdy's Success",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaUdQYzBuOXFmNHg2cnlQMDJ6bHFHc2RMaFp1V1g5T3EyRUpKY2ZtblNwQUtOMk1lcHp5S1ZiWHVKLTU4SGpJSG1GVmlTRm5oTTAtYjJhbXJ5cVZhbmEtREtTZVg3UDA5Q3M3UjN6dXcxcGJOSEVBSHkxTHh0VVh4OC1HeGp6Uzl4d3V3WE16cDY5Mmc?oc=5",
+       "publisher": "Sports Illustrated",
+       "created": "2026-12-30T23:33:25+00:00"
+      },
+      {
+       "title": "Eagles injury update: Key players missing start of 49ers week",
+       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaV9iTkZvRFFrMWliNUE1c002SU9JaERqXzVKNHZGeEJLT2R6WjNZRjJ0SXRsaHJrVm0wa2ZlY09sOEd5cmRucXU4N05CQVpBdWpKc2M0Y3QzcmNCdGh3ZzlCTzV2MTIwcmlyOUoyV3pWODNLMThtSktteF9vanhYYWhiZVVvT1ljSktZU2NodmxXUjhmSDhDZ0MwSnQwYjZoNWlfWG83WGVYdzBvLUNuRENPUmVvbjc4bDFUWll3MmV2NHFYRDhKZ3locXVlVFFMT0pJemNBSGc2U3N60gHkAUFVX3lxTE16V1VrTGN6Q0FTVlpCNkpPTEVWQmJ4UFRsZlBDRXdNenhCOHdIU1dBZE9PbmxKMFp6RWdLUVVVTVUycUhrellYeGpFTm9DaVNhZVFZMHpDenZqQ0pqbVE1aW1FSHFRbk5kY2U0UUFZLU5waHVnOGVFeWNBQzNGbE9iVWdWaWo2dllrQ0ZEaTM2enpnMFllb2xXUFVhMHRtbkFsM29XOFcxSzBuNFBwWG53Y3hRQWVBWDRFYkhUQ20zVWlQajI3dkkzMmF4akVfMVVRdzlnSXRyTFBYREdWZld3YmxoQg?oc=5",
+       "publisher": "NBC Sports Philadelphia",
+       "created": "2026-12-30T23:28:26+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Seahawks",
+     "errors": [
+      "r/Seahawks: HTTP Error 429: Too Many Requests"
+     ],
+     "record": "10-5",
+     "standing": "2nd in NFC West",
+     "espn_url": "https://www.espn.com/nfl/team/schedule/_/name/sea",
+     "last": {
+      "date": "2026-12-26T01:15Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": true,
+      "neutral": false,
+      "opponent": "Rams",
+      "opponent_rank": null,
+      "us": "20",
+      "them": "13",
+      "won": true,
+      "tv": "Fox"
+     },
+     "next": {
+      "date": "2027-01-03T18:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "1/3 - 1:00 PM EST",
+      "home": false,
+      "neutral": false,
+      "opponent": "Panthers",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "CBS"
+     },
+     "headlines": [
+      {
+       "title": "Key Matchups That Will Decide Seahawks vs. Panthers in Week 17",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcXAwcmdubUtiNzlMbzB5eDVpRWlLclUwOHoxWXZkNlRnSlFGSk1rWUlGZXVwN3BWenlSOGhlbWFKRXl1QlhYNTdIbkJjZ1pPeVZPei1GeU1Ob3QyU2JiOHNXS3RydTh0OUpuSW83ZEVKVlNhRWlTZ044dVlMRE5reE1PYVhoQTI1M1I5cDV3?oc=5",
+       "publisher": "Sports Illustrated",
+       "created": "2026-12-30T23:32:18+00:00"
+      },
+      {
+       "title": "Seattle Seahawks Jaxon Smith-Njigba named NFC Offensive Player of the Week",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdmlSS0lmQTVZSEpiNmFWdWlnM2h5Q05CRGwyd250YmQ2SW9jbFlkMHdMOTVOU2xtOTRDdDBLdzU3aGZqNkdnQmQtRWFlS25LX3ltNzNXVHNWTlJqbklpNmE1R1N5TmZNYmNiN2VRb3lVRUYtelRPdVJfSDNhdWZNaS1HZndHSGFSblVoTlBHcVU1dWfSAZgBQVVfeXFMTmxlaXA1UW03ejBXeWxWWkt3QXE1LUZPcGtMbFdsNW8tbXM2NTVFbnpVVXJDU01CbVVRU1VIaTVWZ3lLWXJQeGJIVjMxVzViWmktOEZfbTJBNUhHZktRd1RDN2JwdHNLWkRaMEtJRnJuUW0tVkZTc2U1cFdTOC1pMktqUk5YSFBJeG16c09nbUotMFo4WGc1S0M?oc=5",
+       "publisher": "FOX 13 Seattle",
+       "created": "2026-12-30T23:12:37+00:00"
+      },
+      {
+       "title": "Rams quarterback Stetson Bennett suspended by NFL; Ty Simpson assumes backup role",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTVZKaUtrUkVhQ2tEQUlUdmVWTzh5N05sMEQwMlJnTndKSF95cHVFU2thbG5EWVlWYlBUR3ZvZ2RaQnE4N2pseGU1b3VIejh6Vk9iQUVZWTJDc3JqOWgtOWd3VXg3TDVNVVpveHR5VU11ckRTcG90NndGN2tHTE4xZGNKMjFadEhGVFo1WEdZbTE5MURhektDdFd3ZlNqRnJPdElGV09zODh2V1dnSzlpeEJRem0xdk45WW1nRg?oc=5",
+       "publisher": "Los Angeles Times",
+       "created": "2026-12-30T23:11:00+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Mariners",
+     "errors": [
+      "r/Mariners: HTTP Error 404: Not Found"
+     ],
+     "record": "76-86",
+     "standing": "3rd in AL West",
+     "espn_url": "https://www.espn.com/mlb/team/schedule/_/name/sea",
+     "last": null,
+     "next": {
+      "date": "2027-03-25T00:10Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "3/24 - 8:10 PM EDT",
+      "home": true,
+      "neutral": false,
+      "opponent": "Red Sox",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "MLB.TV"
+     },
+     "headlines": [
+      {
+       "title": "Mark Texiera Explains Why a Salary Cap is a Bad Idea",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbmVoQ05Kb3JMRjRVNEk5TTdCZFRGbGwzellOcU1sN0ZMSFR5dkJIcGk1LTJ0Uzc1VU1LS0w0cWRuSU1Fc1BpTDQ2TUxkdktPYjZZTlBQcnZBV2V2TENfM0hCcXBvUzRNWXAxbGFxY0ZfdmlxZWNMWGprZldtZ1pMZXAwYTMzeUNQSG1fY191U2VvUUpGM2JQQUdONjBWZmlGaVZHakJQc1E?oc=5",
+       "publisher": "Sports Illustrated",
+       "created": "2026-12-30T23:41:15+00:00"
+      },
+      {
+       "title": "Regrading the Brendan Donovan Trade After a Rough First Year for the Mariners",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcVNpMXJaS1ExNHVRNmtzaHoxbmhJN2tmbkZYa19FU2NNMDNTOXh5NGstVURHTUROdEZmQ0paRUdCOUFzVEF2c1d2MzhJVWpXbVdNUmdyN3JrMFpIQm5Pcnp1QTBWc1IwZmNMM1gyMkRyNjd0RXNKeG5KSmltYm1BTUdBb2pPRWZnQktxaXd2ZFZIMUJKcTJrTV85VjU2eW9pMENXMW1TeDVYMzBVVmRXdDRGWkk?oc=5",
+       "publisher": "Sports Illustrated",
+       "created": "2026-12-30T23:33:59+00:00"
+      },
+      {
+       "title": "Cal Raleigh, Randy Arozarena WBC Drama Named One of ‘Funniest Sports Beefs’ of 2026",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNN1lkWGNwOXkwUlloS2VaQTRBVWdackgtM3VpSFQxZ3N1dkhZTmttUzY3bkZEZTRScnFjZ0Y4cElvNko2TDczREZaTHN5VDdsQWxidUFGVGhmaUdUYzgxV1plcE5YaURRdkh0dEhPbllJYVo4MzkweVNLVTZQOGFhb3JmckpzNmNUVjVrSTZRdw?oc=5",
+       "publisher": "Heavy.com",
+       "created": "2026-12-30T23:19:07+00:00"
+      }
+     ]
+    }
+   ],
+   "method": "espn+news",
+   "source": "Results from ESPN, headlines from Google News",
+   "status": "ok",
+   "items": []
+  },
+  {
+   "id": "college-hoops",
+   "title": "College Basketball",
+   "type": "sports",
+   "teams": [
+    {
+     "name": "San José State men",
+     "errors": [],
+     "record": "9-5",
+     "standing": "1st in Mountain West",
+     "espn_url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/23",
+     "last": {
+      "date": "2026-12-30T00:30Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": true,
+      "neutral": false,
+      "opponent": "Lincoln (CA)",
+      "opponent_rank": null,
+      "us": "108",
+      "them": "48",
+      "won": true,
+      "tv": "MW+"
+     },
+     "next": {
+      "date": "2027-01-02T22:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "1/2 - 5:00 PM EST",
+      "home": true,
+      "neutral": false,
+      "opponent": "Hawai'i",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "MW+"
+     },
+     "headlines": [
+      {
+       "title": "Goodarzi hits 9 3-pointers to lead San Jose State over Lincoln (CA) 108-48",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUHhwN1dLdTY1T1VBOGJSUnZNYnppbGhJZENyRWZ4d25yWUxtcFg4X3ZQOHJJbzFibHBpSTlwTjBXZjA3Y29VdXcwc2EtdGlUdWdUNkp5c3ZYdlVleVU2d2IyQlgxZnV4eTVQNjMzZ2laMmpyamZKQjZlZmRKXy0tTm82b3NfRGFwbWRZRUFnWkrSAZYBQVVfeXFMT3FLSXJ1QllzQUJrakcwcC0wSE5UOHFRZHF2VFJUMXBmMGJfSkxHbXVDRmR2RzFqWnpVb193TmJoOUY0MENSSWZZZTloSkc2ZTdjelVhZTJfd0hacURDbUp0cDA0MFZITkdqajNhRnZYRnBjZmNnb1hkSVVrcVhpWGw3TWdrVGc1RW9YdnV4dWRVYmNEM3JB?oc=5",
+       "publisher": "ABC News - Breaking News, Latest News and Videos",
+       "created": "2026-12-30T07:47:21+00:00"
+      },
+      {
+       "title": "Pasha Goodarzi sets San Jose State record for 3s in a game in rout of Lincoln",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR2JrbUozemV3bkhJTDI5a1JEVENoX05mblg0TVJLRVpreFRuVElLODVyWWhZV2VFN2N6ZTFXcFdDSWN1SnowMHV2QkdNZlpZdS1nY0ltcE12YTBWUmNxRWJENnlzQTRZX1lyN1lFTkV2ZjJfdTlBel9kbDhiUnpaVk5abDZFbXZsUHdEMUoxakowc0ZrLWZjLXBYckU0MFQyTmhR?oc=5",
+       "publisher": "Yahoo Sports",
+       "created": "2026-12-30T06:15:00+00:00"
+      },
+      {
+       "title": "Big West Play Resumes with Thursday Matinee in Fullerton",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc0NNY1BkYWQwVHoxcVc5YW1oZEctR2wwZTNWaUFHczlpalpGQzc0dmZWbVZRQ3YyZXBFSHRsOGdDbGpCNVRrYzMxUUtuUlZwaW04WVNyUzlNcjlzbkdSbzhDT21XSTdIODh5SnZMS1BwQ3AtRHlManpPN3ctd3I1bnFScEZ1SjhpZk9RRHpieWFPRVhZUjJQZ293c08xUlQ1cFFQYmVMUlAtTWR2U2xMTGN3TFBsTmMy?oc=5",
+       "publisher": "UC San Diego Athletics",
+       "created": "2026-12-29T18:32:24+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Stanford men",
+     "errors": [],
+     "record": "10-5",
+     "standing": "14th in ACC",
+     "espn_url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/24",
+     "last": {
+      "date": "2026-12-30T19:00Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": false,
+      "neutral": false,
+      "opponent": "Notre Dame",
+      "opponent_rank": null,
+      "us": "49",
+      "them": "60",
+      "won": false,
+      "tv": "ACC Network"
+     },
+     "next": {
+      "date": "2027-01-02T23:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "1/2 - 6:00 PM EST",
+      "home": false,
+      "neutral": false,
+      "opponent": "Louisville",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "ACC Network"
+     },
+     "headlines": [
+      {
+       "title": "NOTRE DAME MBB: Notre Dame takes down Stanford to open ACC play",
+       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZzBsN1NOc0VNNmQ4cDlCZmJCZjRtZEZrNFh0R0F4cWplTTZyRUdvbm5lMUx1S0c2STJxSHpHY0ZYby0xbC1MWlYzazhnOUVRdlFBNS10V3A2TDF1M0R3TF9uNWV1UGRXS0FwZDRCTW9TZUZ6RkFEQnBVVlVYbXdUYUFxUmtrMDcwZDctclprSE1YUlU4ZDRSRGd2X1U5UVh1TjJ0WUJCck1kamFnLThfU0txZGM1d2FlWXBLbmdYemVvSXRHNVc3LXJwUUFVaFMtYl9CNXBSd2pzSURMZkVZ?oc=5",
+       "publisher": "Goshen News",
+       "created": "2026-12-30T22:38:00+00:00"
+      },
+      {
+       "title": "Irish End the Year on a High Note | Highlights vs Stanford (12.30.26) | Notre Dame Men's Basketball",
+       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLVBWaGg5ek9lajhhekFPaGlpRHRBUUdZTUJHMF9BbTVBdDZRTkMxWlBtNkNUS2ZMLTN0OXliOWJhUzRnb0lkOXBmLUljZlZxZlBSa0RjODh0NjNpQUpVT2dfZHh6OExXWDdqUmdvd1ZyY2tGTUJmUjRwamJSUmhVbFk5U2ZsRGI1a1daTjg5a1FYbzVxREZBVlZFQXRxWUZrYzNtTjRvamNXQW5WQ2VVMDN3dFFPQlNRV1JuUnc5VjJ3ZXI3T01OYzNZbHc?oc=5",
+       "publisher": "Notre Dame Athletics",
+       "created": "2026-12-30T22:03:36+00:00"
+      },
+      {
+       "title": "January 3, 2027: Stanford vs SMU Women's College Basketball Prediction Market",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSjZMdzRDdTBWSzFrOEdVQVp2OXVaRTFoU0NJLUVfMEFfLVpCWkJvdVY5NXU1ZVh1bDhCLXZ4eGpWMHFOTndseFNCWXk5MjBsd2plLXdWQkdPcUJ2UV96ckh3d2lBM1VxT1had0ljSklwdlM3Si1UenhJMy1tZm4xdDhOM1JOUkMxNV8wWXlkR2lrQzRwSjdkM1FqN2NlR25LTGJoVkJNZ2RyNjRU?oc=5",
+       "publisher": "Robinhood",
+       "created": "2026-12-30T21:50:57+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Stanford women",
+     "errors": [],
+     "record": "7-8",
+     "standing": "14th in ACC",
+     "espn_url": "https://www.espn.com/womens-college-basketball/team/schedule/_/id/24",
+     "last": {
+      "date": "2026-12-28T22:00Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": true,
+      "neutral": false,
+      "opponent": "Cal Poly",
+      "opponent_rank": null,
+      "us": "52",
+      "them": "39",
+      "won": true,
+      "tv": "ACCNX"
+     },
+     "next": {
+      "date": "2026-12-31T23:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/31 - 6:00 PM EST",
+      "home": false,
+      "neutral": false,
+      "opponent": "Clemson",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "ACCNX"
+     },
+     "headlines": [
+      {
+       "title": "Ohio State Women’s Basketball beat Stanford 77-63 in the Bay Area Classic",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HS21RMUZRVEpBWkZGMTFiSVBQRGVwUzZXc1JvamtlNDU2MVAtLWNMTURmR0FXamh0dXdRNGpiN202VG9LMWJ6LU5mRFYzajhLUVhWMWtaNmx0YWxWQmctVjh0ME51eTJFWG4yN3VMMHRtdnhwb0VJ?oc=5",
+       "publisher": "Total Apex Sports",
+       "created": "2026-12-30T19:51:22+00:00"
+      },
+      {
+       "title": "One team passed on him, another lost its coach and so Bear Bachmeier took BYU to the playoff",
+       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZ1VWbnpleHh0N1B0NDAzeVYzTFBBR29DRWhZTm00TlFTSFNoZG43Qm1EQkcxeGxHZEJRWk5PUmcxLVpiSVg0bGE4bHpFdlJ5UHFHTGp4d0RObW1VWktaM1lhWDY0WkJ1TGlYc2dzSWhHMm5sYkhCeldUamdLSm5VU2pnT3JjMF9neTUyU2UzamFXdjFkNS1BWUlpNUN5UzFPWnVTSTQ3VlNDQy1mMEg4S3FjNzIxamw1a3Y3bnJpazZuTUp2QTlSdy00UjlHYTBNM210TFFMMWczbXg5MEJR?oc=5",
+       "publisher": "On3",
+       "created": "2026-12-30T18:47:48+00:00"
+      },
+      {
+       "title": "Clemson Welcomes Stanford For New Year’s Eve Clash Thursday Night",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWUhwVDU2ZW5iUVZyVmFFMVNrMXoySnljRmZOek54NGF2WTh2M1RmTFFVOFlkQ2p3Wi1VX0lSMURoWUFpaHNjWXY3VFhmSDg5dG16LS1ILVpFY0JRVmhMaEh1TGxLSXhramJxc2tlM2VPVEhpQ3dPWnVUdmRXdnpPTDByVTlvRGVKVUFBRDJodDRvVGktOHBTVk9GUS1QWEpfN2tNRnNicVN5Zw?oc=5",
+       "publisher": "Clemson University Athletics",
+       "created": "2026-12-30T17:47:43+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Santa Clara men",
+     "errors": [],
+     "record": "11-5",
+     "standing": "2nd in WCC",
+     "espn_url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/2541",
+     "last": {
+      "date": "2026-12-30T01:00Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": true,
+      "neutral": false,
+      "opponent": "Dominican (CA)",
+      "opponent_rank": null,
+      "us": "139",
+      "them": "70",
+      "won": true,
+      "tv": "ESPN+"
+     },
+     "next": {
+      "date": "2027-01-03T00:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "1/2 - 7:00 PM EST",
+      "home": false,
+      "neutral": false,
+      "opponent": "Pacific",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "ESPN+"
+     },
+     "headlines": [
+      {
+       "title": "Penguins’ Malachi Douyon all about the team | County Connections",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeXN3b2stSVRpUzhLN05nXzZnQlNMRFlmR3N3TUlrSEVha0g1eDYwYnRIUDJndFdjX0lxZm9jSlVIby1EbHA5SE9KNGphTC1yd0EzY2tBYjYzQ1A2WlJvLUZUMjRiSkxZWmlkZ1p1bzFZeFdLaDA5TGNWWVRSTFRSY3FDNkszU3JkVVlMM3UyLUQ5OWxSMFZFSHpYeFFTbHNhMXdjc3FNMTNHTUE?oc=5",
+       "publisher": "Santa Cruz Sentinel",
+       "created": "2026-12-30T22:20:11+00:00"
+      },
+      {
+       "title": "Broncos Shatter Scoring Record to Close Out 2026",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOXVIQnJPRktSSHZtU29KUmJsLXNheGF4RGRJQ0hMbHdHSVA2aFhxNHdYLXlsRERNUmhLX2J6TWozc1Q4UldTTmlIMWlzWFZ2VzhMbXA5d3dQZjE1amZNdUduUFBkaXdvNmN1dEF2amlWRGFBN2Z1UmlUa0xsRTl6LS1UdHk3NGwxbzhvRll4U3hELXR1blE5VlFnNmdvajVQSlJlcFR0QkFmTjAxTzh0NmJhTm1Cdw?oc=5",
+       "publisher": "Santa Clara Broncos",
+       "created": "2026-12-30T04:08:48+00:00"
+      },
+      {
+       "title": "Boston University vs. Navy",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41YVAxQlMweWpncW5fM2gzQkVxeU9wangybjVTQzIwSjlCbWNFM3dkdldSdU5tOGxwX2NPbThDcGxGOEp4d0t0U3ZKUG16UkR1SEFQemk5bTdCY3hPS3BTUkR3akktMFUtck9Baw?oc=5",
+       "publisher": "ESPN",
+       "created": "2026-12-30T02:54:32+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Washington men",
+     "errors": [],
+     "record": "8-6",
+     "standing": "14th in Big Ten",
+     "espn_url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/264",
+     "last": {
+      "date": "2026-12-29T03:00Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": true,
+      "neutral": false,
+      "opponent": "Cornell",
+      "opponent_rank": null,
+      "us": "85",
+      "them": "64",
+      "won": true,
+      "tv": "NBCSN"
+     },
+     "next": {
+      "date": "2027-01-02T19:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "1/2 - 2:00 PM EST",
+      "home": false,
+      "neutral": false,
+      "opponent": "Michigan",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "Fox"
+     },
+     "headlines": [
+      {
+       "title": "Predicting Purdue Men’s Basketball’s Big Ten Record: Staff Roundtable",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeHVnZEdyVHMxeGVTRjFTeTVWU1NYYXg3VXFvNlFDTGRDaGxzR1dET1lEZWNsN2hNVTlJR0dRanQ1RDBsd3doeUdvbmZ6c29ObzkxX0lmQk9pUEJ3R00xcDJ4SEg4VG5EWFNWUzlnTHptbGtNUEl3WGFEOUJiWjF2czNKZUUwdktTUDd3OVdxZ0NVb3lXUzF6Q2lsSTZHWTQwdGFSNU1kelVYQzA0eHc?oc=5",
+       "publisher": "Yahoo Sports",
+       "created": "2026-12-30T22:40:38+00:00"
+      },
+      {
+       "title": "Coach Sprinkle Weekly Press Conference: Dec. 30, 2026",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY19XVXZNWm9wRV9ILXN0amNKQl9HNmxKQ2RPbjVKUUFCbElRNWNFejdPcTB2M3ZIYjYzdUtIUkM1WnNMVnNWaUg3TXNSZXRGMko2LVRzT3lORmpqbm1IQ2VuX1BuVUtTWG40dFQtc2VhWHNxSjNRQXVWY1AyYjZNRFdkamNxRVRfd1pYbg?oc=5",
+       "publisher": "BVM Sports",
+       "created": "2026-12-30T19:24:47+00:00"
+      },
+      {
+       "title": "Michigan Basketball routs Toledo to wrap up non-conference play",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMnF2VEQzbTltUUhSQlVZaWdORTJ5QmpiN2dabno1aTJoN2pwSm5XSmFpVk84NkVIMzVhdDdMNmJ3a0Zua3cxMVp0ZG10MllyX3JITTJvVnNrTWlHZGtzRF9sMkVVZHQ3OERYSGJhRjZUcHRiZmFoWm1US0tpMnJOaFRsTXNhb1FuVS0zVXpqd2wweGdUOFhZamhPTC11SFhMNUxEblNEZU1KMGU5VXRB?oc=5",
+       "publisher": "Yahoo Sports",
+       "created": "2026-12-30T19:24:00+00:00"
+      }
+     ]
+    },
+    {
+     "name": "Washington women",
+     "errors": [],
+     "record": "13-1",
+     "standing": "7th in Big Ten",
+     "espn_url": "https://www.espn.com/womens-college-basketball/team/schedule/_/id/264",
+     "last": {
+      "date": "2026-12-30T01:00Z",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "home": false,
+      "neutral": false,
+      "opponent": "Nebraska",
+      "opponent_rank": 25,
+      "us": "75",
+      "them": "73",
+      "won": true,
+      "tv": "B1G+"
+     },
+     "next": {
+      "date": "2027-01-02T22:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "1/2 - 5:00 PM EST",
+      "home": true,
+      "neutral": false,
+      "opponent": "Wisconsin",
+      "opponent_rank": null,
+      "us": null,
+      "them": null,
+      "won": null,
+      "tv": "B1G+"
+     },
+     "headlines": [
+      {
+       "title": "Nebraska comes up short in 75-73 battle with No. 16 Washington",
+       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWHNvVDF3MjMwNUlaMWtQZjZQX2ttZWRKeVpKcDR4TkVsakZYTFhiZTRkeWhyaHJ3bVlYd21JSGU4aWFiM21IeUhQZmJad1ZmUEZjVF9yZGVaU041allHN3FEeXpHYVRvdVBBMGtOdzdNNWQyZXhnMDhURDVHUkliQS1XYTBEU29TRUtCOXppblZYQ1cyM2tOQ0ptU1AtUU5CcmtOb2JVZDViYVlBS0s2Wk1JVElwTUc0anExVnU5N3pqNFp6LXBzMjg3cEd3UXZ6Q2xzUmFvYS1jS0gzSHJFN0d6NExFMVZ6aWlDcWJ3?oc=5",
+       "publisher": "Cornhuskers Wire",
+       "created": "2026-12-30T21:00:00+00:00"
+      },
+      {
+       "title": "Late Heartbreak Drops Nebraska to Washington in 75-73 Thriller",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ09JbTdNR0RsMmswOTZ0dTJ4RDk2elVueExmTnJVU1I0dWhZVi1BbklzN3pfUEN0RktFVnNIU3I3cm04NVAxelBKRU5iNFlXTmoybmVkZ2VsYVdTd0NNcE9PM0JMRlZ1aEJ5MGM3UnV3eTZUZ1hPOVJzSm9OZEpRRUo3ankxS3R3RTZvWmItcjFFb21aaGJYcHpLUW9MRk9paHM0QVYxS08wNFNR?oc=5",
+       "publisher": "Just Women's Sports",
+       "created": "2026-12-30T18:16:48+00:00"
+      },
+      {
+       "title": "No. 25 Nebraska Womens Basketball Gets Edged Out By No. 16 Washington 75-73 | Photo Gallery",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUnYzZWF3bHVwMVFfSC1KVmpLQWpndlN1LS0zdGNjLVFFMkZpWVF6QkxHYTZTa3RQMC13WjJsOWhudUxocjBuMDBsa29ZNGpvQmt3Ni1Zdjg1WVU0Z0xKVUtUYnNvWmJINEh5TkVNUVJxazdWNk95N1FsU3dtTnNzTHBmTjZVZkxDRXFBSGQxMXJFc0xLSldUcEtGN25RdXl4TmpCLVUtQW5yRVJQdFJuNTB6aGhWUGVIOFhiTWY0bnIzRWFYZVNRNXBYY091TFNEWVUzVWVpSmxjQmZMUUtpbzlhdE95QQ?oc=5",
+       "publisher": "Hurrdat Sports",
+       "created": "2026-12-30T17:28:53+00:00"
+      }
+     ]
+    }
+   ],
+   "method": "espn+news",
+   "source": "Results from ESPN, headlines from Google News",
+   "status": "ok",
+   "items": []
+  }
+ ]
+}
